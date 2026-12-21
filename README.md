@@ -1,5 +1,9 @@
 # Conn Live
 
+[![npm](https://img.shields.io/npm/v/conn-live)](https://www.npmjs.com/package/conn-live)
+[![CI](https://github.com/TNEP4/conn-live/actions/workflows/ci.yml/badge.svg)](https://github.com/TNEP4/conn-live/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 A local voice room where you talk with a voice host and your coding agents.
 
 You speak. A realtime voice host (Conn) runs the conversation, keeps the agenda and changes what is on screen. Your
