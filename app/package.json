@@ -24,20 +24,20 @@
     "@ui-sdk/react": "0.1.0-beta.24",
     "clsx": "^2.1.1",
     "mermaid": "^11.17.2",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
-    "streamdown": "^2.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "streamdown": "^2.8.3",
     "tailwind-merge": "^3.7.3",
-    "tw-animate-css": "^1.4.0"
+    "tw-animate-css": "^1.5.0"
   },
   "devDependencies": {
     "@marver-design/marver": "^0.48.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vite": "^8.2.2"
+    "vite": "^8.4.4"
   }
 }
