@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "name": "orbs",
+  "title": "Living orbs (latest)",
+  "order": 1,
+  "auto": false,
+  "description": "The latest orbs: Glass (picked 11 Dec), round 2, with every transition engineered. In the app since 11 Dec.",
+  "layout": {
+    "rows": [
+      [
+        "orbs"
+      ]
+    ],
+    "scenes": {
+      "orbs": {
+        "rows": [
+          [
+            "01-live",
+            "transitions"
+          ],
+          [
+            "02-states",
+            "in-between"
+          ],
+          [
+            "03-what-changed",
+            "04-resting-and-away"
+          ],
+          [
+            "05-conn",
+            "06-light-and-small",
+            "07-status-lines"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "orbs/01-live"
+    },
+    {
+      "frame": "orbs/transitions"
+    },
+    {
+      "frame": "orbs/02-states"
+    },
+    {
+      "frame": "orbs/in-between"
+    },
+    {
+      "frame": "orbs/03-what-changed"
+    },
+    {
+      "frame": "orbs/04-resting-and-away"
+    },
+    {
+      "frame": "orbs/05-conn"
+    },
+    {
+      "frame": "orbs/06-light-and-small"
+    },
+    {
+      "frame": "orbs/07-status-lines",
+      "x": 4705,
+      "y": 3856,
+      "w": 1920,
+      "h": 1080
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "title": "ElevenLabs agent voices (fast option)",
+  "_note": "Every agent on ElevenLabs v4 Turbo, the fast option (about 0.15 s to first audio against Gemini's 1.6 s). Voices: the maintainers' casting picks: Claude Chris, Scout Alice, Codex Bill, Nova Liam; a thin host speaks in River. Any other agent is cast from server/voices.json (give it a voice_hint). Put your own name on the human.",
+  "playbook": "interview",
+  "runtimes_allowed": [
+    "claude-code",
+    "codex",
+    "antigravity"
+  ],
+  "tts_pronounce": [
+    "Nguyen=Win"
+  ],
+  "participants": [
+    {
+      "id": "human",
+      "kind": "human",
+      "name": "You"
+    },
+    {
+      "id": "voice",
+      "kind": "voice",
+      "name": "Conn",
+      "role": "host",
+      "model": "gpt-realtime-2.1",
+      "voice": "marin",
+      "eagerness": "low"
+    },
+    {
+      "id": "director",
+      "kind": "agent",
+      "name": "Claude",
+      "mode": "director",
+      "role": "director",
+      "runtime": "claude-code",
+      "speak_aloud": true,
+      "tts_model": "eleven_v4_turbo",
+      "voice": "iP95p4xoKVk53GoZ742B",
+      "tts_tag": "warm, thoughtful"
+    },
+    {
+      "id": "scout",
+      "kind": "agent",
+      "name": "Scout",
+      "mode": "job",
+      "runtime": "claude-code",
+      "tts_model": "eleven_v4_turbo",
+      "voice": "Xb7hH8MSUJpSbSDYk0k2",
+      "tts_tag": "unhurried documentary narration"
+    },
+    {
+      "id": "codex",
+      "kind": "agent",
+      "name": "Codex",
+      "mode": "job",
+      "runtime": "codex",
+      "tts_model": "eleven_v4_turbo",
+      "voice": "pqHfZKP75CvOlQylNhV4",
+      "tts_tag": "calm, precise"
+    },
+    {
+      "id": "nova",
+      "kind": "agent",
+      "name": "Nova",
+      "mode": "job",
+      "runtime": "antigravity",
+      "tts_model": "eleven_v4_turbo",
+      "voice": "TX3LPaxmHKxFdv7VOQHJ",
+      "tts_tag": "bright, energetic"
+    }
+  ]
+}

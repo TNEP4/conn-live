@@ -1,0 +1,175 @@
+{
+ "about": "B119 and B120 replay: the event order and timing of Nic's 12 Dec test call (09:17:49 to 09:22:25 UTC, ms from the first row), with every utterance replaced by made-up text of about the same length and the same addressing (who was named, the unnamed question). On the call the unnamed question at ms 215518 went to Conn, which wove the half-time notice into its answer, and Claude's line at ms 222241 waited behind Conn's reply and was dropped as 'waited too long'. Note the order: the first transcript (ms 10731) comes before the host's reply (ms 11034). test/speech-routing.test.mjs replays it in this order.",
+ "rows": [
+  {
+   "ms": 0,
+   "type": "host_audio_stopped"
+  },
+  {
+   "ms": 1027,
+   "type": "speech_started"
+  },
+  {
+   "ms": 10231,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 10731,
+   "type": "turn",
+   "text": "I'd like Claude to speak now and go over the garden plan we agreed, and the list of jobs for next week."
+  },
+  {
+   "ms": 11034,
+   "type": "host_response_created"
+  },
+  {
+   "ms": 11794,
+   "type": "host_tool",
+   "tool": "hand_floor",
+   "args": {
+    "to": "director",
+    "why": "Nic wants Claude to go over the plan."
+   }
+  },
+  {
+   "ms": 17306,
+   "type": "speech_started"
+  },
+  {
+   "ms": 18231,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 20781,
+   "type": "director_say",
+   "text": "Here is the plan so far. One: the beds stay where they are. Two: we plant early, then water at dawn, then check the soil each week and adjust. The garden plan keeps the same beds as last spring. The tomatoes go along the south fence again. The hose reaches every bed from the tap by the shed. Seeds are ordered and arrive on Friday. The compost bin moves to the corner by the gate. Watering stays at dawn, twice a week. The herbs share the long bed with the lettuce. Nothing else changes until the first frost. The garden plan keeps the same beds as last spring. The tomatoes go along the south fence again. The hose reaches every bed from the tap by the shed. Seeds are ordered and arrive on Friday. The compost bin moves to the corner by the gate. Watering stays at dawn, twice a week. The herbs share the long bed with the lettuce.",
+   "dur_ms": 1167
+  },
+  {
+   "ms": 71866,
+   "type": "speech_started"
+  },
+  {
+   "ms": 109981,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 110207,
+   "type": "speech_started"
+  },
+  {
+   "ms": 110981,
+   "type": "turn",
+   "text": "One more thing to add: the person who waters should also be the one checking the soil at the start of each week, so it stays quick and simple."
+  },
+  {
+   "ms": 119261,
+   "type": "director_chat",
+   "text": "Agreed: **the waterer checks the soil**. Added to the plan, with a short note on what to look for.",
+   "dur_ms": 1
+  },
+  {
+   "ms": 123731,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 123970,
+   "type": "speech_started"
+  },
+  {
+   "ms": 124481,
+   "type": "turn",
+   "text": "It has to stay quick, and also, the watering schedule needs to be set before the week starts, not decided on the day."
+  },
+  {
+   "ms": 148364,
+   "type": "time",
+   "kind": "half",
+   "text": "half time: 14 min left, four items open (14 min left of 30 (16 spent); on 4. Garden jobs 14/8 min; 4 open)"
+  },
+  {
+   "ms": 213520,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 213671,
+   "type": "speech_started"
+  },
+  {
+   "ms": 214979,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 215114,
+   "type": "host_response_created"
+  },
+  {
+   "ms": 215518,
+   "type": "turn",
+   "text": "What do you think?"
+  },
+  {
+   "ms": 216020,
+   "type": "turn",
+   "text": "So the schedule is ready ahead of time and nobody has to decide it on the spot, and the first job of the day can start right away while the rest is planned."
+  },
+  {
+   "ms": 216062,
+   "type": "host_audio_started"
+  },
+  {
+   "ms": 221642,
+   "type": "host_audio_started"
+  },
+  {
+   "ms": 221653,
+   "type": "host_said",
+   "text": "Let me suggest a couple of changes."
+  },
+  {
+   "ms": 221653,
+   "type": "host_said",
+   "text": "Half time, four items open. Your direction makes sense, and two changes stand out."
+  },
+  {
+   "ms": 222241,
+   "type": "director_say",
+   "text": "Yes, I agree. Right now the schedule is decided on the day, so it starts late. The fix is to set it the evening before, with the first job written down. The garden plan keeps the same beds as last spring. The tomatoes go along the south fence again. The hose reaches every bed from the tap by the shed.",
+   "dur_ms": 724
+  },
+  {
+   "ms": 241098,
+   "type": "host_audio_stopped"
+  },
+  {
+   "ms": 242606,
+   "type": "speech_started"
+  },
+  {
+   "ms": 249120,
+   "type": "speech_stopped"
+  },
+  {
+   "ms": 249744,
+   "type": "turn",
+   "text": "I wanted Claude to answer that one, please."
+  },
+  {
+   "ms": 249744,
+   "type": "host_response_created"
+  },
+  {
+   "ms": 250873,
+   "type": "host_tool",
+   "tool": "hand_floor",
+   "args": {
+    "to": "director",
+    "why": "Nic wants Claude to answer."
+   }
+  },
+  {
+   "ms": 275005,
+   "type": "speech_started"
+  }
+ ]
+}

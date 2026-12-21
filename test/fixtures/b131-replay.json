@@ -1,0 +1,36 @@
+{
+  "about": "B131 replay: the order and spacing of Nic's turns while Wedding's tour was paused or held, wedding room 2, 15 Dec (UTC), in ms from each window's first row, every utterance replaced by made-up words of about the same length, shape and addressing. Agents: Orchard stands for Wedding (the presenter), Mango for Codex (a job agent with its own voice), Claude is the director, Conn the host. tour_1 (08:04:27.026 to 08:09:33.785): his cut-in paused the first tour; then a stop, a remark, a question about the page, a turn to Mango, a note to Claude and the sentence after it, a turn naming both, then the presenter by name, praise, a request about the page, more praise. tour_2 (08:12:01.702 to 08:17:04.943): the second tour, held: continue, a remark around a continue, a next with a trailing phrase, a back, a stop with a remark, two controls in one turn, two questions about the page, a turn to Claude and its trailing fragment, a request to Mango, a request to the presenter by name (its job still at work), the progress question, thanks. expect: what the room must make of it: stop, context (nobody's task), control (op: the tour's move), presenter (the presenter's task), an agent id (that agent's floor or task, never the presenter's), joins (it joins that agent's open task), progress (answered from the busy presenter's status, no task).",
+  "tour_1": [
+    { "ms": 0, "type": "cut" },
+    { "ms": 891, "text": "Stop.", "expect": "stop" },
+    { "ms": 3451, "text": "I need to actually think about that.", "expect": "context" },
+    { "ms": 6718, "text": "What did we leave out here?", "expect": "presenter" },
+    { "ms": 10208, "text": "What do you think, Mango? Could you tell us?", "expect": "mango" },
+    { "ms": 155015, "text": "And FYI, Claude, just as a note, right now the room is very slow. Like when a lot happens at once, opening a chat or something like that, it struggles a bit. And I am fairly sure it is because of the motion.", "expect": "director" },
+    { "ms": 161909, "text": "Like it's really slow right now, the motion and everything.", "expect": "context" },
+    { "ms": 177660, "text": "And FYI, this was not an Orchard thing. This was a note for Claude to check, not for Orchard.", "expect": "director" },
+    { "ms": 202177, "text": "Sweet. Orchard, where are we up to now?", "expect": "presenter" },
+    { "ms": 276999, "text": "Nice, that was quick.", "expect": "context" },
+    { "ms": 284990, "text": "I can already see the left column widening. This is nice. Not just the gallery, it needs to have at least one more picture.", "expect": "presenter" },
+    { "ms": 303248, "text": "Nice.", "expect": "context" },
+    { "ms": 304760, "text": "Very well done.", "expect": "context" },
+    { "ms": 306759, "text": "I like it.", "expect": "context" }
+  ],
+  "tour_2": [
+    { "ms": 0, "text": "Continue.", "expect": "control", "op": "resume" },
+    { "ms": 8966, "text": "I just scrolled up, but you can continue, Orchard. I didn't mean to cut you off. I was just looking at the screen.", "expect": "control" },
+    { "ms": 56231, "text": "Okay, Orchard, move to the next slide then, to the next part of the site from there.", "expect": "control", "op": "next" },
+    { "ms": 79274, "text": "Okay, nice. Can you go to the previous slide, please?", "expect": "control", "op": "back" },
+    { "ms": 83757, "text": "Stop. I'm eating.", "expect": "control", "op": "pause" },
+    { "ms": 90507, "text": "Okay. Now back, now move back up to the next slide.", "expect": "control", "op": "next" },
+    { "ms": 119016, "text": "Do you have a page for when the seed payment has come in and it's been approved?", "expect": "presenter" },
+    { "ms": 142299, "text": "Tell me what happens next.", "expect": "presenter" },
+    { "ms": 181489, "text": "Sweet. Awesome. Claude, can you bring us back to the test list and update it?", "expect": "director" },
+    { "ms": 183747, "text": "From this call so far.", "expect": "joins", "to": "director" },
+    { "ms": 226983, "text": "I'd like Mango to suggest three titles for the seeds page, please.", "expect": "mango" },
+    { "ms": 239736, "text": "And then, Orchard, could you figure out what is, what is something missing on the site so far? HOLD8000", "expect": "presenter" },
+    { "ms": 252740, "text": "What's going on right now? Can you please tell me what's the actual status?", "expect": "progress" },
+    { "ms": 297990, "text": "Okay, this is great, thank you.", "expect": "context" },
+    { "ms": 303241, "text": "I think this is fine. Thank you, please.", "expect": "context" }
+  ]
+}

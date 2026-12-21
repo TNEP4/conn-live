@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "name": "documents",
+  "title": "Documents",
+  "order": 3,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Reading, commenting, versions, editing, two side by side, one header row with a floating pill (B123). Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "stage"
+      ]
+    ],
+    "scenes": {
+      "stage": {
+        "rows": [
+          [
+            "01-document",
+            "02-select-to-comment",
+            "03-comments",
+            "04-history"
+          ],
+          [
+            "05-what-changed",
+            "06-edit",
+            "07-being-written",
+            "08-split"
+          ],
+          [
+            "09-split-menu",
+            "10-tab-menu",
+            "11-archived",
+            "12-full-call-small"
+          ],
+          [
+            "13-one-header-row",
+            "14-address-in-the-pill",
+            "15-narrow-split"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "stage/01-document"
+    },
+    {
+      "frame": "stage/02-select-to-comment"
+    },
+    {
+      "frame": "stage/03-comments"
+    },
+    {
+      "frame": "stage/04-history"
+    },
+    {
+      "frame": "stage/05-what-changed"
+    },
+    {
+      "frame": "stage/06-edit"
+    },
+    {
+      "frame": "stage/07-being-written"
+    },
+    {
+      "frame": "stage/08-split"
+    },
+    {
+      "frame": "stage/09-split-menu"
+    },
+    {
+      "frame": "stage/10-tab-menu"
+    },
+    {
+      "frame": "stage/11-archived"
+    },
+    {
+      "frame": "stage/12-full-call-small"
+    },
+    {
+      "frame": "stage/13-one-header-row"
+    },
+    {
+      "frame": "stage/14-address-in-the-pill"
+    },
+    {
+      "frame": "stage/15-narrow-split"
+    }
+  ]
+}

@@ -1,0 +1,1700 @@
+{
+ "_about": "B226 voice catalog: the voices the matcher (server/voice-match.mjs) casts from. Gemini: its voice library (GET v1beta/voices, read 17 Dec 2026). ElevenLabs: its default voices and, marked library 'shared', its shared library (usable by ID). favorite: the maintainers' casting picks, 17 Dec. Tags: gender presentation, accent, age (young, middle, older), pitch, energy, warmth, pace (low/medium/high or slow/medium/fast), register (narrator, conversational, technical, playful, authoritative), roles (best fit). cast: the maintainers' pick for each usual agent (by participant id or name), 17 Dec.",
+ "google": [
+  {
+   "id": "en-us-elio",
+   "name": "Elio",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "authoritative"
+   ],
+   "roles": [
+    "director",
+    "advisor",
+    "lawyer",
+    "coach",
+    "facilitator",
+    "mediator"
+   ],
+   "about": "45, East Coast lawyer: comforting, steady under stress",
+   "favorite": true
+  },
+  {
+   "id": "en-gb-storyteller-2",
+   "name": "Storyteller 2",
+   "gender": "female",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "high",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "playful"
+   ],
+   "roles": [
+    "narrator",
+    "storyteller",
+    "presenter",
+    "teacher",
+    "kids"
+   ],
+   "about": "51, Winchester nature documentary narrator: resonant, witty",
+   "favorite": true
+  },
+  {
+   "id": "en-us-techagent-4",
+   "name": "Tech agent 4",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "technical",
+    "conversational"
+   ],
+   "roles": [
+    "engineer",
+    "architect",
+    "reviewer",
+    "analyst",
+    "developer"
+   ],
+   "about": "48, East Coast architect: cool, confident, collaborative",
+   "favorite": true
+  },
+  {
+   "id": "autonoe",
+   "name": "Autonoe",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful",
+    "conversational"
+   ],
+   "roles": [
+    "marketer",
+    "sales",
+    "ideas",
+    "brainstorm",
+    "cheerleader",
+    "presenter"
+   ],
+   "about": "bright, positive, enthusiastic",
+   "favorite": true
+  },
+  {
+   "id": "erinome",
+   "name": "Erinome",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "technical",
+    "conversational"
+   ],
+   "roles": [
+    "host",
+    "moderator",
+    "facilitator",
+    "teacher",
+    "assistant",
+    "timekeeper"
+   ],
+   "about": "clear, articulate, precise",
+   "favorite": true
+  },
+  {
+   "id": "achird",
+   "name": "Achird",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "director",
+    "guide",
+    "peer",
+    "coach",
+    "host"
+   ],
+   "about": "friendly, approachable, warm"
+  },
+  {
+   "id": "achernar",
+   "name": "Achernar",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "high",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "storyteller",
+    "kids",
+    "meditation",
+    "narrator",
+    "bedtime"
+   ],
+   "about": "soft, calm, soothing"
+  },
+  {
+   "id": "algenib",
+   "name": "Algenib",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "narrator",
+    "authoritative"
+   ],
+   "roles": [
+    "villain",
+    "dramatic",
+    "narrator",
+    "skeptic"
+   ],
+   "about": "gravelly, grounded, hard-hitting"
+  },
+  {
+   "id": "algieba",
+   "name": "Algieba",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "authoritative",
+    "conversational"
+   ],
+   "roles": [
+    "advisor",
+    "executive",
+    "finance",
+    "presenter"
+   ],
+   "about": "smooth, relaxed, polished"
+  },
+  {
+   "id": "alnilam",
+   "name": "Alnilam",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "authoritative"
+   ],
+   "roles": [
+    "executive",
+    "commander",
+    "judge",
+    "announcer",
+    "skeptic"
+   ],
+   "about": "firm, direct, commanding"
+  },
+  {
+   "id": "aoede",
+   "name": "Aoede",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "playful"
+   ],
+   "roles": [
+    "host",
+    "guide",
+    "travel",
+    "peer"
+   ],
+   "about": "breezy, light, relaxed"
+  },
+  {
+   "id": "callirrhoe",
+   "name": "Callirrhoe",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "peer",
+    "guide",
+    "customer",
+    "friend"
+   ],
+   "about": "easy-going, relaxed, casual"
+  },
+  {
+   "id": "charon",
+   "name": "Charon",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "technical",
+    "narrator"
+   ],
+   "roles": [
+    "engineer",
+    "analyst",
+    "researcher",
+    "explainer",
+    "documentary"
+   ],
+   "about": "informative, steady"
+  },
+  {
+   "id": "despina",
+   "name": "Despina",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "authoritative"
+   ],
+   "roles": [
+    "teacher",
+    "presenter",
+    "marketer",
+    "advisor"
+   ],
+   "about": "smooth, mellow, polished"
+  },
+  {
+   "id": "enceladus",
+   "name": "Enceladus",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "storyteller",
+    "poet",
+    "meditation",
+    "narrator"
+   ],
+   "about": "breathy, intimate, soft-spoken"
+  },
+  {
+   "id": "fenrir",
+   "name": "Fenrir",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "sales",
+    "hype",
+    "sports",
+    "presenter",
+    "cheerleader"
+   ],
+   "about": "excitable, high-energy, passionate"
+  },
+  {
+   "id": "gacrux",
+   "name": "Gacrux",
+   "gender": "female",
+   "accent": "american",
+   "age": "older",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "authoritative"
+   ],
+   "roles": [
+    "lawyer",
+    "judge",
+    "executive",
+    "regulator",
+    "compliance"
+   ],
+   "about": "mature, authoritative, professional"
+  },
+  {
+   "id": "kore",
+   "name": "Kore",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "authoritative"
+   ],
+   "roles": [
+    "reporter",
+    "anchor",
+    "critic",
+    "skeptic",
+    "auditor"
+   ],
+   "about": "firm, direct, authoritative"
+  },
+  {
+   "id": "laomedeia",
+   "name": "Laomedeia",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "sales",
+    "marketer",
+    "social",
+    "cheerleader"
+   ],
+   "about": "upbeat, energetic, positive"
+  },
+  {
+   "id": "leda",
+   "name": "Leda",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "kids",
+    "gamer",
+    "pop",
+    "student",
+    "character"
+   ],
+   "about": "youthful, vibrant, energetic"
+  },
+  {
+   "id": "orus",
+   "name": "Orus",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "authoritative",
+    "technical"
+   ],
+   "roles": [
+    "auditor",
+    "safety",
+    "reviewer",
+    "skeptic",
+    "compliance"
+   ],
+   "about": "firm, serious, no-nonsense"
+  },
+  {
+   "id": "puck",
+   "name": "Puck",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful",
+    "conversational"
+   ],
+   "roles": [
+    "podcaster",
+    "host",
+    "ideas",
+    "brainstorm",
+    "entertainer"
+   ],
+   "about": "upbeat, energetic, cheerful"
+  },
+  {
+   "id": "rasalgethi",
+   "name": "Rasalgethi",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "technical"
+   ],
+   "roles": [
+    "historian",
+    "lecturer",
+    "teacher",
+    "narrator",
+    "researcher"
+   ],
+   "about": "informative, measured"
+  },
+  {
+   "id": "sadachbia",
+   "name": "Sadachbia",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "playful"
+   ],
+   "roles": [
+    "podcaster",
+    "host",
+    "presenter",
+    "interviewer"
+   ],
+   "about": "lively, animated, engaging"
+  },
+  {
+   "id": "sadaltager",
+   "name": "Sadaltager",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "technical"
+   ],
+   "roles": [
+    "scientist",
+    "researcher",
+    "analyst",
+    "engineer"
+   ],
+   "about": "knowledgeable, steady"
+  },
+  {
+   "id": "schedar",
+   "name": "Schedar",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "technical"
+   ],
+   "roles": [
+    "documentation",
+    "reader",
+    "analyst",
+    "clerk"
+   ],
+   "about": "even, balanced, steady"
+  },
+  {
+   "id": "sulafat",
+   "name": "Sulafat",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "support",
+    "onboarding",
+    "customer",
+    "coach",
+    "host"
+   ],
+   "about": "warm, inviting, comforting"
+  },
+  {
+   "id": "umbriel",
+   "name": "Umbriel",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "peer",
+    "reviewer",
+    "customer",
+    "friend"
+   ],
+   "about": "easy-going, laid-back, casual"
+  },
+  {
+   "id": "vindemiatrix",
+   "name": "Vindemiatrix",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "conversational"
+   ],
+   "roles": [
+    "kids",
+    "teacher",
+    "coach",
+    "meditation"
+   ],
+   "about": "gentle, mild, calming"
+  },
+  {
+   "id": "zephyr",
+   "name": "Zephyr",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "presenter",
+    "marketer",
+    "ideas",
+    "announcer"
+   ],
+   "about": "bright, positive, forward-looking"
+  },
+  {
+   "id": "zubenelgenubi",
+   "name": "Zubenelgenubi",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "founder",
+    "peer",
+    "sales",
+    "startup"
+   ],
+   "about": "casual, conversational, laid-back"
+  },
+  {
+   "id": "pulcherrima",
+   "name": "Pulcherrima",
+   "gender": "neutral",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "conversational",
+    "authoritative"
+   ],
+   "roles": [
+    "sales",
+    "negotiator",
+    "buyer",
+    "host"
+   ],
+   "about": "forward, confident, direct"
+  },
+  {
+   "id": "iapetus",
+   "name": "Iapetus",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "technical"
+   ],
+   "roles": [
+    "support",
+    "engineer",
+    "explainer",
+    "onboarding"
+   ],
+   "about": "clear, crisp, articulate"
+  },
+  {
+   "id": "en-gb-storyteller-4",
+   "name": "Storyteller 4",
+   "gender": "male",
+   "accent": "british",
+   "age": "older",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "narrator",
+    "storyteller",
+    "documentary",
+    "historian"
+   ],
+   "about": "56, Bristol documentary narrator: deep, velvety, unhurried"
+  },
+  {
+   "id": "en-us-sami",
+   "name": "Sami",
+   "gender": "female",
+   "accent": "american",
+   "age": "older",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "authoritative"
+   ],
+   "roles": [
+    "narrator",
+    "documentary",
+    "advisor",
+    "judge"
+   ],
+   "about": "64, East Coast documentary narrator: cool, confident"
+  },
+  {
+   "id": "en-us-techagent-11",
+   "name": "Tech agent 11",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "technical",
+    "conversational"
+   ],
+   "roles": [
+    "host",
+    "support",
+    "engineer",
+    "moderator",
+    "assistant"
+   ],
+   "about": "38, East Coast: objective, direct, helpful"
+  },
+  {
+   "id": "en-us-podcaster-1",
+   "name": "Podcaster 1",
+   "gender": "male",
+   "accent": "american",
+   "age": "older",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "conversational"
+   ],
+   "roles": [
+    "host",
+    "interviewer",
+    "storyteller",
+    "director"
+   ],
+   "about": "60, Northwest radio host: deep, velvety, unhurried"
+  },
+  {
+   "id": "en-us-podcaster-5",
+   "name": "Podcaster 5",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "playful"
+   ],
+   "roles": [
+    "podcaster",
+    "host",
+    "sales",
+    "presenter"
+   ],
+   "about": "44, Northwest radio host: enthusiastic, fun"
+  },
+  {
+   "id": "en-gb-advisor-8",
+   "name": "Advisor 8",
+   "gender": "male",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "authoritative",
+    "technical"
+   ],
+   "roles": [
+    "doctor",
+    "advisor",
+    "analyst",
+    "consultant"
+   ],
+   "about": "42, Winchester doctor: crisp, eager"
+  },
+  {
+   "id": "en-us-tutor-6",
+   "name": "Tutor 6",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "student",
+    "tutor",
+    "teacher",
+    "peer",
+    "junior"
+   ],
+   "about": "22, East Coast tutor: engaging, empathic"
+  },
+  {
+   "id": "en-gb-tutor-14",
+   "name": "Tutor 14",
+   "gender": "male",
+   "accent": "british",
+   "age": "young",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "technical"
+   ],
+   "roles": [
+    "teacher",
+    "tutor",
+    "engineer",
+    "consultant"
+   ],
+   "about": "32, Winchester tutor: confident, clear"
+  },
+  {
+   "id": "en-gb-podcaster-2",
+   "name": "Podcaster 2",
+   "gender": "female",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "authoritative"
+   ],
+   "roles": [
+    "interviewer",
+    "host",
+    "lawyer",
+    "editor",
+    "critic"
+   ],
+   "about": "49, Winchester radio host: professional, approachable"
+  },
+  {
+   "id": "en-us-assistant-5",
+   "name": "Assistant 5",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful",
+    "conversational"
+   ],
+   "roles": [
+    "kids",
+    "parent",
+    "cheerleader",
+    "sales"
+   ],
+   "about": "33, East Coast parent: enthusiastic, fun"
+  }
+ ],
+ "elevenlabs": [
+  {
+   "id": "iP95p4xoKVk53GoZ742B",
+   "name": "Chris",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "director",
+    "peer",
+    "host",
+    "guide"
+   ],
+   "about": "charming, down-to-earth",
+   "favorite": true
+  },
+  {
+   "id": "Xb7hH8MSUJpSbSDYk0k2",
+   "name": "Alice",
+   "gender": "female",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "narrator",
+    "conversational"
+   ],
+   "roles": [
+    "narrator",
+    "teacher",
+    "presenter",
+    "explainer"
+   ],
+   "about": "clear, engaging educator",
+   "favorite": true
+  },
+  {
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "name": "Bill",
+   "gender": "male",
+   "accent": "american",
+   "age": "older",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "technical",
+    "narrator",
+    "authoritative"
+   ],
+   "roles": [
+    "engineer",
+    "advisor",
+    "narrator",
+    "mentor",
+    "reviewer"
+   ],
+   "about": "wise, mature, balanced",
+   "favorite": true
+  },
+  {
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful",
+    "conversational"
+   ],
+   "roles": [
+    "ideas",
+    "sales",
+    "marketer",
+    "creator",
+    "brainstorm"
+   ],
+   "about": "energetic social-media creator",
+   "favorite": true
+  },
+  {
+   "id": "SAz9YHcvj6GT2YYXdXww",
+   "name": "River",
+   "gender": "neutral",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "host",
+    "moderator",
+    "facilitator",
+    "assistant"
+   ],
+   "about": "relaxed, neutral, informative",
+   "favorite": true
+  },
+  {
+   "id": "cjVigY5qzO86Huf0OWal",
+   "name": "Eric",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "director",
+    "advisor",
+    "agent",
+    "host"
+   ],
+   "about": "smooth, trustworthy tenor"
+  },
+  {
+   "id": "pFZP5JQG7iQjIQuC4Bku",
+   "name": "Lily",
+   "gender": "female",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "narrator",
+    "storyteller",
+    "presenter",
+    "documentary"
+   ],
+   "about": "velvety British narrator"
+  },
+  {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "name": "Daniel",
+   "gender": "male",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "authoritative",
+    "narrator"
+   ],
+   "roles": [
+    "anchor",
+    "reporter",
+    "analyst",
+    "engineer"
+   ],
+   "about": "steady British broadcaster"
+  },
+  {
+   "id": "cgSgspJ2msm6clMCkdW9",
+   "name": "Jessica",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "playful",
+    "conversational"
+   ],
+   "roles": [
+    "kids",
+    "ideas",
+    "cheerleader",
+    "sales"
+   ],
+   "about": "playful, bright, warm"
+  },
+  {
+   "id": "nPczCjzI2devNBz1zQrb",
+   "name": "Brian",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "narrator",
+    "advisor",
+    "coach"
+   ],
+   "about": "deep, resonant, comforting"
+  },
+  {
+   "id": "JBFqnCBsd6RMkjVDRZzb",
+   "name": "George",
+   "gender": "male",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "storyteller",
+    "narrator",
+    "kids",
+    "historian"
+   ],
+   "about": "warm, captivating British storyteller"
+  },
+  {
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "authoritative"
+   ],
+   "roles": [
+    "advisor",
+    "lawyer",
+    "support",
+    "presenter"
+   ],
+   "about": "mature, reassuring, confident"
+  },
+  {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "high",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "ideas",
+    "social",
+    "marketer",
+    "character"
+   ],
+   "about": "enthusiast, quirky"
+  },
+  {
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie",
+   "gender": "male",
+   "accent": "australian",
+   "age": "young",
+   "pitch": "low",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "conversational",
+    "playful"
+   ],
+   "roles": [
+    "sales",
+    "host",
+    "peer",
+    "coach"
+   ],
+   "about": "deep, confident, energetic Australian"
+  },
+  {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "name": "Callum",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "medium",
+   "warmth": "low",
+   "pace": "medium",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "villain",
+    "character",
+    "trickster",
+    "skeptic"
+   ],
+   "about": "husky trickster"
+  },
+  {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "name": "Matilda",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "authoritative",
+    "technical"
+   ],
+   "roles": [
+    "researcher",
+    "analyst",
+    "teacher",
+    "advisor"
+   ],
+   "about": "knowledgeable, professional"
+  },
+  {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "name": "Will",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "peer",
+    "customer",
+    "friend",
+    "host"
+   ],
+   "about": "relaxed optimist"
+  },
+  {
+   "id": "hpp4J3VqNfWAUOO0d1Us",
+   "name": "Bella",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational",
+    "narrator"
+   ],
+   "roles": [
+    "presenter",
+    "teacher",
+    "support",
+    "host"
+   ],
+   "about": "professional, bright, warm"
+  },
+  {
+   "id": "CwhRBWXzGAHq8TQ4Fs17",
+   "name": "Roger",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "buyer",
+    "customer",
+    "peer",
+    "founder"
+   ],
+   "about": "laid-back, casual, resonant"
+  },
+  {
+   "id": "pNInz6obpgDQGcFmaJgB",
+   "name": "Adam",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "low",
+   "pace": "fast",
+   "register": [
+    "authoritative"
+   ],
+   "roles": [
+    "executive",
+    "sales",
+    "announcer",
+    "negotiator"
+   ],
+   "about": "dominant, firm"
+  },
+  {
+   "id": "SOYHLrjzK2X1ezoPC6cr",
+   "name": "Harry",
+   "gender": "male",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "low",
+   "pace": "fast",
+   "register": [
+    "playful"
+   ],
+   "roles": [
+    "character",
+    "warrior",
+    "villain"
+   ],
+   "about": "fierce warrior"
+  },
+  {
+   "id": "ezK7D7tSRUv1olFgpHa0",
+   "name": "Alan",
+   "gender": "male",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "documentary",
+    "narrator",
+    "historian"
+   ],
+   "about": "deep documentary narrator",
+   "library": "shared"
+  },
+  {
+   "id": "y8scxIGL4oC3598KmBOX",
+   "name": "Rain",
+   "gender": "female",
+   "accent": "american",
+   "age": "older",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "storyteller",
+    "kids",
+    "grandparent",
+    "narrator"
+   ],
+   "about": "warm Southern storyteller",
+   "library": "shared"
+  },
+  {
+   "id": "3cQG2K25UcgaedRbDgAg",
+   "name": "Erin",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "technical",
+    "conversational"
+   ],
+   "roles": [
+    "engineer",
+    "teacher",
+    "explainer",
+    "reviewer"
+   ],
+   "about": "technical educator: direct, measured",
+   "library": "shared"
+  },
+  {
+   "id": "AElJWPozA0yQRFqsLcYl",
+   "name": "Theo",
+   "gender": "male",
+   "accent": "british",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "documentary",
+    "narrator",
+    "storyteller"
+   ],
+   "about": "warm, calm British documentary narrator",
+   "library": "shared"
+  },
+  {
+   "id": "FHdWO7KrgI1s3BQNEc57",
+   "name": "Richard",
+   "gender": "male",
+   "accent": "british",
+   "age": "older",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "medium",
+   "pace": "slow",
+   "register": [
+    "narrator",
+    "authoritative"
+   ],
+   "roles": [
+    "lawyer",
+    "judge",
+    "advisor",
+    "narrator"
+   ],
+   "about": "cultured, warm, mature British",
+   "library": "shared"
+  },
+  {
+   "id": "v8vxwkdYqJX2eViRffhj",
+   "name": "Tatiana",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "peer",
+    "customer",
+    "buyer",
+    "host"
+   ],
+   "about": "casual, natural",
+   "library": "shared"
+  },
+  {
+   "id": "a1OczCXSqtrzJryFHE6V",
+   "name": "Roxy",
+   "gender": "female",
+   "accent": "american",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "high",
+   "pace": "fast",
+   "register": [
+    "conversational",
+    "playful"
+   ],
+   "roles": [
+    "podcaster",
+    "interviewer",
+    "ideas",
+    "host"
+   ],
+   "about": "witty podcast host",
+   "library": "shared"
+  },
+  {
+   "id": "r73qu5TeD43RhYKlLNaV",
+   "name": "Victoria",
+   "gender": "female",
+   "accent": "american",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "narrator",
+    "coach",
+    "meditation",
+    "presenter"
+   ],
+   "about": "soft, confident narrator",
+   "library": "shared"
+  },
+  {
+   "id": "SnONAtavs5NAyREX85gC",
+   "name": "Georgia K",
+   "gender": "female",
+   "accent": "british",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "medium",
+   "warmth": "medium",
+   "pace": "medium",
+   "register": [
+    "narrator"
+   ],
+   "roles": [
+    "storyteller",
+    "suspense",
+    "narrator",
+    "critic"
+   ],
+   "about": "polished, mysterious British storyteller",
+   "library": "shared"
+  },
+  {
+   "id": "tYqy4QAEXg3UsImea2OT",
+   "name": "Gonge",
+   "gender": "male",
+   "accent": "canadian",
+   "age": "older",
+   "pitch": "low",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "slow",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "mentor",
+    "grandparent",
+    "advisor",
+    "coach"
+   ],
+   "about": "calm older Canadian gentleman",
+   "library": "shared"
+  },
+  {
+   "id": "NkD1Umx6KiBF0f8QNJ8n",
+   "name": "Ramesh P",
+   "gender": "male",
+   "accent": "indian",
+   "age": "middle",
+   "pitch": "medium",
+   "energy": "high",
+   "warmth": "medium",
+   "pace": "fast",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "sales",
+    "pitch",
+    "negotiator"
+   ],
+   "about": "crisp, fast salesman",
+   "library": "shared"
+  },
+  {
+   "id": "hUNO5kTgDQcv71lF1QIw",
+   "name": "Justas",
+   "gender": "male",
+   "accent": "british",
+   "age": "young",
+   "pitch": "medium",
+   "energy": "low",
+   "warmth": "high",
+   "pace": "medium",
+   "register": [
+    "conversational"
+   ],
+   "roles": [
+    "peer",
+    "support",
+    "friend",
+    "host"
+   ],
+   "about": "calm, friendly British",
+   "library": "shared"
+  }
+ ],
+ "cast": {
+  "google": {
+   "director": "en-us-elio",
+   "claude": "en-us-elio",
+   "codex": "en-us-techagent-4",
+   "host": "erinome",
+   "voice": "erinome",
+   "conn": "erinome"
+  },
+  "elevenlabs": {
+   "director": "iP95p4xoKVk53GoZ742B",
+   "claude": "iP95p4xoKVk53GoZ742B",
+   "codex": "pqHfZKP75CvOlQylNhV4",
+   "host": "SAz9YHcvj6GT2YYXdXww",
+   "voice": "SAz9YHcvj6GT2YYXdXww",
+   "conn": "SAz9YHcvj6GT2YYXdXww"
+  }
+ }
+}

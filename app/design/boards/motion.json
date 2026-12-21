@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "motion",
+  "title": "How it moves (new)",
+  "order": 2,
+  "auto": false,
+  "description": "Everything that changes on screen moves, from one small set of springs. Try it, or watch the tour. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "motion"
+      ]
+    ],
+    "scenes": {
+      "motion": {
+        "rows": [
+          [
+            "01-try",
+            "02-demo"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "motion/01-try"
+    },
+    {
+      "frame": "motion/02-demo"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "about": "B124 to B126 replay: the event order and timing of the wedding room, 12 Dec (UTC), in ms from each window's first row, with every utterance replaced by made-up words of about the same length and the same addressing. Agents: Mango stands for Codex (a job agent with its own voice), Orchard for Wedding (the presenter), Claude is the director, Conn the host. talkover (15:49:49.424 to 15:50:05.621): Mango's 16.7 s clip; a one-word sound over it (a go-along word, dropped); then his 7.2 s turn, of which the live captions had no word until 5.7 s in, when the clip was cut on the call. request_1 (15:37:40.139 to 15:37:57.142) and request_2 (15:50:34.100 to 15:52:08.620): a request naming Mango that became nobody's task, and what followed it. paused_tour (15:47:42.627 to 15:49:24.285): Orchard's tour paused, turns to Claude and unnamed ones after them, Claude's lines, then Orchard's own lines.",
+  "talkover": {
+    "line": "Sam, I can name the garden page, but I cannot see the drawn board from here. I need a picture of the whole page to judge the layout, the pictures, and whether guests can read the plan at a glance.",
+    "clip_ms": 16700,
+    "rows": [
+      { "ms": 0, "type": "clip_started" },
+      { "ms": 2216, "type": "speech_started", "item": "s1" },
+      { "ms": 2947, "type": "speech_stopped", "item": "s1" },
+      { "ms": 3218, "type": "final", "item": "s1", "text": "Great." },
+      { "ms": 8374, "type": "speech_started", "item": "s2" },
+      { "ms": 14116, "type": "captions", "item": "s2", "text": "That is a bother Hey," },
+      { "ms": 15574, "type": "speech_stopped", "item": "s2" },
+      { "ms": 16197, "type": "final", "item": "s2", "text": "Mango keeps going. That is a bother. Hey, stop it please." }
+    ]
+  },
+  "request_1": [
+    { "ms": 0, "type": "speech_started", "item": "r1" },
+    { "ms": 5006, "type": "speech_stopped", "item": "r1" },
+    { "ms": 5174, "type": "speech_started", "item": "r2" },
+    { "ms": 5274, "type": "turn", "item": "r1", "text": "I'd like Mango to set up a second take on the seeds page." },
+    { "ms": 16510, "type": "speech_stopped", "item": "r2" },
+    { "ms": 17003, "type": "turn", "item": "r2", "text": "To show the seed rows and how they grow, to find, like, the current, like, style of it." }
+  ],
+  "request_2": [
+    { "ms": 0, "type": "speech_started", "item": "q1" },
+    { "ms": 75898, "type": "speech_stopped", "item": "q1" },
+    { "ms": 76321, "type": "speech_started", "item": "q2" },
+    { "ms": 78021, "type": "turn", "item": "q1", "text": "The real list of all the things to fix. And I want a separate page that would be made by Mango about all the things we should ask the seed shop, so we get the real details we need to order. Ideally it matches their own names and numbers, so the order goes through smoothly. So I want you to find the questions to ask, and then maybe a web page with a neat table of what we think is right." },
+    { "ms": 90522, "type": "speech_stopped", "item": "q2" },
+    { "ms": 90681, "type": "speech_started", "item": "q3" },
+    { "ms": 91021, "type": "turn", "item": "q2", "text": "So we could then have the right kind of facts to ask them to confirm, or to get what is missing. So that's a big ask for Mango." },
+    { "ms": 94020, "type": "speech_stopped", "item": "q3" },
+    { "ms": 94520, "type": "turn", "item": "q3", "text": "Very important on a new web page." }
+  ],
+  "paused_tour": [
+    { "ms": 0, "type": "turn", "text": "Claude, can you talk now?" },
+    { "ms": 3101, "type": "director_say", "text": "Yes, I'm here." },
+    { "ms": 5996, "type": "turn", "text": "can you talk now? Yes" },
+    { "ms": 41745, "type": "turn", "text": "Claude, are you still reading the shop page?" },
+    { "ms": 48582, "type": "director_say", "text": "Yes, I'm reading all of it." },
+    { "ms": 57246, "type": "turn", "text": "And what have you found so far?" },
+    { "ms": 87851, "type": "presenter_say", "text": "Sorry, I was stuck on the upload and went quiet. It is up now; checking it." },
+    { "ms": 88167, "type": "director_say", "text": "Orchard is still inside the upload." },
+    { "ms": 93585, "type": "presenter_say", "text": "The shop is still building it, about three minutes in. I will say when it lands." },
+    { "ms": 101658, "type": "director_done" }
+  ]
+}

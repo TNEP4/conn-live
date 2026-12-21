@@ -1,0 +1,2441 @@
+{
+  "project": {
+    "name": "Conn Live",
+    "description": "Conn Live: a voice-first room where one person works with a live host and several agents. These frames run the real app."
+  },
+  "folders": [
+    {
+      "name": "every-screen",
+      "title": "Every screen",
+      "description": "One board per area of the app, each state side by side"
+    },
+    {
+      "name": "archive",
+      "type": "archive"
+    }
+  ],
+  "boards": [
+    {
+      "name": "conn-live-today",
+      "title": "Conn Live today",
+      "description": "Start here: how to review, and the key screens. Every frame runs the real app code. One board per area sits below."
+    },
+    {
+      "name": "orbs",
+      "title": "Living orbs (latest)",
+      "description": "The latest orbs: Glass (picked 11 Dec), round 2, with every transition engineered. In the app since 11 Dec."
+    },
+    {
+      "name": "call",
+      "folder": "every-screen",
+      "title": "Call",
+      "description": "Joining, talking, agents at work, muted, on hold, ending. Runs the real app code."
+    },
+    {
+      "name": "agenda",
+      "folder": "every-screen",
+      "title": "Agenda and top bar",
+      "description": "Topics, outcomes, the time budget, the view menu. Runs the real app code."
+    },
+    {
+      "name": "agenda-redesign",
+      "folder": "every-screen",
+      "title": "Agenda dropdown, redesign (proposal)",
+      "description": "Nic, 15 Dec: one clear action on the right, a ... menu for the rest, no rows growing or collapsing. Today's dropdown first, then the proposal."
+    },
+    {
+      "name": "layouts",
+      "folder": "every-screen",
+      "title": "Layouts",
+      "description": "Talk, work, focus, review, and all three panes. Runs the real app code."
+    },
+    {
+      "name": "chat-reactions",
+      "folder": "every-screen",
+      "title": "Chat as reactions near the orbs",
+      "description": "Nic, 15 Dec: an agent's short line or reaction shows by its orb instead of in a side panel, and room events stop being messages from \"system\". Today first, then three options."
+    },
+    {
+      "name": "documents",
+      "folder": "every-screen",
+      "title": "Documents",
+      "description": "Reading, commenting, versions, editing, two side by side, one header row with a floating pill (B123). Runs the real app code."
+    },
+    {
+      "name": "stage-bar",
+      "folder": "every-screen",
+      "title": "One bar at the bottom of the stage",
+      "description": "Nic, 15 Dec: the URL pill, the tour bar and the view proposal stack at the bottom. Today first, then four ways to make them one bar. B picked and built: stage-bar-built runs the real app."
+    },
+    {
+      "name": "walkthrough",
+      "folder": "every-screen",
+      "title": "Presenting",
+      "description": "An agent walks you through a deck and takes questions. Runs the real app code."
+    },
+    {
+      "name": "kinds",
+      "folder": "every-screen",
+      "title": "On the stage",
+      "description": "Whiteboard, choices, diagrams, code, pages and apps. Runs the real app code."
+    },
+    {
+      "name": "panels",
+      "folder": "every-screen",
+      "title": "Panels",
+      "description": "Chat, private threads, transcript, telemetry, files. Runs the real app code."
+    },
+    {
+      "name": "settings",
+      "folder": "every-screen",
+      "title": "Settings",
+      "description": "The whole page, adding an agent, joining from a phone. Runs the real app code."
+    },
+    {
+      "name": "phone",
+      "folder": "every-screen",
+      "title": "Phone",
+      "description": "The same room on a phone. Runs the real app code."
+    },
+    {
+      "name": "edges",
+      "folder": "every-screen",
+      "title": "Edges",
+      "description": "Opening, reconnecting, ended, errors, an empty room. Runs the real app code."
+    },
+    {
+      "name": "orb-states",
+      "folder": "every-screen",
+      "title": "Orb states (default screen)",
+      "description": "The default room screen, orbs only, in every state. Row 1: the call (working floor). Row 2: presentation. Row 3: presentation + recording. Row 4: panel. Runs the real app code."
+    },
+    {
+      "name": "room-status",
+      "folder": "every-screen",
+      "title": "Room status (proposal)",
+      "description": "21 Dec, for approval: no mode badge. Row 1: the room's status lives in the clock (A). Row 2: muted said once; Still hearing you reduced to a Done."
+    },
+    {
+      "name": "s15-ui",
+      "folder": "every-screen",
+      "title": "Test 3 fixes (S15)",
+      "description": "17 Dec test 3, B195-B201: a burst is one still bubble, the mention orb on the line, Conn's caption tag, Conn blank while another agent speaks, chat in post order without tool rows. Runs the real app code."
+    },
+    {
+      "name": "s17-ui",
+      "folder": "every-screen",
+      "title": "Test 5 fixes (S17)",
+      "description": "17 Dec test 5, B227-B233: the caption alone with a larger speaker, your last line corrected in the chat, the proposal pill's divider, the composer focus, thinking cards, logos at Claude's weight, Conn's Gemini voices, makers' marks and voice avatars. Runs the real app code."
+    },
+    {
+      "name": "s18-board",
+      "folder": "every-screen",
+      "title": "Test 6 board fixes (S18)",
+      "description": "17 Dec test 6, B256-B259: the whiteboard as a timeline built by the sections helper, the view eased to the vote section, and one colour per agent, its orb's. Runs the real app code.",
+      "type": "surface"
+    },
+    {
+      "name": "s18-room",
+      "folder": "every-screen",
+      "title": "Test 6 fixes (S18)",
+      "description": "17 Dec test 6, B260-B265: a website opened as a tab (band.ai refuses framing: Open in browser, and its link in the chat), the Codex logo at x1.6 and Neon in Antigravity's own mark. Runs the real app code."
+    },
+    {
+      "name": "s19-tour",
+      "folder": "every-screen",
+      "title": "Test 7 fixes (S19)",
+      "description": "17 Dec test 7, B279: no status pill above the orbs while they show (it rides in the top bar with the orbs hidden), the tour controls shown only with the pointer over the stage, and a cue in the top bar: Alpha presents · 7/23 · waiting. Runs the real app code."
+    },
+    {
+      "name": "motion",
+      "title": "How it moves (new)",
+      "description": "Everything that changes on screen moves, from one small set of springs. Try it, or watch the tour. Runs the real app code."
+    },
+    {
+      "name": "logo",
+      "title": "The logo (new)",
+      "description": "Conn's orb as the logo, in its own colour (3, chosen 11 Dec): in a call, through a whole call, away from the room, the tab icon, the app icons."
+    },
+    {
+      "name": "orbs-round-1",
+      "folder": "archive",
+      "title": "Orbs, round 1 (old)",
+      "description": "Round 1 of the glass orbs, 11 Dec: three directions. Nic picked A, Glass. Kept for reference.",
+      "type": "archive"
+    },
+    {
+      "name": "spec",
+      "title": "What Conn does (new)",
+      "description": "Two specs: what is new in the 11 Dec version, and everything Conn does so far. Links jump to each screen.",
+      "type": "surface"
+    }
+  ],
+  "scenes": [
+    {
+      "name": "about",
+      "frames": 3
+    },
+    {
+      "name": "agenda",
+      "frames": 7,
+      "note": "# Agenda and top bar\n\n7 frames.\n\nCode: `topbar.tsx, agenda.tsx, viewmenu.tsx`"
+    },
+    {
+      "name": "agenda-redesign",
+      "frames": 5
+    },
+    {
+      "name": "archive",
+      "frames": 2
+    },
+    {
+      "name": "call",
+      "frames": 19,
+      "note": "# Call\n\n19 frames.\n\nCode: `call.tsx, crew.tsx, presence.tsx`"
+    },
+    {
+      "name": "chat-reactions",
+      "frames": 5
+    },
+    {
+      "name": "edges",
+      "frames": 9,
+      "note": "# Edges\n\n9 frames.\n\nCode: `App.tsx, toast.tsx`"
+    },
+    {
+      "name": "kinds",
+      "frames": 11,
+      "note": "# On the stage\n\n11 frames.\n\nCode: `whiteboard.tsx, renderers/`"
+    },
+    {
+      "name": "layouts",
+      "frames": 6,
+      "note": "# Layouts\n\n6 frames.\n\nCode: `App.tsx`"
+    },
+    {
+      "name": "logo",
+      "frames": 6,
+      "note": "**The logo is Conn's orb, in its own colour (3).** Chosen on 11 Dec.\n\n- [In a call](goto:logo/04-in-a-call) and [through a whole call](goto:logo/05-a-whole-call): press P to compare it with 1 and 1 + 3.\n- [Away from the room](goto:logo/07-away-from-the-room): an invitation, a shared document, a notification.\n- [The three versions](goto:logo/01-mark), the [tab icon](goto:logo/02-tab-icon) and the [app icons](goto:logo/03-app-icons)."
+    },
+    {
+      "name": "motion",
+      "frames": 2,
+      "note": "**Everything that changes now moves.** [Try it](goto:motion/01-try): press P, then click fast. Or [watch the tour](goto:motion/02-demo).\n\n**What to look for**\n- **Panes** open from the edge they share and push the call aside.\n- **An orb is one orb.** From the circle to the top bar and back, it never blinks out.\n- **Captions** land word by word. The line before steps up and back.\n- **Change your mind halfway.** Nothing jumps, it turns round.\n- **The text you read** stays on the same line when the page gets wider.\n\nAlso new: the command bar sits lower, 14 px above the edge."
+    },
+    {
+      "name": "orb-states",
+      "frames": 23,
+      "note": "# Orb states\n\nThe default room screen (orbs only: no stage, no panel) in every state, across the dials. Runs the real app code."
+    },
+    {
+      "name": "orb-status",
+      "frames": 6
+    },
+    {
+      "name": "orbs",
+      "frames": 9,
+      "note": "**This is the latest.** Glass, after your notes of 11 Dec.\n\n**Transitions:** [try them](goto:orbs/transitions) (press P, then click any state), or see them [frame by frame](goto:orbs/in-between).\n\n**Your notes, done:** [before and after](goto:orbs/03-what-changed)\n- The light inside follows the rings.\n- Resting: dark shadows, calm lines that breathe.\n- Reading: a clear glass bar.\n- Writing: an endless line.\n- Away: new.\n\n**In the app since 11 Dec.** These frames run the same code as the room. Resting uses calm lines and Away uses stepped back; the [other options](goto:orbs/04-resting-and-away) are still here."
+    },
+    {
+      "name": "orbs-v1",
+      "frames": 11,
+      "brief": "design/scenes/orbs-v1/_brief.md",
+      "title": "Conn: living orbs (v3)",
+      "description": "Round 3 of the orbs (Nic, 11 Dec). The dotted crew and Conn's letter did not convince. Go back to the look of the first glass voice orb, for every agent, branded with each one's colour and logo, and make who is doing what clear at a glance. Three directions with the same states. Proposal only: nothi",
+      "note": "**Round 1, 11 Dec.** Nic picked A, Glass: \"my favourite one by far\". Round 2 is on the [Living orbs](goto:orbs/01-live) board.\n\n**Two rules**\n- **Colour and logo say who.** They never change.\n- **Rings and light say what.** The brightest orb is the one speaking. Green is your voice. Amber means it needs you.\n\n**Three directions:** A Glass, B Lit from inside, C Rings only.\n\n**My pick: B for the agents, with Conn as the pearl from A.** At rest only the logos are lit, so the speaker stands out.\n\nStart with [the live one](goto:orbs-v1/01-live)."
+    },
+    {
+      "name": "panels",
+      "frames": 14,
+      "note": "# Panels\n\n13 frames.\n\nCode: `panel.tsx, chat.tsx, threads.tsx, transcript.tsx, telemetry.tsx`"
+    },
+    {
+      "name": "phone",
+      "frames": 11,
+      "note": "# Phone\n\n10 frames.\n\nCode: `phone.tsx`"
+    },
+    {
+      "name": "room-status",
+      "frames": 9,
+      "note": "# Room status (proposal)\n\n**No badge.** The floor and recording stop being chrome and become the room's status: kept in the clock, heard when they change.\n\n**Row 1, proposal A**\n- Not recording: nothing shows. The clock's dot goes grey (today it pulses red whenever the call is live).\n- Recording: the clock's dot turns red. A red dot now means one thing.\n- The floor changes: one quiet line under Conn for 4 seconds, and Conn says it if the change came from someone else.\n- Click the clock: the room's status (floor, recording) next to the time.\n\n**Row 2, your other comments**\n- Muted is said once, on the button that unmutes.\n- Still hearing you: keep the escape hatch, drop the line. A Done at the end of your words."
+    },
+    {
+      "name": "s15-ui",
+      "frames": 6
+    },
+    {
+      "name": "s16-ui",
+      "frames": 1
+    },
+    {
+      "name": "s17-ui",
+      "frames": 13,
+      "note": "S17, after Test 5 (17 Dec): the room's UI rows B227 to B233 (docs/backlog.md), built on fix/s17-ui. Each frame is the real app in that state, except the orb marks and the voice avatars, which lay the real components out side by side."
+    },
+    {
+      "name": "s18-board",
+      "frames": 3,
+      "note": "S18, after Test 6 (17 Dec): the whiteboard rows B256 to B259 (docs/backlog.md), built on fix/s18-board. The board in these frames is drawn by the room's own sections helper (server/board.mjs, via fixtures/s18-board.mjs): four sections of the naming room, left to right, 160 apart, tops aligned, each as tall as its content."
+    },
+    {
+      "name": "s18-room",
+      "frames": 2,
+      "note": "S18, after Test 6 (17 Dec): B260 and B264 (a website opened as a tab, page.open: band.ai refuses being framed, so its tab offers Open in browser and Conn posts its link in the chat) and B265 (the Codex logo held at x1.6, Neon in Antigravity's own mark), built on fix/s18-room. The first frame is the real app in that state; the marks lay the real orbs out side by side."
+    },
+    {
+      "name": "s19-tour",
+      "frames": 3,
+      "note": "S19, after Test 7 (17 Dec): B279. The status pill above the orbs is gone while the orbs show (each orb wears its own status); it rides in the top bar only when the orbs are hidden. The tour controls at the foot of the stage stay out of sight until the pointer is over the stage, and fade in and out; the top bar keeps a small cue beside the agenda pill (\"Alpha presents · 7/23 · waiting\"). Built on fix/s19-tour; every frame runs the real app."
+    },
+    {
+      "name": "settings",
+      "frames": 3,
+      "note": "# Settings\n\n3 frames.\n\nCode: `settings.tsx, agents.tsx, join-phone.tsx`"
+    },
+    {
+      "name": "site",
+      "frames": 9
+    },
+    {
+      "name": "spec",
+      "frames": 2
+    },
+    {
+      "name": "stage",
+      "frames": 15,
+      "note": "# Documents\n\n15 frames.\n\nCode: `artifacts.tsx, stage-dock.tsx, doc.tsx, doc-comments.tsx`"
+    },
+    {
+      "name": "stage-bar",
+      "frames": 5
+    },
+    {
+      "name": "stage-bar-built",
+      "frames": 8,
+      "note": "# Stage bar, built (option B)\n\n8 frames: the real app, booted in a state (05 to 08: the review round, 15 Dec).\n\nCode: `stage-bar.tsx, walkthrough.tsx, lib/stage-bar.ts, lib/proposal.ts, renderers/media.tsx, artifacts.tsx`"
+    },
+    {
+      "name": "walkthrough",
+      "frames": 5,
+      "note": "# Presenting\n\n5 frames.\n\nCode: `walkthrough.tsx`"
+    }
+  ],
+  "frames": [
+    {
+      "id": "about/01-read-me",
+      "file": "design/scenes/about/01-read-me.tsx",
+      "kind": "tsx",
+      "scene": "about",
+      "title": "Conn Live today",
+      "intent": "notes",
+      "contentWidth": 760
+    },
+    {
+      "id": "about/02-what-shipped",
+      "file": "design/scenes/about/02-what-shipped.tsx",
+      "kind": "tsx",
+      "scene": "about",
+      "title": "What shipped, 10 Dec",
+      "description": "Every change in the 10 Dec release, grouped by where you notice it, with a link to the frame that shows it",
+      "intent": "notes",
+      "contentWidth": 1280
+    },
+    {
+      "id": "about/03-what-shipped-11-dec",
+      "file": "design/scenes/about/03-what-shipped-11-dec.tsx",
+      "kind": "tsx",
+      "scene": "about",
+      "title": "What shipped, 11 Dec",
+      "description": "The living orbs in the real app, and the last open items of the round 4 feedback",
+      "intent": "notes",
+      "contentWidth": 1280
+    },
+    {
+      "id": "agenda-redesign/01-one-action",
+      "file": "design/scenes/agenda-redesign/01-one-action.tsx",
+      "kind": "tsx",
+      "scene": "agenda-redesign",
+      "title": "One action per row",
+      "viewport": "laptop",
+      "description": "Proposal (Nic, 15 Dec): every row is one height, with one action on the right that depends on its state, and a ... menu for the rest."
+    },
+    {
+      "id": "agenda-redesign/02-the-menu",
+      "file": "design/scenes/agenda-redesign/02-the-menu.tsx",
+      "kind": "tsx",
+      "scene": "agenda-redesign",
+      "title": "The ... menu",
+      "viewport": "laptop",
+      "description": "Every other move lives in the row's ... menu, so the rows stay one line of controls."
+    },
+    {
+      "id": "agenda-redesign/03-details",
+      "file": "design/scenes/agenda-redesign/03-details.tsx",
+      "kind": "tsx",
+      "scene": "agenda-redesign",
+      "title": "Details without growing a row",
+      "viewport": "laptop",
+      "description": "Show details opens the topic in the dropdown itself, with a way back; no row grows or collapses."
+    },
+    {
+      "id": "agenda-redesign/04-closing",
+      "file": "design/scenes/agenda-redesign/04-closing.tsx",
+      "kind": "tsx",
+      "scene": "agenda-redesign",
+      "title": "Closing a topic in place",
+      "viewport": "laptop",
+      "description": "Close turns the row's second line into the outcome field; the row keeps its height."
+    },
+    {
+      "id": "agenda-redesign/05-every-state",
+      "file": "design/scenes/agenda-redesign/05-every-state.tsx",
+      "kind": "tsx",
+      "scene": "agenda-redesign",
+      "title": "Every state, at rest and on hover",
+      "viewport": "laptop",
+      "description": "Each state's row alone, at rest and with the pointer over it."
+    },
+    {
+      "id": "agenda/01-agenda",
+      "file": "design/scenes/agenda/01-agenda.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "The agenda",
+      "viewport": "laptop",
+      "description": "One title and one line per item. Green is done, blue is now."
+    },
+    {
+      "id": "agenda/02-agenda-open-item",
+      "file": "design/scenes/agenda/02-agenda-open-item.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "An item's details",
+      "viewport": "laptop",
+      "description": "A click on a row opens it inside the dropdown: the whole topic and its outcome, with All topics to go back."
+    },
+    {
+      "id": "agenda/03-outcome-to-confirm",
+      "file": "design/scenes/agenda/03-outcome-to-confirm.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "An outcome to confirm",
+      "viewport": "laptop",
+      "description": "An agent closed the item; you confirm what was decided."
+    },
+    {
+      "id": "agenda/04-time-budget",
+      "file": "design/scenes/agenda/04-time-budget.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "The time budget",
+      "viewport": "laptop",
+      "description": "Click the clock to set or extend it."
+    },
+    {
+      "id": "agenda/05-over-time",
+      "file": "design/scenes/agenda/05-over-time.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "Over time",
+      "viewport": "laptop",
+      "description": "The clock turns red when the budget is spent."
+    },
+    {
+      "id": "agenda/06-view-menu",
+      "file": "design/scenes/agenda/06-view-menu.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "The view menu",
+      "viewport": "laptop",
+      "description": "Four layouts and every panel, with their shortcuts."
+    },
+    {
+      "id": "agenda/07-no-agenda",
+      "file": "design/scenes/agenda/07-no-agenda.tsx",
+      "kind": "tsx",
+      "scene": "agenda",
+      "title": "A room with no agenda",
+      "viewport": "laptop",
+      "description": "The top bar without an agenda or a budget."
+    },
+    {
+      "id": "archive/logo-1-in-a-call",
+      "file": "design/scenes/archive/logo-1-in-a-call.tsx",
+      "kind": "tsx",
+      "scene": "archive",
+      "title": "Logo 1 in a call (grey)",
+      "viewport": "laptop",
+      "description": "Retired 11 Dec: Nic chose 3, in colour."
+    },
+    {
+      "id": "archive/logo-orb-comes-out",
+      "file": "design/scenes/archive/logo-orb-comes-out.tsx",
+      "kind": "tsx",
+      "scene": "archive",
+      "title": "Logo idea: the orb comes out of the logo",
+      "viewport": "laptop",
+      "description": "Retired 11 Dec: Nic keeps the orbs as they are."
+    },
+    {
+      "id": "call/01-ready",
+      "file": "design/scenes/call/01-ready.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Before joining",
+      "viewport": "laptop",
+      "description": "The room is open; the microphone is off until you press Join."
+    },
+    {
+      "id": "call/02-connecting",
+      "file": "design/scenes/call/02-connecting.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Connecting",
+      "viewport": "laptop",
+      "description": "Between pressing Join and the first word."
+    },
+    {
+      "id": "call/03-you-speak",
+      "file": "design/scenes/call/03-you-speak.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "You are speaking",
+      "viewport": "laptop",
+      "description": "Your words appear while you talk. The crew listens."
+    },
+    {
+      "id": "call/04-conn-speaking",
+      "file": "design/scenes/call/04-conn-speaking.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Conn is speaking",
+      "viewport": "laptop",
+      "description": "The host talks; Stop appears in the dock."
+    },
+    {
+      "id": "call/05-agent-speaking",
+      "file": "design/scenes/call/05-agent-speaking.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent is speaking",
+      "viewport": "laptop",
+      "description": "Neon has the floor and says its answer aloud, in its own voice and colour."
+    },
+    {
+      "id": "call/06-agents-working",
+      "file": "design/scenes/call/06-agents-working.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Agents working while you talk",
+      "viewport": "laptop",
+      "description": "Claude writes, Alpha reads, Neon thinks. The task strip sits at the top."
+    },
+    {
+      "id": "call/07-conn-thinking",
+      "file": "design/scenes/call/07-conn-thinking.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Conn is thinking",
+      "viewport": "laptop",
+      "description": "A short wait before the host answers."
+    },
+    {
+      "id": "call/08-model-limit",
+      "file": "design/scenes/call/08-model-limit.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent hit its model limit",
+      "viewport": "laptop",
+      "description": "The orb says so, with the reset date, so silence never reads as absence."
+    },
+    {
+      "id": "call/09-agent-offline",
+      "file": "design/scenes/call/09-agent-offline.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent is offline",
+      "viewport": "laptop",
+      "description": "Alpha has no live session: two tasks wait for it. Claude is away too."
+    },
+    {
+      "id": "call/10-muted",
+      "file": "design/scenes/call/10-muted.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "You are muted",
+      "viewport": "laptop",
+      "description": "You can listen; the agents know and keep going."
+    },
+    {
+      "id": "call/11-on-hold",
+      "file": "design/scenes/call/11-on-hold.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "On hold",
+      "viewport": "laptop",
+      "description": "Pause: nobody speaks and the microphone is off. Agents keep working."
+    },
+    {
+      "id": "call/12-conn-quiet",
+      "file": "design/scenes/call/12-conn-quiet.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Conn is quiet",
+      "viewport": "laptop",
+      "description": "Conn listens and speaks only when you name it."
+    },
+    {
+      "id": "call/13-still-hearing",
+      "file": "design/scenes/call/13-still-hearing.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Still hearing you",
+      "viewport": "laptop",
+      "description": "After fifteen seconds of open speech, Done lets you end your turn by hand."
+    },
+    {
+      "id": "call/14-pause-to-think",
+      "file": "design/scenes/call/14-pause-to-think.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "A moment to think",
+      "viewport": "laptop",
+      "description": "Conn asks one question and the room goes quiet until you speak."
+    },
+    {
+      "id": "call/15-captions-menu",
+      "file": "design/scenes/call/15-captions-menu.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Whose captions show",
+      "viewport": "laptop",
+      "description": "Right-click Captions: everyone, just you, or just the agents."
+    },
+    {
+      "id": "call/16-agent-menu",
+      "file": "design/scenes/call/16-agent-menu.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent's menu",
+      "viewport": "laptop",
+      "description": "Right-click an orb: chat, nudge, mute, pause, or open its latest work."
+    },
+    {
+      "id": "call/17-end-confirm",
+      "file": "design/scenes/call/17-end-confirm.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "Ending the session",
+      "viewport": "laptop",
+      "description": "End asks once more. It goes back by itself after five seconds."
+    },
+    {
+      "id": "call/18-agent-toast",
+      "file": "design/scenes/call/18-agent-toast.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent changed the view",
+      "viewport": "laptop",
+      "description": "Every change an agent makes on screen says who and why, with Undo."
+    },
+    {
+      "id": "call/19-agent-suggestion",
+      "file": "design/scenes/call/19-agent-suggestion.tsx",
+      "kind": "tsx",
+      "scene": "call",
+      "title": "An agent suggests a view",
+      "viewport": "laptop",
+      "description": "While you are looking at something, an agent suggests instead of switching: a chip in the stage bar (option B, 15 Dec), its sentence on hover."
+    },
+    {
+      "id": "chat-reactions/01-today",
+      "file": "design/scenes/chat-reactions/01-today.tsx",
+      "kind": "tsx",
+      "scene": "chat-reactions",
+      "title": "Today: chat in the side panel",
+      "viewport": "laptop",
+      "description": "The real app (Nic, 15 Dec): every written line, an agent's answer or the agenda moving, lands in the chat panel beside the stage. The agenda's moves arrive from \"system\" with an empty grey avatar."
+    },
+    {
+      "id": "chat-reactions/02-room-events",
+      "file": "design/scenes/chat-reactions/02-room-events.tsx",
+      "kind": "tsx",
+      "scene": "chat-reactions",
+      "title": "Room events: \"system\" messages vs event rows",
+      "viewport": "laptop",
+      "description": "Nic, 15 Dec: no messages from \"system\". The agenda moving becomes one muted row with the agenda icon and who did it; agents' own lines stay theirs."
+    },
+    {
+      "id": "chat-reactions/a-fading-bubble",
+      "file": "design/scenes/chat-reactions/a-fading-bubble.tsx",
+      "kind": "tsx",
+      "scene": "chat-reactions",
+      "title": "A. A bubble by the orb that fades",
+      "viewport": "monitor",
+      "description": "Option A (Nic, 15 Dec): an agent's written line hangs under its orb in the top bar for a few seconds, then fades into the orb. Long ones show two lines and Open in chat.",
+      "variantGroup": "chat-reactions",
+      "variant": "a"
+    },
+    {
+      "id": "chat-reactions/b-ticker-under-orb",
+      "file": "design/scenes/chat-reactions/b-ticker-under-orb.tsx",
+      "kind": "tsx",
+      "scene": "chat-reactions",
+      "title": "B. A short ticker under the orb",
+      "viewport": "monitor",
+      "description": "Option B (Nic, 15 Dec): in orb layout, what an agent writes runs as a short ticker under its orb, three lines at most, the oldest fading out. Long messages fold to one line and Open in chat.",
+      "variantGroup": "chat-reactions",
+      "variant": "b"
+    },
+    {
+      "id": "chat-reactions/c-reaction-burst",
+      "file": "design/scenes/chat-reactions/c-reaction-burst.tsx",
+      "kind": "tsx",
+      "scene": "chat-reactions",
+      "title": "C. Reactions burst from the orb",
+      "viewport": "monitor",
+      "description": "Option C (Nic, 15 Dec): a short reply becomes a reaction that rises from the agent's orb and fades; anything longer leaves a badge on the orb and a peek on hover. The agenda pill says its own moves.",
+      "variantGroup": "chat-reactions",
+      "variant": "c"
+    },
+    {
+      "id": "edges/01-opening",
+      "file": "design/scenes/edges/01-opening.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "Opening the room",
+      "viewport": "laptop",
+      "description": "The first moment, before the room answers."
+    },
+    {
+      "id": "edges/02-no-server",
+      "file": "design/scenes/edges/02-no-server.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "The server is not running",
+      "viewport": "laptop"
+    },
+    {
+      "id": "edges/03-reconnecting",
+      "file": "design/scenes/edges/03-reconnecting.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "Reconnecting",
+      "viewport": "laptop",
+      "description": "The stream dropped; it catches up by itself."
+    },
+    {
+      "id": "edges/04-watching",
+      "file": "design/scenes/edges/04-watching.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "Open in another tab",
+      "viewport": "laptop",
+      "description": "This tab watches. Take over moves the call here."
+    },
+    {
+      "id": "edges/05-call-dropped",
+      "file": "design/scenes/edges/05-call-dropped.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "The call dropped",
+      "viewport": "laptop",
+      "description": "Press the mic to come back; everything is kept."
+    },
+    {
+      "id": "edges/06-mic-blocked",
+      "file": "design/scenes/edges/06-mic-blocked.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "The microphone is blocked",
+      "viewport": "laptop"
+    },
+    {
+      "id": "edges/07-ended",
+      "file": "design/scenes/edges/07-ended.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "The session is over",
+      "viewport": "laptop",
+      "description": "The room stays open to read."
+    },
+    {
+      "id": "edges/08-empty-room",
+      "file": "design/scenes/edges/08-empty-room.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "A brand new room",
+      "viewport": "laptop",
+      "description": "No documents, no chat, no agents but Claude."
+    },
+    {
+      "id": "edges/09-error",
+      "file": "design/scenes/edges/09-error.tsx",
+      "kind": "tsx",
+      "scene": "edges",
+      "title": "Something failed",
+      "viewport": "laptop",
+      "description": "An error says what failed, in one line."
+    },
+    {
+      "id": "kinds/01-whiteboard",
+      "file": "design/scenes/kinds/01-whiteboard.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "Whiteboard",
+      "viewport": "laptop",
+      "description": "You and the agents draw on the same board."
+    },
+    {
+      "id": "kinds/02-choices",
+      "file": "design/scenes/kinds/02-choices.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "A choice to make",
+      "viewport": "laptop",
+      "description": "An agent puts options on screen. Click one, or say it."
+    },
+    {
+      "id": "kinds/03-choice-made",
+      "file": "design/scenes/kinds/03-choice-made.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "A choice made",
+      "viewport": "laptop",
+      "description": "The pick is recorded on the card."
+    },
+    {
+      "id": "kinds/04-ladder",
+      "file": "design/scenes/kinds/04-ladder.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "An explanation in levels",
+      "viewport": "laptop",
+      "description": "One idea, from the plain fact to the reason."
+    },
+    {
+      "id": "kinds/05-diagram",
+      "file": "design/scenes/kinds/05-diagram.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "A diagram",
+      "viewport": "laptop",
+      "description": "Drawn from a few lines of text."
+    },
+    {
+      "id": "kinds/06-code",
+      "file": "design/scenes/kinds/06-code.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "Code",
+      "viewport": "laptop",
+      "description": "A file, with line numbers."
+    },
+    {
+      "id": "kinds/07-chart",
+      "file": "design/scenes/kinds/07-chart.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "An image or chart",
+      "viewport": "laptop",
+      "description": "A drawing an agent made."
+    },
+    {
+      "id": "kinds/08-page",
+      "file": "design/scenes/kinds/08-page.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "A page an agent made",
+      "viewport": "laptop",
+      "description": "An HTML page, running inside the stage."
+    },
+    {
+      "id": "kinds/09-local-app",
+      "file": "design/scenes/kinds/09-local-app.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "Your local app",
+      "viewport": "laptop",
+      "description": "Anything on localhost opens as an app, its address in the bar at the stage's foot (Reload and Open behind its ...)."
+    },
+    {
+      "id": "kinds/10-blocked-site",
+      "file": "design/scenes/kinds/10-blocked-site.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "A site that refuses",
+      "viewport": "laptop",
+      "description": "Some sites cannot be shown inside another app."
+    },
+    {
+      "id": "kinds/11-image-loading",
+      "file": "design/scenes/kinds/11-image-loading.tsx",
+      "kind": "tsx",
+      "scene": "kinds",
+      "title": "An image on its way",
+      "viewport": "laptop",
+      "description": "An image job shows as a tab until the picture lands."
+    },
+    {
+      "id": "layouts/01-talk",
+      "file": "design/scenes/layouts/01-talk.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Talk",
+      "viewport": "laptop",
+      "description": "The call alone."
+    },
+    {
+      "id": "layouts/02-work",
+      "file": "design/scenes/layouts/02-work.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Work",
+      "viewport": "laptop",
+      "description": "The call beside the document."
+    },
+    {
+      "id": "layouts/03-focus",
+      "file": "design/scenes/layouts/03-focus.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Focus",
+      "viewport": "laptop",
+      "description": "The document alone; the call becomes a pill in the top bar."
+    },
+    {
+      "id": "layouts/04-review",
+      "file": "design/scenes/layouts/04-review.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Review",
+      "viewport": "laptop",
+      "description": "The document and the chat side by side."
+    },
+    {
+      "id": "layouts/05-call-and-chat",
+      "file": "design/scenes/layouts/05-call-and-chat.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Call and chat",
+      "viewport": "laptop",
+      "description": "The call with the chat beside it."
+    },
+    {
+      "id": "layouts/06-everything",
+      "file": "design/scenes/layouts/06-everything.tsx",
+      "kind": "tsx",
+      "scene": "layouts",
+      "title": "Call, document and chat",
+      "viewport": "monitor",
+      "description": "All three on a wide screen."
+    },
+    {
+      "id": "logo/01-mark",
+      "file": "design/scenes/logo/01-mark.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "The logo in the top bar",
+      "viewport": "laptop",
+      "description": "Three versions of the mark beside the name, at real size and enlarged, on dark and on light. 3 is in the app."
+    },
+    {
+      "id": "logo/02-tab-icon",
+      "file": "design/scenes/logo/02-tab-icon.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "The tab icon, in every state",
+      "viewport": "laptop",
+      "description": "The icon of the browser tab as the room changes, at the sizes a browser shows, in dark and light tab bars. B121: an agent speaking turns the whole tab orb into its own, inside and ring, and it glides back to Conn's blue."
+    },
+    {
+      "id": "logo/03-app-icons",
+      "file": "design/scenes/logo/03-app-icons.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "The app's icons",
+      "viewport": "laptop",
+      "description": "The same orb on a phone's home screen, in an app list, and large."
+    },
+    {
+      "id": "logo/04-in-a-call",
+      "file": "design/scenes/logo/04-in-a-call.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "The logo in a call",
+      "viewport": "laptop",
+      "description": "The same moment. The logo has Conn's own colour, like the orbs of the call."
+    },
+    {
+      "id": "logo/05-a-whole-call",
+      "file": "design/scenes/logo/05-a-whole-call.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "A whole call, with each logo",
+      "viewport": "laptop-tall",
+      "description": "The real room goes from closed to joined to over, by itself. Press P, then click a version to put it in the top bar."
+    },
+    {
+      "id": "logo/07-away-from-the-room",
+      "file": "design/scenes/logo/07-away-from-the-room.tsx",
+      "kind": "tsx",
+      "scene": "logo",
+      "title": "Away from the room",
+      "viewport": "laptop",
+      "description": "Where the big orb is not there to help: an invitation, a shared document, a notification. Examples, not built."
+    },
+    {
+      "id": "motion/01-try",
+      "file": "design/scenes/motion/01-try.tsx",
+      "kind": "tsx",
+      "scene": "motion",
+      "title": "Try every move",
+      "viewport": "laptop-tall",
+      "description": "Press P, then click anything, as fast as you like. Until you click, it plays on its own."
+    },
+    {
+      "id": "motion/02-demo",
+      "file": "design/scenes/motion/02-demo.tsx",
+      "kind": "tsx",
+      "scene": "motion",
+      "title": "A short tour, on its own",
+      "viewport": "laptop-tall",
+      "description": "Every kind of move in forty seconds, with a line that says what you see. It starts again by itself."
+    },
+    {
+      "id": "orb-states/01-ready",
+      "file": "design/scenes/orb-states/01-ready.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Ready (before Join)",
+      "viewport": "laptop",
+      "description": "The room is open, nobody has joined; the mic is off."
+    },
+    {
+      "id": "orb-states/02-starting",
+      "file": "design/scenes/orb-states/02-starting.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Starting (connecting)",
+      "viewport": "laptop",
+      "description": "Between Join and the first word."
+    },
+    {
+      "id": "orb-states/03-live-idle",
+      "file": "design/scenes/orb-states/03-live-idle.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Live, quiet",
+      "viewport": "laptop",
+      "description": "Joined, nobody talking. Working floor, not recording."
+    },
+    {
+      "id": "orb-states/04-you-speak",
+      "file": "design/scenes/orb-states/04-you-speak.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "You are speaking",
+      "viewport": "laptop",
+      "description": "Nic talks; the room listens."
+    },
+    {
+      "id": "orb-states/05-conn-speaking",
+      "file": "design/scenes/orb-states/05-conn-speaking.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Conn is speaking",
+      "viewport": "laptop",
+      "description": "The host answers."
+    },
+    {
+      "id": "orb-states/06-agent-active",
+      "file": "design/scenes/orb-states/06-agent-active.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "An agent is speaking (active orb)",
+      "viewport": "laptop",
+      "description": "Alpha holds the floor and speaks."
+    },
+    {
+      "id": "orb-states/07-working",
+      "file": "design/scenes/orb-states/07-working.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Agents working",
+      "viewport": "laptop",
+      "description": "Agents busy in the background, nobody speaking."
+    },
+    {
+      "id": "orb-states/08-muted",
+      "file": "design/scenes/orb-states/08-muted.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Muted",
+      "viewport": "laptop",
+      "description": "Nic is muted; the room keeps going."
+    },
+    {
+      "id": "orb-states/09-paused",
+      "file": "design/scenes/orb-states/09-paused.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Paused (on hold)",
+      "viewport": "laptop",
+      "description": "Nobody speaks, the mic is off; agents keep working."
+    },
+    {
+      "id": "orb-states/10-stopped",
+      "file": "design/scenes/orb-states/10-stopped.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Stopped (call ended)",
+      "viewport": "laptop",
+      "description": "The call is over."
+    },
+    {
+      "id": "orb-states/11-pres-idle",
+      "file": "design/scenes/orb-states/11-pres-idle.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Presentation, quiet",
+      "viewport": "laptop",
+      "description": "Floor: presentation. Not recording."
+    },
+    {
+      "id": "orb-states/12-pres-active",
+      "file": "design/scenes/orb-states/12-pres-active.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Presentation: the presenter speaks",
+      "viewport": "laptop",
+      "description": "Alpha presents; everyone else waits."
+    },
+    {
+      "id": "orb-states/13-pres-muted",
+      "file": "design/scenes/orb-states/13-pres-muted.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Presentation, muted",
+      "viewport": "laptop",
+      "description": "Nic listens with the mic off while Alpha presents."
+    },
+    {
+      "id": "orb-states/14-pres-paused",
+      "file": "design/scenes/orb-states/14-pres-paused.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Presentation, paused",
+      "viewport": "laptop",
+      "description": "The presentation is on hold."
+    },
+    {
+      "id": "orb-states/15-rec-idle",
+      "file": "design/scenes/orb-states/15-rec-idle.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Recording, quiet",
+      "viewport": "laptop",
+      "description": "Presentation and recording on, before the presenter starts."
+    },
+    {
+      "id": "orb-states/16-rec-active",
+      "file": "design/scenes/orb-states/16-rec-active.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Recording: the presenter speaks",
+      "viewport": "laptop",
+      "description": "Recording on; nothing interrupts the presenter."
+    },
+    {
+      "id": "orb-states/17-rec-muted",
+      "file": "design/scenes/orb-states/17-rec-muted.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Recording, muted",
+      "viewport": "laptop",
+      "description": "Recording on, Nic muted."
+    },
+    {
+      "id": "orb-states/18-rec-paused",
+      "file": "design/scenes/orb-states/18-rec-paused.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Recording, paused",
+      "viewport": "laptop",
+      "description": "Recording on, the room on hold."
+    },
+    {
+      "id": "orb-states/19-panel-idle",
+      "file": "design/scenes/orb-states/19-panel-idle.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Panel floor, quiet",
+      "viewport": "laptop",
+      "description": "Floor: panel (points at the pauses)."
+    },
+    {
+      "id": "orb-states/20-panel-active",
+      "file": "design/scenes/orb-states/20-panel-active.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Panel: an agent makes its point",
+      "viewport": "laptop",
+      "description": "Neon speaks at a seam."
+    },
+    {
+      "id": "orb-states/21-clock-open",
+      "file": "design/scenes/orb-states/21-clock-open.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "The clock: the room's status",
+      "viewport": "laptop",
+      "description": "S22: click the clock for the floor and recording. Recording on, so its dot is red."
+    },
+    {
+      "id": "orb-states/22-still-hearing",
+      "file": "design/scenes/orb-states/22-still-hearing.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "Still hearing you: Done",
+      "viewport": "laptop",
+      "description": "S22: after 15 s of your voice, a Done at the end of your words."
+    },
+    {
+      "id": "orb-states/23-clock-by-agent",
+      "file": "design/scenes/orb-states/23-clock-by-agent.tsx",
+      "kind": "tsx",
+      "scene": "orb-states",
+      "title": "The clock, opened by Conn",
+      "viewport": "laptop",
+      "description": "S23 B306: anyone opens the clock (ui.set clock); panel while recording says the agents wait."
+    },
+    {
+      "id": "orb-status/01-a-motion-only",
+      "file": "design/scenes/orb-status/01-a-motion-only.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "a. Motion and glow only",
+      "viewport": "monitor",
+      "description": "No dot and no status words: each state is only the orb's own rings and light (the app's LivingOrb). A missed chat line leaves the orb entirely and shows as a count on a Chat button in the dock."
+    },
+    {
+      "id": "orb-status/02-b-status-word",
+      "file": "design/scenes/orb-status/02-b-status-word.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "b. A status word, coloured per state",
+      "viewport": "monitor",
+      "description": "Under each name, one word for what it is doing, in a colour per state rather than per agent: grey at rest, blue while working, violet for an unread line, amber while it waits for you. The most urgent state wins the line."
+    },
+    {
+      "id": "orb-status/03-c-status-arc",
+      "file": "design/scenes/orb-status/03-c-status-arc.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "c. A thin arc around the orb",
+      "viewport": "monitor",
+      "description": "A thin ring outside the glass carries the state by colour and motion: none at rest, a faint still ring listening, a blue arc spinning while it works, its own colour pulsing with its voice, amber breathing while it waits. An unread line is a short bright notch at the upper right."
+    },
+    {
+      "id": "orb-status/04-d-bubble-in-label",
+      "file": "design/scenes/orb-status/04-d-bubble-in-label.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "d. A bubble glyph in the label",
+      "viewport": "monitor",
+      "description": "Today's status line stays as it is (B121). The dot leaves the glass: a missed line shows as a tiny chat bubble after the agent's name, in its colour, with a count from two."
+    },
+    {
+      "id": "orb-status/05-e-words-not-dots",
+      "file": "design/scenes/orb-status/05-e-words-not-dots.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "e. Show the words, not a dot (recommended)",
+      "viewport": "monitor",
+      "description": "The orb shows only what the agent is doing, as today. A missed chat line shows as its own first words in a small pill under the status line, with a bubble glyph in the agent's colour; a click opens it in chat. The dock's Chat button counts the rest."
+    },
+    {
+      "id": "orb-status/06-compare",
+      "file": "design/scenes/orb-status/06-compare.tsx",
+      "kind": "tsx",
+      "scene": "orb-status",
+      "title": "Compare the options",
+      "viewport": "monitor",
+      "description": "Today and the five options side by side on the hard case: Claude is writing and has a line you missed, Codex waits on a question. Per option, what reads at a glance and what stays ambiguous. Recommended: e, the words instead of a dot."
+    },
+    {
+      "id": "orbs-v1/01-live",
+      "file": "design/scenes/orbs-v1/01-live.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "Live: the minute, playing",
+      "viewport": "monitor",
+      "description": "The four moments of the minute, playing in a loop, 6 seconds each. Direction B with Conn as a pearl. This one shows how a state melts into the next."
+    },
+    {
+      "id": "orbs-v1/02-then-and-now",
+      "file": "design/scenes/orbs-v1/02-then-and-now.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "The first version, today, and B",
+      "viewport": "monitor",
+      "description": "The first crew orbs (8 Dec), what ships today, and direction B with the pearl Conn."
+    },
+    {
+      "id": "orbs-v1/03-conn",
+      "file": "design/scenes/orbs-v1/03-conn.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "Conn, on its own",
+      "viewport": "monitor",
+      "description": "Conn's six states in each direction. Conn is the room's voice, so it can be a pearl with no logo, an open ring lit in dark glass, or the open rings alone."
+    },
+    {
+      "id": "orbs-v1/04-a-minute",
+      "file": "design/scenes/orbs-v1/04-a-minute.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "A minute in the room",
+      "viewport": "monitor",
+      "description": "Four moments in direction B with Conn as a pearl: you speak, Conn passes it on, Alpha speaks while the others work, Neon needs you. The check: can you tell who is doing what in one glance?"
+    },
+    {
+      "id": "orbs-v1/05-small-and-light",
+      "file": "design/scenes/orbs-v1/05-small-and-light.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "In light, and small",
+      "viewport": "monitor",
+      "description": "The same moment in the light theme for each direction, and every orb at the sizes of the top bar and the phone."
+    },
+    {
+      "id": "orbs-v1/room/a-glass",
+      "file": "design/scenes/orbs-v1/room/a-glass.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "A. Glass, in the room",
+      "viewport": "monitor",
+      "description": "The first orb, for everyone. The glass is the agent's own colour with its logo inside. Conn has no logo: it is the room's voice. Alpha speaks, Claude writes, Neon thinks, Conn steps back.",
+      "variantGroup": "orbs-v1/room",
+      "variant": "a"
+    },
+    {
+      "id": "orbs-v1/room/b-lit",
+      "file": "design/scenes/orbs-v1/room/b-lit.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "B. Lit from inside, in the room",
+      "viewport": "monitor",
+      "description": "Dark glass. The logo is the light, and the glass fills with colour as the agent gets busier. Alpha speaks, Claude writes, Neon thinks, Conn steps back.",
+      "variantGroup": "orbs-v1/room",
+      "variant": "b"
+    },
+    {
+      "id": "orbs-v1/room/c-rings",
+      "file": "design/scenes/orbs-v1/room/c-rings.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "C. Rings only, in the room",
+      "viewport": "monitor",
+      "description": "No body. The logo sits in the living rings, and the rings do everything. Alpha speaks, Claude writes, Neon thinks, Conn steps back.",
+      "variantGroup": "orbs-v1/room",
+      "variant": "c"
+    },
+    {
+      "id": "orbs-v1/states/a-glass",
+      "file": "design/scenes/orbs-v1/states/a-glass.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "A. Glass, every state",
+      "viewport": "monitor",
+      "description": "Nine states at room size and at the top bar's size.",
+      "variantGroup": "orbs-v1/states",
+      "variant": "a"
+    },
+    {
+      "id": "orbs-v1/states/b-lit",
+      "file": "design/scenes/orbs-v1/states/b-lit.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "B. Lit from inside, every state",
+      "viewport": "monitor",
+      "description": "Nine states at room size and at the top bar's size.",
+      "variantGroup": "orbs-v1/states",
+      "variant": "b"
+    },
+    {
+      "id": "orbs-v1/states/c-rings",
+      "file": "design/scenes/orbs-v1/states/c-rings.tsx",
+      "kind": "tsx",
+      "scene": "orbs-v1",
+      "title": "C. Rings only, every state",
+      "viewport": "monitor",
+      "description": "Nine states at room size and at the top bar's size.",
+      "variantGroup": "orbs-v1/states",
+      "variant": "c"
+    },
+    {
+      "id": "orbs/01-live",
+      "file": "design/scenes/orbs/01-live.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "Live: a minute in the room",
+      "viewport": "monitor",
+      "description": "Four moments in a loop, 6 seconds each: you speak, Conn passes it on, Alpha speaks while the others work, Neon needs you."
+    },
+    {
+      "id": "orbs/02-states",
+      "file": "design/scenes/orbs/02-states.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "Every state",
+      "viewport": "monitor",
+      "description": "Ten states. The light inside the glass always makes the same move as the rings outside."
+    },
+    {
+      "id": "orbs/03-what-changed",
+      "file": "design/scenes/orbs/03-what-changed.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "What changed since round 1",
+      "viewport": "monitor",
+      "description": "Round 1 above, now below, for the states Nic commented on."
+    },
+    {
+      "id": "orbs/04-resting-and-away",
+      "file": "design/scenes/orbs/04-resting-and-away.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "Resting and Away: three ways each",
+      "viewport": "monitor",
+      "description": "The two states with an open choice. The first of each is used in the other frames."
+    },
+    {
+      "id": "orbs/05-conn",
+      "file": "design/scenes/orbs/05-conn.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "Conn, the pearl",
+      "viewport": "monitor",
+      "description": "Conn's six states: no logo, mother of pearl, green while it hears you."
+    },
+    {
+      "id": "orbs/06-light-and-small",
+      "file": "design/scenes/orbs/06-light-and-small.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "In light, and small",
+      "viewport": "monitor",
+      "description": "Two moments in the light theme, and the orbs at the sizes of the phone and the top bar."
+    },
+    {
+      "id": "orbs/07-status-lines",
+      "file": "design/scenes/orbs/07-status-lines.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "The line under every orb, in every state",
+      "viewport": "monitor",
+      "description": "B121: every state has its own small animated mark beside its words, in the agent's colour like Speaking's bars. Only Speaking and Needs you colour their words; the rest stay grey. The real crew orbs, in this frame's theme."
+    },
+    {
+      "id": "orbs/in-between",
+      "file": "design/scenes/orbs/in-between.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "In between: the changes, frame by frame",
+      "viewport": "monitor",
+      "description": "Six everyday changes, stopped at eight moments. No state fades out: the same lines and lights take the next shape."
+    },
+    {
+      "id": "orbs/transitions",
+      "file": "design/scenes/orbs/transitions.tsx",
+      "kind": "tsx",
+      "scene": "orbs",
+      "title": "Try the transitions",
+      "viewport": "monitor",
+      "description": "Press P, then click any state, as fast as you like. Until you click, it tours them on its own. On the right, four journeys an orb makes all day."
+    },
+    {
+      "id": "panels/01-chat",
+      "file": "design/scenes/panels/01-chat.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "The chat",
+      "viewport": "laptop",
+      "description": "Everything written, beside the call. An answer said aloud shows as one quiet line."
+    },
+    {
+      "id": "panels/02-chat-cards",
+      "file": "design/scenes/panels/02-chat-cards.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Work cards in the chat",
+      "viewport": "laptop",
+      "description": "A running job with its steps, and offers you can stop."
+    },
+    {
+      "id": "panels/03-private-thread",
+      "file": "design/scenes/panels/03-private-thread.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "A private thread",
+      "viewport": "laptop",
+      "description": "Only you and Neon see this; Conn never hears it."
+    },
+    {
+      "id": "panels/04-send-to",
+      "file": "design/scenes/panels/04-send-to.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Who hears it",
+      "viewport": "laptop",
+      "description": "Pick the room, one agent, or a few."
+    },
+    {
+      "id": "panels/05-mention",
+      "file": "design/scenes/panels/05-mention.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Mention someone",
+      "viewport": "laptop",
+      "description": "Type @ to hand something to one of them."
+    },
+    {
+      "id": "panels/06-attachments",
+      "file": "design/scenes/panels/06-attachments.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Files on a message",
+      "viewport": "laptop",
+      "description": "Drop, paste or pick files."
+    },
+    {
+      "id": "panels/07-transcript",
+      "file": "design/scenes/panels/07-transcript.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "The transcript",
+      "viewport": "laptop",
+      "description": "What was said, word for word, with what happened around it."
+    },
+    {
+      "id": "panels/08-transcript-find",
+      "file": "design/scenes/panels/08-transcript-find.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Find in the transcript",
+      "viewport": "laptop",
+      "description": "Search, clean up the hesitations, copy, download."
+    },
+    {
+      "id": "panels/09-telemetry",
+      "file": "design/scenes/panels/09-telemetry.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Telemetry: the stream",
+      "viewport": "laptop",
+      "description": "Every event in the room, live."
+    },
+    {
+      "id": "panels/10-telemetry-trace",
+      "file": "design/scenes/panels/10-telemetry-trace.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Telemetry: one turn",
+      "viewport": "laptop",
+      "description": "Where the time went between your words and the answer."
+    },
+    {
+      "id": "panels/11-telemetry-usage",
+      "file": "design/scenes/panels/11-telemetry-usage.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Telemetry: what it costs",
+      "viewport": "panel-tall",
+      "description": "What you really pay comes first, and what each part does. The rest is folded."
+    },
+    {
+      "id": "panels/12-files",
+      "file": "design/scenes/panels/12-files.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Assets",
+      "viewport": "laptop",
+      "description": "Everything on the stage, in the archive, or attached."
+    },
+    {
+      "id": "panels/13-open-link",
+      "file": "design/scenes/panels/13-open-link.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "Opening a link",
+      "viewport": "laptop",
+      "description": "A link from the chat asks where to open."
+    },
+    {
+      "id": "panels/14-cost-details",
+      "file": "design/scenes/panels/14-cost-details.tsx",
+      "kind": "tsx",
+      "scene": "panels",
+      "title": "What it costs: the details",
+      "viewport": "panel-scroll",
+      "description": "Details open: by agenda topic, the tokens of each agent, and what it would cost without the plans."
+    },
+    {
+      "id": "phone/01-ready",
+      "file": "design/scenes/phone/01-ready.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: before joining",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/02-listening",
+      "file": "design/scenes/phone/02-listening.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: in the call",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/03-speaking",
+      "file": "design/scenes/phone/03-speaking.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: an agent is speaking",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/04-working",
+      "file": "design/scenes/phone/04-working.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: agents working",
+      "viewport": "mobile",
+      "description": "The same orbs as on the laptop, with what each agent is doing. Tap one to write to it."
+    },
+    {
+      "id": "phone/05-agenda",
+      "file": "design/scenes/phone/05-agenda.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: the agenda",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/06-chat",
+      "file": "design/scenes/phone/06-chat.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: the chat",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/07-stage",
+      "file": "design/scenes/phone/07-stage.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: the stage",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/08-settings",
+      "file": "design/scenes/phone/08-settings.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: settings",
+      "viewport": "phone-scroll"
+    },
+    {
+      "id": "phone/09-unpaired",
+      "file": "design/scenes/phone/09-unpaired.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: no longer paired",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/10-ended",
+      "file": "design/scenes/phone/10-ended.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: the session is over",
+      "viewport": "mobile"
+    },
+    {
+      "id": "phone/11-agent-limit",
+      "file": "design/scenes/phone/11-agent-limit.tsx",
+      "kind": "tsx",
+      "scene": "phone",
+      "title": "Phone: an agent hit its limit",
+      "viewport": "mobile",
+      "description": "When an agent needs something or is not there, its own words replace the state."
+    },
+    {
+      "id": "room-status/01-today",
+      "file": "design/scenes/room-status/01-today.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "Today: the badge",
+      "viewport": "laptop",
+      "description": "Before. \"Presentation · ● Rec\" beside the title, and a red dot on the clock whenever the call is live."
+    },
+    {
+      "id": "room-status/02-a-working",
+      "file": "design/scenes/room-status/02-a-working.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "A · Working, not recording",
+      "viewport": "laptop",
+      "description": "No badge. The clock's dot goes grey: a red dot now means one thing, recording."
+    },
+    {
+      "id": "room-status/03-a-recording",
+      "file": "design/scenes/room-status/03-a-recording.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "A · Recording",
+      "viewport": "laptop",
+      "description": "Recording is the only dial you can see: the clock's dot turns red. The floor (presentation) shows nowhere; you hear it."
+    },
+    {
+      "id": "room-status/04-a-floor-changed",
+      "file": "design/scenes/room-status/04-a-floor-changed.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "A · The floor just changed",
+      "viewport": "laptop",
+      "description": "When anyone changes the floor (you, the director, Conn), one quiet line under Conn for 4 seconds, then nothing."
+    },
+    {
+      "id": "room-status/05-a-clock-open",
+      "file": "design/scenes/room-status/05-a-clock-open.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "A · Click the clock: the room's status",
+      "viewport": "laptop",
+      "description": "The clock is where the room's status lives. Its popover gains two rows: the floor and recording. Nowhere else."
+    },
+    {
+      "id": "room-status/06-muted-today",
+      "file": "design/scenes/room-status/06-muted-today.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "Muted today: three times",
+      "viewport": "laptop",
+      "description": "Before. \"Muted\" under Conn, a red line under that, and \"You're muted\" in the bar."
+    },
+    {
+      "id": "room-status/07-muted-proposal",
+      "file": "design/scenes/room-status/07-muted-proposal.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "Muted: said once",
+      "viewport": "laptop",
+      "description": "Only the mic button says it, where you unmute. Conn is not muted, so nothing under Conn changes."
+    },
+    {
+      "id": "room-status/08-hearing-today",
+      "file": "design/scenes/room-status/08-hearing-today.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "Still hearing you today",
+      "viewport": "laptop",
+      "description": "Before. After 15 s of your voice: a line under Conn, \"Still hearing you\", and a Done button."
+    },
+    {
+      "id": "room-status/09-hearing-proposal",
+      "file": "design/scenes/room-status/09-hearing-proposal.tsx",
+      "kind": "tsx",
+      "scene": "room-status",
+      "title": "Still hearing you: a Done at the end of your words",
+      "viewport": "laptop",
+      "description": "Keep the escape hatch (noise can hold your turn open), drop the line. A small Done sits where your words end."
+    },
+    {
+      "id": "s15-ui/01-burst",
+      "file": "design/scenes/s15-ui/01-burst.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B195: a burst from one agent is one still bubble",
+      "viewport": "laptop",
+      "description": "Seven lines from Neon in under two seconds, pushed as the server pushes them: the first stays where it was placed, the rest count as +6 (all in the chat, where its click goes). No unread dot on the orb and no count on the chat's buttons (B199)."
+    },
+    {
+      "id": "s15-ui/02-mention",
+      "file": "design/scenes/s15-ui/02-mention.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B196: the mention orb sits on the text line",
+      "viewport": "laptop",
+      "description": "An agent named in a posted line and in the composer: its tiny orb is 1em and centred on the line, in both places."
+    },
+    {
+      "id": "s15-ui/03-conn-caption",
+      "file": "design/scenes/s15-ui/03-conn-caption.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B197: Conn's caption wears its orb, name and blue",
+      "viewport": "laptop",
+      "description": "Conn's line looks like any agent's: its orb and name above it, its words in its own bright blue. Only the human's caption stands apart."
+    },
+    {
+      "id": "s15-ui/04-agent-speaking",
+      "file": "design/scenes/s15-ui/04-agent-speaking.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B198: another agent speaks, Conn's orb shows nothing",
+      "viewport": "laptop",
+      "description": "Neon speaks: Speaking shows under Neon's orb only. Conn's line under its orb stays empty (no \"Neon is speaking\" there)."
+    },
+    {
+      "id": "s15-ui/05-chat-order",
+      "file": "design/scenes/s15-ui/05-chat-order.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B200 and B201: the chat in post order, no tool rows",
+      "viewport": "laptop",
+      "description": "Nic asked Neon in the chat; Neon's card started at 08:55:25, Claude wrote at 08:55:33, Neon answered at 08:55:43 (pushed as the server pushes it). The answer sits last, where it was posted, and shows no shell rows (they stay in Telemetry)."
+    },
+    {
+      "id": "s15-ui/06-floor-holder",
+      "file": "design/scenes/s15-ui/06-floor-holder.tsx",
+      "kind": "tsx",
+      "scene": "s15-ui",
+      "title": "B198: the floor holder, before it speaks",
+      "viewport": "laptop",
+      "description": "Neon has been handed the floor and has not spoken yet: its own orb says \"Has the floor\"; Conn's line stays blank."
+    },
+    {
+      "id": "s16-ui/01-chat-gap",
+      "file": "design/scenes/s16-ui/01-chat-gap.tsx",
+      "kind": "tsx",
+      "scene": "s16-ui",
+      "title": "B222: the chat's name row sits close to its text",
+      "viewport": "laptop",
+      "description": "Test 4, 12:19:54: Nic found the gap between an author's name and the message under it too big (shot attachments/image.png). The text now starts right under the name row; paragraphs, lists and the said-aloud line keep their own spacing."
+    },
+    {
+      "id": "s17-ui/01-caption",
+      "file": "design/scenes/s17-ui/01-caption.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B227: the caption alone, its speaker larger",
+      "viewport": "laptop",
+      "description": "Test 5, 13:43:06: no line above the current caption any more. The speaker's orb and name are larger (30 px, 16 px type) with more air under them, so the caption area reads as one balanced block."
+    },
+    {
+      "id": "s17-ui/02-correct-in-chat",
+      "file": "design/scenes/s17-ui/02-correct-in-chat.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B227: your last line from the call, in the chat",
+      "viewport": "laptop",
+      "description": "The correction moved from the caption to the chat: your last finished line from the call shows as your own line (\"said on the call\"). Hover shows a pencil; a click on the words edits them, Enter keeps them, and the voice is told what you actually said."
+    },
+    {
+      "id": "s17-ui/03-correcting",
+      "file": "design/scenes/s17-ui/03-correcting.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B227: correcting it in place",
+      "viewport": "laptop",
+      "description": "A click on the line (or its pencil) turns it into a field with its words selected: type what you said, Enter. The line then reads \"said on the call, corrected\"."
+    },
+    {
+      "id": "s17-ui/04-proposal-pill",
+      "file": "design/scenes/s17-ui/04-proposal-pill.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B228: a proposal alone has no divider",
+      "viewport": "laptop",
+      "description": "Test 5, 13:46:01: the pill showed a divider on its left with nothing before it. A divider now sits only between two parts of the bar (a tour or a page, then the proposal)."
+    },
+    {
+      "id": "s17-ui/05-composer-click",
+      "file": "design/scenes/s17-ui/05-composer-click.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B229: a click anywhere in the composer types",
+      "viewport": "laptop",
+      "description": "Test 5, 13:46:31: only a thin strip focused the input. A press anywhere in the box that is not a button (here, the empty space beside the hint line) puts the caret at the end of the message."
+    },
+    {
+      "id": "s17-ui/06-thinking-private",
+      "file": "design/scenes/s17-ui/06-thinking-private.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B230: a private ask is thinking, then its answer",
+      "viewport": "laptop",
+      "description": "Test 5, 13:47:29 and 13:47:45: no \"Working on a private ask\", no \"Answered privately\". While Alpha works the card is one line, thinking and three dots in Alpha's colour; its answer takes its place."
+    },
+    {
+      "id": "s17-ui/07-thinking-room",
+      "file": "design/scenes/s17-ui/07-thinking-room.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B230: a room card is thinking, then its answer",
+      "viewport": "laptop",
+      "description": "A card for an ask in the room reads the same way: thinking and three dots in the agent's colour, one message line high, until its answer replaces it (or it leaves, when the agent said the answer aloud). Its tool rows stay in Telemetry."
+    },
+    {
+      "id": "s17-ui/08-orb-marks",
+      "file": "design/scenes/s17-ui/08-orb-marks.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B231: every logo at Claude's visual weight",
+      "viewport": "laptop",
+      "description": "Test 5, 13:55:30 and 13:56:12: logos were sized by their box, so a wide bird logo read far too small and Codex's >_ (drawn small in a padded square) too. Each mark's ink is measured once and scaled to the weight of Claude's mark, its ink box centred. The numbers are the scale each mark gets."
+    },
+    {
+      "id": "s17-ui/09-voice-picker-gemini",
+      "file": "design/scenes/s17-ui/09-voice-picker-gemini.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B232: Conn on gemini-live-1 picks from the Gemini library",
+      "viewport": "panel-tall",
+      "description": "Test 5, 14:04:13: Conn ran on gemini-live-1 and its picker listed OpenAI's voices (its config still said marin). On gemini-live-1 the picker is the Gemini library (770 English voices, cached by scripts/gemini-voices.mjs), searchable, grouped by language then persona, each with its avatar, gender, pi"
+    },
+    {
+      "id": "s17-ui/10-model-picker",
+      "file": "design/scenes/s17-ui/10-model-picker.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B233: each model with its maker's mark",
+      "viewport": "panel-tall",
+      "description": "Test 5, 14:04:48: every model picker shows the maker's real mark beside each model: OpenAI, Google Gemini, ElevenLabs (and Claude for the research model). The closed field wears it too."
+    },
+    {
+      "id": "s17-ui/11-voice-avatars",
+      "file": "design/scenes/s17-ui/11-voice-avatars.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B233: a small avatar for every voice, from its tags",
+      "viewport": "laptop",
+      "description": "Each voice gets a gradient circle made in code from its catalog tags: warmth sets the hue (cool blue, violet, warm coral), energy its strength and light, the accent turns the second colour, the register the shape (a narrator glows from below, a conversation runs on the diagonal, a technical voice bl"
+    },
+    {
+      "id": "s17-ui/12-speech-model-picker",
+      "file": "design/scenes/s17-ui/12-speech-model-picker.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B233: the speech models, three makers",
+      "viewport": "panel-scroll",
+      "description": "The director's speech model: Gemini, ElevenLabs and OpenAI side by side, each with its maker's mark; the voice under it wears its avatar."
+    },
+    {
+      "id": "s17-ui/13-voice-search",
+      "file": "design/scenes/s17-ui/13-voice-search.tsx",
+      "kind": "tsx",
+      "scene": "s17-ui",
+      "title": "B232: searching the Gemini library",
+      "viewport": "panel-tall",
+      "description": "Every word typed must match a voice's name, persona, accent, gender, pitch or description: \"warm british\" leaves the warm voices of British English (and any other described as British), grouped by persona."
+    },
+    {
+      "id": "s18-board/01-timeline",
+      "file": "design/scenes/s18-board/01-timeline.tsx",
+      "kind": "tsx",
+      "scene": "s18-board",
+      "title": "B256: the board as a timeline",
+      "viewport": "laptop",
+      "description": "Four sections of the naming room, each added with board.section: numbered headers with the time, name cards, domain chips (green free, red taken or risk, grey unknown), score bars, vote circles in each agent's orb colour. A new section goes 160 to the right of the last, its top aligned; earlier ones"
+    },
+    {
+      "id": "s18-board/02-focus-vote",
+      "file": "design/scenes/s18-board/02-focus-vote.tsx",
+      "kind": "tsx",
+      "scene": "s18-board",
+      "title": "B258: show the vote section",
+      "viewport": "laptop",
+      "description": "Conn heard \"show the vote section\" (show_board_section) or the director presented it (board.focus): the board eases to section 3 and zooms to fit it. A write never moves the view; only a focus does."
+    },
+    {
+      "id": "s18-board/03-orb-colours",
+      "file": "design/scenes/s18-board/03-orb-colours.tsx",
+      "kind": "tsx",
+      "scene": "s18-board",
+      "title": "B259: one colour per agent, its orb's",
+      "viewport": "laptop",
+      "description": "Neon was added with green (#1F9D55) and its orb stayed purple, so the board's votes used the wrong colour. An agent on Antigravity (or Gemini) now wears the colour it was given; the room hands the same hue to agents (state.json cast, status) and to the board's vote circles."
+    },
+    {
+      "id": "s18-room/01-band-tab",
+      "file": "design/scenes/s18-room/01-band-tab.tsx",
+      "kind": "tsx",
+      "scene": "s18-room",
+      "title": "B260: \"open band.ai as a tab\"",
+      "viewport": "laptop",
+      "description": "Test 6, 16:12:08: Conn had no tool to open a website and said \"You've got the latest board v20\". Conn's open_page (page.open, the path a chat link takes) now opens it as a tab. band.ai refuses being framed (frame-ancestors 'self'), so the tab says so with Open in browser, and Conn's card in the chat"
+    },
+    {
+      "id": "s18-room/02-orb-marks",
+      "file": "design/scenes/s18-room/02-orb-marks.tsx",
+      "kind": "tsx",
+      "scene": "s18-room",
+      "title": "B265: Codex at x1.6, an Antigravity agent in Antigravity's mark",
+      "viewport": "laptop",
+      "description": "Test 6, 15:35: the Codex logo was a little too big after B231 (x1.95: a line drawing's thin ink makes the weight formula overshoot, and two strokes read heavier than Claude's filled mark beside it). It is held at x1.6. Neon ran on Antigravity in Gemini's spark: it now wears Google Antigravity's own "
+    },
+    {
+      "id": "s19-tour/01-side-orbit",
+      "file": "design/scenes/s19-tour/01-side-orbit.tsx",
+      "kind": "tsx",
+      "scene": "s19-tour",
+      "title": "B279: the tour, the pointer away",
+      "viewport": "laptop",
+      "description": "Test 7, 17:57 (Nic's shot): the pill above the orbs repeated what the orbs say, and the tour bar covered the slide. Now no pill over the side orbit (Neon's own orb says it is thinking), the tour bar is out of sight until the pointer is over the stage, and the top bar says where the tour is: Alpha pr"
+    },
+    {
+      "id": "s19-tour/02-pointer-over-stage",
+      "file": "design/scenes/s19-tour/02-pointer-over-stage.tsx",
+      "kind": "tsx",
+      "scene": "s19-tour",
+      "title": "B279: the pointer over the stage",
+      "viewport": "laptop",
+      "description": "The pointer comes over the stage (the canvas in it too): the tour bar fades in, with who presents, where, why it waits, and back, continue, next and stop. It fades out when the pointer leaves. A proposal on the bar keeps it in sight; a touch screen always shows it."
+    },
+    {
+      "id": "s19-tour/03-orbs-hidden",
+      "file": "design/scenes/s19-tour/03-orbs-hidden.tsx",
+      "kind": "tsx",
+      "scene": "s19-tour",
+      "title": "B279: the orbs hidden",
+      "viewport": "laptop",
+      "description": "The orb minimised to the top bar: with no orbs in sight, the pill of what is in flight comes back, beside the live pill (hover it for the list and Cancel). The live pill already says who has the floor, so the tour cue beside it keeps where and why: 7/23 · waiting."
+    },
+    {
+      "id": "settings/01-settings",
+      "file": "design/scenes/settings/01-settings.tsx",
+      "kind": "tsx",
+      "scene": "settings",
+      "title": "Settings",
+      "viewport": "panel-scroll",
+      "description": "The whole page: appearance, the voice, captions, agents, audio, the session."
+    },
+    {
+      "id": "settings/02-add-remote-agent",
+      "file": "design/scenes/settings/02-add-remote-agent.tsx",
+      "kind": "tsx",
+      "scene": "settings",
+      "title": "Add an agent from another machine",
+      "viewport": "panel-scroll",
+      "description": "Name it, pick what it runs and what it may read."
+    },
+    {
+      "id": "settings/03-join-from-phone",
+      "file": "design/scenes/settings/03-join-from-phone.tsx",
+      "kind": "tsx",
+      "scene": "settings",
+      "title": "Join from your phone",
+      "viewport": "laptop",
+      "description": "Scan the code, or type it. Valid for five minutes."
+    },
+    {
+      "id": "site/01-room-speaking",
+      "file": "design/scenes/site/01-room-speaking.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: an agent speaking",
+      "viewport": "laptop",
+      "description": "Homepage shot: the default room, orbs only, Alpha holds the floor and speaks."
+    },
+    {
+      "id": "site/02-whiteboard",
+      "file": "design/scenes/site/02-whiteboard.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: the whiteboard",
+      "viewport": "laptop",
+      "description": "Homepage shot: the shared whiteboard on the full stage, the pricing page sketched by the agents."
+    },
+    {
+      "id": "site/03-agenda",
+      "file": "design/scenes/site/03-agenda.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: the agenda",
+      "viewport": "laptop",
+      "description": "Homepage shot: the agenda open over the brief on the stage, done, current and parked items with the current one's minutes."
+    },
+    {
+      "id": "site/04-clock",
+      "file": "design/scenes/site/04-clock.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: the time budget",
+      "viewport": "laptop",
+      "description": "Homepage shot: the session clock open, with the floor, recording and the time budget."
+    },
+    {
+      "id": "site/05-panel-vote",
+      "file": "design/scenes/site/05-panel-vote.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: a blind vote",
+      "viewport": "laptop",
+      "description": "Homepage shot: the agents' blind vote on the whiteboard, the view eased onto its section."
+    },
+    {
+      "id": "site/06-walkthrough",
+      "file": "design/scenes/site/06-walkthrough.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: an agent presents",
+      "viewport": "laptop",
+      "description": "Homepage shot: Alpha walks the room through a deck on the stage, slide 6 of 11."
+    },
+    {
+      "id": "site/07-page",
+      "file": "design/scenes/site/07-page.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: a page on the stage",
+      "viewport": "laptop",
+      "description": "Homepage shot: an HTML page an agent made, running inside the stage."
+    },
+    {
+      "id": "site/08-telemetry",
+      "file": "design/scenes/site/08-telemetry.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: the telemetry trace",
+      "viewport": "laptop",
+      "description": "Homepage shot: one turn's trace, where the time went between your words and the answer."
+    },
+    {
+      "id": "site/09-telemetry-usage",
+      "file": "design/scenes/site/09-telemetry-usage.tsx",
+      "kind": "tsx",
+      "scene": "site",
+      "title": "Site: what it costs",
+      "viewport": "laptop",
+      "description": "Homepage shot: the usage view beside the room, what you really pay first."
+    },
+    {
+      "id": "spec/01-new",
+      "file": "design/scenes/spec/01-new.tsx",
+      "kind": "tsx",
+      "scene": "spec",
+      "title": "New in this version, 11 to 12 Dec",
+      "description": "What you asked for in the Conn test call, what changed, and what still needs your ear",
+      "intent": "spec",
+      "contentWidth": 1280
+    },
+    {
+      "id": "spec/02-everything",
+      "file": "design/scenes/spec/02-everything.tsx",
+      "kind": "tsx",
+      "scene": "spec",
+      "title": "Everything Conn does",
+      "description": "The whole product as it stands on 11 December, with a link to each screen, and how the calls have gone",
+      "intent": "spec",
+      "contentWidth": 1280
+    },
+    {
+      "id": "stage-bar-built/01-tour-and-proposal",
+      "file": "design/scenes/stage-bar-built/01-tour-and-proposal.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: a tour running, a proposal waiting",
+      "viewport": "laptop",
+      "description": "Option B in the real app: a canvas split with a page, Alpha's tour waiting, Claude's suggestion as a chip inside the one bar at the stage's foot. The page's address is behind the ..."
+    },
+    {
+      "id": "stage-bar-built/02-just-a-canvas",
+      "file": "design/scenes/stage-bar-built/02-just-a-canvas.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: just a canvas",
+      "viewport": "laptop",
+      "description": "Option B in the real app: no tour, no proposal. The bar is the host and the page, then the ...; nothing else sits on the canvas."
+    },
+    {
+      "id": "stage-bar-built/03-the-menu",
+      "file": "design/scenes/stage-bar-built/03-the-menu.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: the ... holds the page",
+      "viewport": "laptop",
+      "description": "Option B in the real app: a tour on a canvas, the ... open. Back, Reload, Copy the address, Open in the browser, Type another address, under the full address."
+    },
+    {
+      "id": "stage-bar-built/04-phone",
+      "file": "design/scenes/stage-bar-built/04-phone.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: the phone's stage",
+      "viewport": "mobile",
+      "description": "Option B on the phone: the stage sheet on a canvas, a proposal waiting. The same bar, no tour (the phone never had one): the address, the chip, the ..."
+    },
+    {
+      "id": "stage-bar-built/05-narrow-stage",
+      "file": "design/scenes/stage-bar-built/05-narrow-stage.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: a narrow stage",
+      "viewport": "tablet",
+      "description": "Review P1 (15 Dec): Work on a tablet leaves the stage about 260 px. The bar wraps, the tour on one line, the proposal and the ... on the next; the words shrink, never a button."
+    },
+    {
+      "id": "stage-bar-built/06-split-canvas-left",
+      "file": "design/scenes/stage-bar-built/06-split-canvas-left.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: a canvas on the left of a split",
+      "viewport": "laptop",
+      "description": "Review P1 (15 Dec): the canvas's own pane keeps Close this side and the corner button; they ride above the bar, never under its centre."
+    },
+    {
+      "id": "stage-bar-built/07-typing-with-proposal",
+      "file": "design/scenes/stage-bar-built/07-typing-with-proposal.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: typing an address, a proposal lands",
+      "viewport": "laptop",
+      "description": "Review P2 (15 Dec): while an address is typed in the bar, a proposal that lands stays in sight beside the field."
+    },
+    {
+      "id": "stage-bar-built/08-watching-phone",
+      "file": "design/scenes/stage-bar-built/08-watching-phone.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar-built",
+      "title": "Built: a watching phone, a proposal",
+      "viewport": "mobile",
+      "description": "Review P2 (15 Dec): a phone that only watches the room cannot apply a proposal. Apply keeps it, and the chip says so with Take over, in the sheet that covers the strip."
+    },
+    {
+      "id": "stage-bar/01-today",
+      "file": "design/scenes/stage-bar/01-today.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar",
+      "title": "Today: three things at the bottom",
+      "viewport": "laptop",
+      "description": "The real app (Nic, 15 Dec): a canvas on the full stage, a tour waiting, and Claude's view suggestion. The URL pill, the tour bar and the toast stacked at the foot. It boots the app as it is, so since option B was built it shows the one bar (stage-bar-built has its states)."
+    },
+    {
+      "id": "stage-bar/a-split-pill",
+      "file": "design/scenes/stage-bar/a-split-pill.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar",
+      "title": "A. One pill: the tour left, the address folded right",
+      "viewport": "monitor",
+      "description": "Option A (Nic, 15 Dec): one pill at the foot of the stage. The tour on the left, the address folded into a menu on the right; a proposal rises out of the same pill as a top row.",
+      "variantGroup": "stage-bar",
+      "variant": "a"
+    },
+    {
+      "id": "stage-bar/b-tour-owns-the-bar",
+      "file": "design/scenes/stage-bar/b-tour-owns-the-bar.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar",
+      "title": "B. The tour owns the bar, a proposal is a chip in it",
+      "viewport": "monitor",
+      "description": "Option B (Nic, 15 Dec): one slot at the foot of the stage, filled by what matters most: a proposal, then the tour, then the address. The address lives behind ...",
+      "variantGroup": "stage-bar",
+      "variant": "b"
+    },
+    {
+      "id": "stage-bar/c-quiet-until-hover",
+      "file": "design/scenes/stage-bar/c-quiet-until-hover.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar",
+      "title": "C. A quiet line that opens on hover",
+      "viewport": "monitor",
+      "description": "Option C (Nic, 15 Dec): at rest the foot of the stage is one slim line with no buttons; the pointer near it opens the full bar.",
+      "variantGroup": "stage-bar",
+      "variant": "c"
+    },
+    {
+      "id": "stage-bar/d-two-ends",
+      "file": "design/scenes/stage-bar/d-two-ends.tsx",
+      "kind": "tsx",
+      "scene": "stage-bar",
+      "title": "D. One rail under the canvas",
+      "viewport": "monitor",
+      "description": "Option D (Nic, 15 Dec): the foot of the stage becomes a thin rail of its own, under the canvas, with three fixed places: the page left, the tour centre, a proposal right.",
+      "variantGroup": "stage-bar",
+      "variant": "d"
+    },
+    {
+      "id": "stage/01-document",
+      "file": "design/scenes/stage/01-document.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "A document",
+      "viewport": "laptop",
+      "description": "A markdown doc with its version, its comments and its history in its pill at the bottom right."
+    },
+    {
+      "id": "stage/02-select-to-comment",
+      "file": "design/scenes/stage/02-select-to-comment.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Comment on a passage",
+      "viewport": "laptop",
+      "description": "Select words to highlight them, comment, or ask an agent."
+    },
+    {
+      "id": "stage/03-comments",
+      "file": "design/scenes/stage/03-comments.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Comments",
+      "viewport": "laptop",
+      "description": "Open comments with their replies."
+    },
+    {
+      "id": "stage/04-history",
+      "file": "design/scenes/stage/04-history.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Version history",
+      "viewport": "laptop",
+      "description": "Every version, who wrote it and why."
+    },
+    {
+      "id": "stage/05-what-changed",
+      "file": "design/scenes/stage/05-what-changed.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "What changed in a version",
+      "viewport": "laptop",
+      "description": "An old version compared with the current one, with Restore."
+    },
+    {
+      "id": "stage/06-edit",
+      "file": "design/scenes/stage/06-edit.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Edit by hand",
+      "viewport": "laptop",
+      "description": "Edit the document yourself."
+    },
+    {
+      "id": "stage/07-being-written",
+      "file": "design/scenes/stage/07-being-written.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "An agent is writing",
+      "viewport": "laptop",
+      "description": "The tab spins and the words arrive as they are written."
+    },
+    {
+      "id": "stage/08-split",
+      "file": "design/scenes/stage/08-split.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Two side by side",
+      "viewport": "laptop",
+      "description": "Any two things on the stage, with a handle between them."
+    },
+    {
+      "id": "stage/09-split-menu",
+      "file": "design/scenes/stage/09-split-menu.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Choose what goes beside",
+      "viewport": "laptop",
+      "description": "The Split button."
+    },
+    {
+      "id": "stage/10-tab-menu",
+      "file": "design/scenes/stage/10-tab-menu.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "A tab's menu",
+      "viewport": "laptop",
+      "description": "Right-click a tab: show beside, flag it, archive it."
+    },
+    {
+      "id": "stage/11-archived",
+      "file": "design/scenes/stage/11-archived.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "The archive",
+      "viewport": "laptop",
+      "description": "Archived files stay one click away."
+    },
+    {
+      "id": "stage/12-full-call-small",
+      "file": "design/scenes/stage/12-full-call-small.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Beside a small call",
+      "viewport": "laptop",
+      "description": "The document while an agent speaks: the call keeps its captions."
+    },
+    {
+      "id": "stage/13-one-header-row",
+      "file": "design/scenes/stage/13-one-header-row.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "One header row",
+      "viewport": "laptop",
+      "description": "B123: only the tabs and the stage's buttons on top; the page's own controls float in a quiet pill at the bottom right."
+    },
+    {
+      "id": "stage/14-address-in-the-pill",
+      "file": "design/scenes/stage/14-address-in-the-pill.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "A web address, in the stage bar",
+      "viewport": "laptop",
+      "description": "B123, then option B of the stage-bar board (15 Dec): a web tab's address lives in the bar at the stage's foot; click it to type another. Back, Reload, Copy, Open and Type another address are behind its ..."
+    },
+    {
+      "id": "stage/15-narrow-split",
+      "file": "design/scenes/stage/15-narrow-split.tsx",
+      "kind": "tsx",
+      "scene": "stage",
+      "title": "Two side by side, narrow",
+      "viewport": "tablet",
+      "description": "B123: in a narrow split each pill fits its pane and wraps rather than cut a control off; the web tab's address is in the stage bar, its pane keeps Swap and Close."
+    },
+    {
+      "id": "walkthrough/01-presenting",
+      "file": "design/scenes/walkthrough/01-presenting.tsx",
+      "kind": "tsx",
+      "scene": "walkthrough",
+      "title": "An agent presents",
+      "viewport": "laptop",
+      "description": "The bar shows the deck, the slide and the controls. It plays through by itself."
+    },
+    {
+      "id": "walkthrough/02-paused-for-question",
+      "file": "design/scenes/walkthrough/02-paused-for-question.tsx",
+      "kind": "tsx",
+      "scene": "walkthrough",
+      "title": "Your question pauses it",
+      "viewport": "laptop",
+      "description": "Ask at any time: the tour stops and the presenter answers."
+    },
+    {
+      "id": "walkthrough/03-answer",
+      "file": "design/scenes/walkthrough/03-answer.tsx",
+      "kind": "tsx",
+      "scene": "walkthrough",
+      "title": "The answer, inside the tour",
+      "viewport": "laptop",
+      "description": "The presenter can add a slide to answer. The tour then carries on."
+    },
+    {
+      "id": "walkthrough/04-waiting",
+      "file": "design/scenes/walkthrough/04-waiting.tsx",
+      "kind": "tsx",
+      "scene": "walkthrough",
+      "title": "Waiting for you",
+      "viewport": "laptop",
+      "description": "Step by step, when you ask for it: it waits for \"next\"."
+    },
+    {
+      "id": "walkthrough/05-full-stage",
+      "file": "design/scenes/walkthrough/05-full-stage.tsx",
+      "kind": "tsx",
+      "scene": "walkthrough",
+      "title": "Presenting on the full stage",
+      "viewport": "laptop",
+      "description": "With the call in the top bar, the caption rides above the presenter's bar."
+    }
+  ]
+}

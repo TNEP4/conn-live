@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "name": "orb-states",
+  "title": "Orb states (default screen)",
+  "folder": "every-screen",
+  "auto": false,
+  "description": "The default room screen, orbs only, in every state. Row 1: the call (working floor). Row 2: presentation. Row 3: presentation + recording. Row 4: panel. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "orb-states"
+      ]
+    ]
+  },
+  "nodes": [
+    {
+      "frame": "orb-states/01-ready",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/02-starting",
+      "x": 1613,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/03-live-idle",
+      "x": 3226,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/04-you-speak",
+      "x": 4839,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/05-conn-speaking",
+      "x": 6452,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/06-agent-active",
+      "x": 8065,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/07-working",
+      "x": 9678,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/08-muted",
+      "x": 11291,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/09-paused",
+      "x": 12904,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/10-stopped",
+      "x": 14517,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/11-pres-idle",
+      "x": 0,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/12-pres-active",
+      "x": 1613,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/13-pres-muted",
+      "x": 3226,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/14-pres-paused",
+      "x": 4839,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/15-rec-idle",
+      "x": 0,
+      "y": 2200,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/16-rec-active",
+      "x": 1613,
+      "y": 2200,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/17-rec-muted",
+      "x": 3226,
+      "y": 2200,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/18-rec-paused",
+      "x": 4839,
+      "y": 2200,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/19-panel-idle",
+      "x": 0,
+      "y": 3300,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/20-panel-active",
+      "x": 1613,
+      "y": 3300,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/21-clock-open",
+      "x": 3226,
+      "y": 3300,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/22-still-hearing",
+      "x": 4839,
+      "y": 3300,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "orb-states/23-clock-by-agent",
+      "x": 6452,
+      "y": 3300,
+      "w": 1440,
+      "h": 900
+    }
+  ]
+}

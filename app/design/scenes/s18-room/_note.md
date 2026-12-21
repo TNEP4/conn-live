@@ -1,0 +1,1 @@
+S18, after Test 6 (17 Dec): B260 and B264 (a website opened as a tab, page.open: band.ai refuses being framed, so its tab offers Open in browser and Conn posts its link in the chat) and B265 (the Codex logo held at x1.6, Neon in Antigravity's own mark), built on fix/s18-room. The first frame is the real app in that state; the marks lay the real orbs out side by side.

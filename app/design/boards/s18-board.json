@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "s18-board",
+  "auto": false,
+  "type": "surface",
+  "folder": "every-screen",
+  "title": "Test 6 board fixes (S18)",
+  "description": "17 Dec test 6, B256-B259: the whiteboard as a timeline built by the sections helper, the view eased to the vote section, and one colour per agent, its orb's. Runs the real app code.",
+  "nodes": [
+    {
+      "frame": "s18-board/01-timeline",
+      "x": 404,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s18-board/02-focus-vote",
+      "x": 2017,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s18-board/03-orb-colours",
+      "x": 3630,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "layout": {
+    "rows": [
+      [
+        "s18-board"
+      ]
+    ]
+  }
+}

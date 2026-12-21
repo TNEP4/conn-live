@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "panels",
+  "title": "Panels",
+  "order": 6,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Chat, private threads, transcript, telemetry, files. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "panels"
+      ],
+      [
+        "s16-ui"
+      ]
+    ],
+    "scenes": {
+      "panels": {
+        "rows": [
+          [
+            "01-chat",
+            "02-chat-cards",
+            "03-private-thread",
+            "04-send-to",
+            "05-mention"
+          ],
+          [
+            "06-attachments",
+            "07-transcript",
+            "08-transcript-find",
+            "09-telemetry",
+            "10-telemetry-trace"
+          ],
+          [
+            "11-telemetry-usage",
+            "14-cost-details",
+            "12-files",
+            "13-open-link"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "panels/01-chat"
+    },
+    {
+      "frame": "panels/02-chat-cards"
+    },
+    {
+      "frame": "panels/03-private-thread"
+    },
+    {
+      "frame": "panels/04-send-to"
+    },
+    {
+      "frame": "panels/05-mention"
+    },
+    {
+      "frame": "panels/06-attachments"
+    },
+    {
+      "frame": "panels/07-transcript"
+    },
+    {
+      "frame": "panels/08-transcript-find"
+    },
+    {
+      "frame": "panels/09-telemetry"
+    },
+    {
+      "frame": "panels/10-telemetry-trace"
+    },
+    {
+      "frame": "panels/11-telemetry-usage"
+    },
+    {
+      "frame": "panels/12-files"
+    },
+    {
+      "frame": "panels/13-open-link"
+    },
+    {
+      "frame": "panels/14-cost-details"
+    },
+    {
+      "frame": "s16-ui/01-chat-gap",
+      "x": 0,
+      "y": 5421,
+      "w": 1440,
+      "h": 900
+    }
+  ]
+}

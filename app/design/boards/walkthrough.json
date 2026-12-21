@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "walkthrough",
+  "title": "Presenting",
+  "order": 4,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "An agent walks you through a deck and takes questions. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "walkthrough"
+      ]
+    ],
+    "scenes": {
+      "walkthrough": {
+        "rows": [
+          [
+            "01-presenting",
+            "02-paused-for-question",
+            "03-answer",
+            "04-waiting",
+            "05-full-stage"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "walkthrough/01-presenting"
+    },
+    {
+      "frame": "walkthrough/02-paused-for-question"
+    },
+    {
+      "frame": "walkthrough/03-answer"
+    },
+    {
+      "frame": "walkthrough/04-waiting"
+    },
+    {
+      "frame": "walkthrough/05-full-stage"
+    }
+  ]
+}

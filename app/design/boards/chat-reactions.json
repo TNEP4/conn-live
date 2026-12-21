@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "chat-reactions",
+  "title": "Chat as reactions near the orbs",
+  "order": 3,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Nic, 15 Dec: an agent's short line or reaction shows by its orb instead of in a side panel, and room events stop being messages from \"system\". Today first, then three options.",
+  "layout": {
+    "rows": [
+      [
+        "chat-reactions"
+      ]
+    ],
+    "scenes": {
+      "chat-reactions": {
+        "rows": [
+          [
+            "01-today",
+            "02-room-events"
+          ],
+          [
+            "a-fading-bubble",
+            "b-ticker-under-orb"
+          ],
+          [
+            "c-reaction-burst"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "chat-reactions/01-today"
+    },
+    {
+      "frame": "chat-reactions/02-room-events"
+    },
+    {
+      "frame": "chat-reactions/a-fading-bubble"
+    },
+    {
+      "frame": "chat-reactions/b-ticker-under-orb"
+    },
+    {
+      "frame": "chat-reactions/c-reaction-burst"
+    }
+  ]
+}
