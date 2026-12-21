@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "settings",
+  "title": "Settings",
+  "order": 7,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "The whole page, adding an agent, joining from a phone. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "settings"
+      ]
+    ],
+    "scenes": {
+      "settings": {
+        "rows": [
+          [
+            "01-settings",
+            "02-add-remote-agent",
+            "03-join-from-phone"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "settings/01-settings"
+    },
+    {
+      "frame": "settings/02-add-remote-agent"
+    },
+    {
+      "frame": "settings/03-join-from-phone"
+    }
+  ]
+}

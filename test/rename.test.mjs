@@ -1,0 +1,101 @@
+// The earlier name (fermi-live) keeps working after the rename to conn-live: its environment variables, its
+// per-user folder, its request headers, its transcript mark, and the links and skill folders an earlier install left.
+import { test, after } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'conn-live-rename-'));
+Object.assign(process.env, { CONN_LIVE_HOME: path.join(TMP, 'home'), CONN_LIVE_FAKE_PROVIDERS: '1', CONN_LIVE_NO_KEYCHAIN: '1',
+  CONN_LIVE_CLAUDE: path.join(ROOT, 'test/fixtures/fake-runtime.mjs'), CONN_LIVE_CODEX: path.join(ROOT, 'test/fixtures/fake-runtime.mjs') });
+after(() => fs.rmSync(TMP, { recursive: true, force: true }));
+
+test('FERMI_LIVE_* variables are read as CONN_LIVE_*, and a CONN_LIVE_* already set wins', () => {
+  const env = { ...process.env, FERMI_LIVE_PORT: '4999', FERMI_LIVE_DIR: '/old', CONN_LIVE_DIR: '/new' };
+  delete env.CONN_LIVE_PORT;
+  const url = pathToFileURL(path.join(ROOT, 'server/legacy-env.mjs')).href;
+  const out = execFileSync(process.execPath, ['--input-type=module', '-e', `await import(${JSON.stringify(url)}); console.log(process.env.CONN_LIVE_PORT, process.env.CONN_LIVE_DIR)`], { env }).toString().trim();
+  assert.equal(out, '4999 /new');
+});
+
+test('~/.fermi-live moves to ~/.conn-live once, with a link left at the old path', async () => {
+  const { legacyHome } = await import('../server/config.mjs');
+  const home = path.join(TMP, 'user');
+  fs.mkdirSync(path.join(home, '.fermi-live'), { recursive: true });
+  fs.writeFileSync(path.join(home, '.fermi-live', 'history.jsonl'), '{}\n');
+  assert.equal(legacyHome(home), path.join(home, '.conn-live'));
+  assert.equal(fs.readFileSync(path.join(home, '.conn-live', 'history.jsonl'), 'utf8'), '{}\n');
+  assert.ok(fs.lstatSync(path.join(home, '.fermi-live')).isSymbolicLink(), 'a room started before the upgrade still finds its files');
+  assert.equal(legacyHome(home), path.join(home, '.conn-live'), 'the second time: nothing to move');
+  const fresh = path.join(TMP, 'fresh');
+  assert.equal(legacyHome(fresh), path.join(fresh, '.conn-live'));
+});
+
+test('the transcript record mark of the earlier name is still a record', async () => {
+  const { RECORD_MARK, LEGACY_RECORD_MARK } = await import('../server/record.mjs');
+  assert.match(RECORD_MARK, /^<!-- conn-live record:/);
+  assert.equal(LEGACY_RECORD_MARK, '<!-- fermi-live record:');
+});
+
+test('install migrates an earlier install: the old skill link goes, the old command link points here, the agent guide moves', () => {
+  const home = path.join(TMP, 'installed');
+  const skills = path.join(home, '.claude', 'skills');
+  fs.mkdirSync(skills, { recursive: true }); fs.mkdirSync(path.join(home, '.local', 'bin'), { recursive: true });
+  fs.symlinkSync(path.join(TMP, 'gone', 'skill'), path.join(skills, 'fermi-live'));
+  fs.symlinkSync(path.join(TMP, 'gone', 'skill', 'agent'), path.join(skills, 'fermi-live-agent'));
+  fs.symlinkSync(path.join(TMP, 'gone', 'bin', 'fermi-live.mjs'), path.join(home, '.local', 'bin', 'fermi-live'));
+  const out = execFileSync(process.execPath, [path.join(ROOT, 'bin/conn-live.mjs'), 'install', '--home', home], { env: process.env }).toString();
+  const bin = fs.realpathSync(path.join(ROOT, 'bin/conn-live.mjs'));
+  assert.equal(fs.readlinkSync(path.join(skills, 'conn-live')), path.join(ROOT, 'skill'));
+  assert.equal(fs.readlinkSync(path.join(home, '.local', 'bin', 'conn-live')), bin);
+  assert.equal(fs.readlinkSync(path.join(home, '.local', 'bin', 'fermi-live')), bin, 'the old command is an alias of this one');
+  assert.ok(!fs.existsSync(path.join(skills, 'fermi-live')) && !isLink(path.join(skills, 'fermi-live')), 'the old director skill does not load twice');
+  assert.ok(!isLink(path.join(skills, 'fermi-live-agent')));
+  assert.ok(isLink(path.join(skills, 'conn-live-agent')));
+  // the safe key step, as docs/getting-started.md says: a browser form, never a key in the chat
+  assert.match(out, /Next: the user runs `conn-live keys`: a one-time form opens in their browser/);
+  assert.match(out, /conn-live doctor --check/);
+});
+
+test('the agent guide for Codex replaces the earlier block and file', async () => {
+  const { installSkill } = await import('../server/agent-skill.mjs');
+  const home = path.join(TMP, 'codex-user');
+  fs.mkdirSync(path.join(home, '.codex'), { recursive: true });
+  fs.writeFileSync(path.join(home, '.codex', 'AGENTS.md'), '# Mine\n\n<!-- fermi-live-agent: begin (fermi-live agent skill --install) -->\nold pointer\n<!-- fermi-live-agent: end -->\n');
+  fs.writeFileSync(path.join(home, '.codex', 'fermi-live-agent.md'), '<!-- Generated by `fermi-live agent skill`; edit skill/agent/ in the fermi-live repo instead. -->\nold\n');
+  const lines = installSkill('codex', { home });
+  const agents = fs.readFileSync(path.join(home, '.codex', 'AGENTS.md'), 'utf8');
+  assert.ok(agents.startsWith('# Mine\n'), 'the user\'s own text stays');
+  assert.doesNotMatch(agents, /fermi-live|old pointer/);
+  assert.equal((agents.match(/conn-live-agent: begin/g) || []).length, 1);
+  assert.ok(!fs.existsSync(path.join(home, '.codex', 'fermi-live-agent.md')));
+  assert.ok(fs.existsSync(path.join(home, '.codex', 'conn-live-agent.md')));
+  assert.ok(lines.some((l) => /removed .*fermi-live-agent\.md/.test(l)));
+  assert.deepEqual(installSkill('codex', { home }).filter((l) => !/^ok/.test(l)), [], 'a second run changes nothing');
+});
+
+test('a client of the earlier name is still let in: x-fermi-token', async () => {
+  const dir = path.join(TMP, 'room');
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'config.json'), JSON.stringify({ schema: 1, title: 'Rename room', runtimes_allowed: ['claude-code'], participants: [
+    { id: 'human', kind: 'human', name: 'Sam' }, { id: 'voice', kind: 'voice', name: 'Conn', role: 'host' },
+    { id: 'director', kind: 'agent', name: 'Claude', mode: 'director', runtime: 'claude-code' }] }));
+  const { startServer } = await import('../server/index.mjs');
+  let S; let port;
+  for (let i = 0; i < 20 && !S; i++) {
+    port = 4960 + Math.floor(Math.random() * 10);
+    try { S = await startServer({ dir, port, quiet: true }); } catch (e) { if (e.code !== 'EADDRINUSE') throw e; }
+  }
+  try {
+    const call = (h) => fetch(`http://127.0.0.1:${port}/api/do/task.list`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...h }, body: '{"args":{}}' });
+    assert.equal((await call({ 'x-conn-token': S.token })).status, 200);
+    assert.equal((await call({ 'x-fermi-token': S.token })).status, 200);
+    assert.equal((await call({ 'x-fermi-token': 'wrong' })).status, 401);
+  } finally { await S.close(); }
+});
+
+function isLink(p) { try { return fs.lstatSync(p).isSymbolicLink(); } catch { return false; } }

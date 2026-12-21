@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "name": "spec",
+  "auto": false,
+  "type": "surface",
+  "title": "What Conn does (new)",
+  "description": "Two specs: what is new in the 11 Dec version, and everything Conn does so far. Links jump to each screen.",
+  "nodes": [
+    {
+      "frame": "spec/01-new",
+      "x": 0,
+      "y": 0,
+      "placed": true
+    },
+    {
+      "frame": "spec/02-everything",
+      "placed": true,
+      "x": 1434,
+      "y": 0
+    }
+  ]
+}

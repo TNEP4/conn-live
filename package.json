@@ -1,0 +1,84 @@
+{
+  "name": "conn-live",
+  "version": "0.1.0",
+  "description": "A local voice room where you talk with a voice host and your coding agents (Claude Code, Codex, Antigravity).",
+  "keywords": [
+    "voice",
+    "realtime",
+    "voice-agent",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "gemini",
+    "mcp",
+    "agents",
+    "openai-realtime",
+    "local-first"
+  ],
+  "homepage": "https://conn.live",
+  "bugs": {
+    "url": "https://github.com/TNEP4/conn-live/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TNEP4/conn-live.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Nic Touron",
+  "type": "module",
+  "bin": {
+    "conn-live": "bin/conn-live.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node bin/conn-live.mjs start",
+    "build": "npm --prefix app run build",
+    "dev": "node bin/conn-live.mjs dev",
+    "setup": "node scripts/setup.mjs",
+    "test": "node --test --test-concurrency=1 --test-timeout=30000 test/unit.test.mjs test/server.test.mjs test/robust.test.mjs test/remote.test.mjs test/phone.test.mjs test/agents-edit.test.mjs test/safe-fetch.test.mjs test/room-fixes.test.mjs test/effort.test.mjs test/codex-sight.test.mjs test/agent-room.test.mjs test/mechanics.test.mjs test/host-voice.test.mjs test/host-diet.test.mjs test/thin-host.test.mjs test/thin-room.test.mjs test/director-away.test.mjs test/meeting.test.mjs test/agenda-keeper.test.mjs test/scorecard.test.mjs test/usage.test.mjs test/floor-round4.test.mjs test/awareness.test.mjs test/round4-quiet.test.mjs test/chat-voice.test.mjs test/orbs.test.mjs test/motion.test.mjs test/cost-words.test.mjs test/pages.test.mjs test/handover.test.mjs test/room-now.test.mjs test/round5.test.mjs test/motion-memory.test.mjs test/voice-room.test.mjs test/opening.test.mjs test/canvas-drive.test.mjs test/speech-routing.test.mjs test/stage-dock.test.mjs test/canvas-tour.test.mjs test/marver-0471.test.mjs test/marver-048.test.mjs test/wedding-room.test.mjs test/wedding-room-server.test.mjs test/quiet-voice.test.mjs test/quiet-room.test.mjs test/b131-tour-claim.test.mjs test/perf.test.mjs test/b145-routing-tour.test.mjs test/agenda-dropdown.test.mjs test/b143-quiet.test.mjs test/b143-server.test.mjs test/b157-conn-quieter.test.mjs test/b157-app.test.mjs test/b155-tour-present.test.mjs test/b153-dictation-floor.test.mjs test/b152-chat-bubbles.test.mjs test/b169-watch-filter.test.mjs test/s13-ui.test.mjs test/b163-voice.test.mjs test/b168-quick-room.test.mjs test/s14-voice.test.mjs test/b187-prune.test.mjs test/s14-review.test.mjs test/s14-ui.test.mjs test/s14-ui-review.test.mjs test/s14-server.test.mjs test/s14-more.test.mjs test/s14-server-review.test.mjs test/s15-ui.test.mjs test/s15-server.test.mjs test/gemini-host.test.mjs test/s16-gemini.test.mjs test/s16-room.test.mjs test/tts-providers.test.mjs test/voice-match.test.mjs test/s17-ui.test.mjs test/s17-room.test.mjs test/s18-room.test.mjs test/s18-board.test.mjs test/s18-swarm.test.mjs test/s19-runtime.test.mjs test/s19-tour.test.mjs test/s19-panel.test.mjs test/s20-audio.test.mjs test/s20-present.test.mjs test/s21-showcase.test.mjs test/s21-audio.test.mjs test/s22-room-status.test.mjs test/s23-panel.test.mjs test/s23-mic.test.mjs test/s23-clock.test.mjs test/s23-route.test.mjs test/s23-fix-server.test.mjs test/s23-fix-client.test.mjs test/s24-ui.test.mjs test/keys.test.mjs test/s24-host.test.mjs test/s24-fix-keys.test.mjs test/s24-fix-host.test.mjs test/rename.test.mjs test/s25-ui.test.mjs test/s25-host.test.mjs test/s25-fix-a.test.mjs test/s25-fix-b.test.mjs",
+    "test:live": "node --test --test-timeout=200000 test/live.test.mjs",
+    "test:engines": "node --test --test-concurrency=1 --test-timeout=600000 test/engines.test.mjs",
+    "docs": "node scripts/docs.mjs",
+    "prepack": "npm --prefix app ci && npm run build && node -e \"require('fs').accessSync('app/dist/index.html')\" && npm run docs",
+    "test:voice": "node --test --test-timeout=240000 test/voice.e2e.mjs",
+    "test:thin": "node --test --test-timeout=240000 test/thin.e2e.mjs",
+    "test:round4": "node --test --test-timeout=300000 test/round4.e2e.mjs",
+    "test:pages": "node --test --test-timeout=240000 test/pages-hostile.e2e.mjs",
+    "test:marver": "node --test --test-concurrency=1 --test-timeout=240000 test/marver-events.e2e.mjs"
+  },
+  "files": [
+    "bin/",
+    "server/",
+    "skill/",
+    "playbooks/",
+    "roles/",
+    "docs/contract.md",
+    "docs/actions.md",
+    "docs/extending.md",
+    "docs/recommended-stack.md",
+    "docs/keys.md",
+    "docs/research/method.md",
+    "app/dist/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "NOTICE",
+    "CODE_OF_CONDUCT.md",
+    "docs/getting-started.md",
+    "docs/rooms.md",
+    "docs/samples/",
+    "docs/design/remote-agents.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

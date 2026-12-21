@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "stage-bar",
+  "title": "One bar at the bottom of the stage",
+  "order": 3,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Nic, 15 Dec: the URL pill, the tour bar and the view proposal stack at the bottom. Today first, then four ways to make them one bar. B picked and built: stage-bar-built runs the real app.",
+  "layout": { "rows": [["stage-bar"], ["stage-bar-built"]], "scenes": { "stage-bar": { "rows": [["01-today", "a-split-pill"], ["b-tour-owns-the-bar", "c-quiet-until-hover"], ["d-two-ends"]] }, "stage-bar-built": { "rows": [["01-tour-and-proposal", "02-just-a-canvas"], ["03-the-menu", "04-phone"], ["05-narrow-stage", "06-split-canvas-left"], ["07-typing-with-proposal", "08-watching-phone"]] } } },
+  "nodes": [
+    { "frame": "stage-bar/01-today" },
+    { "frame": "stage-bar/a-split-pill" },
+    { "frame": "stage-bar/b-tour-owns-the-bar" },
+    { "frame": "stage-bar/c-quiet-until-hover" },
+    { "frame": "stage-bar/d-two-ends" },
+    { "frame": "stage-bar-built/01-tour-and-proposal" },
+    { "frame": "stage-bar-built/02-just-a-canvas" },
+    { "frame": "stage-bar-built/03-the-menu" },
+    { "frame": "stage-bar-built/04-phone" },
+    { "frame": "stage-bar-built/05-narrow-stage" },
+    { "frame": "stage-bar-built/06-split-canvas-left" },
+    { "frame": "stage-bar-built/07-typing-with-proposal" },
+    { "frame": "stage-bar-built/08-watching-phone" }
+  ]
+}

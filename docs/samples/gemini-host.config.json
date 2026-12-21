@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "title": "Planning (Gemini host)",
+  "playbook": "interview",
+  "participants": [
+    {
+      "id": "human",
+      "kind": "human",
+      "name": "You"
+    },
+    {
+      "id": "voice",
+      "kind": "voice",
+      "name": "Conn",
+      "role": "host",
+      "model": "gemini-live-1",
+      "eagerness": "low",
+      "context_tokens": 8000
+    },
+    {
+      "id": "director",
+      "kind": "agent",
+      "name": "Claude",
+      "mode": "director",
+      "role": "director",
+      "runtime": "claude-code"
+    }
+  ]
+}

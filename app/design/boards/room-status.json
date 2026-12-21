@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "name": "room-status",
+  "title": "Room status (proposal)",
+  "folder": "every-screen",
+  "auto": false,
+  "description": "21 Dec, for approval: no mode badge. Row 1: the room's status lives in the clock (A). Row 2: muted said once; Still hearing you reduced to a Done.",
+  "layout": {
+    "rows": [
+      [
+        "room-status"
+      ]
+    ]
+  },
+  "nodes": [
+    {
+      "frame": "room-status/01-today",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/02-a-working",
+      "x": 1613,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/03-a-recording",
+      "x": 3226,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/04-a-floor-changed",
+      "x": 4839,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/05-a-clock-open",
+      "x": 6452,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/06-muted-today",
+      "x": 0,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/07-muted-proposal",
+      "x": 1613,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/08-hearing-today",
+      "x": 3226,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "room-status/09-hearing-proposal",
+      "x": 4839,
+      "y": 1100,
+      "w": 1440,
+      "h": 900
+    }
+  ]
+}

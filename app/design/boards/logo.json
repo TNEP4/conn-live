@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "name": "logo",
+  "auto": false,
+  "layout": {
+    "rows": [
+      [
+        "logo"
+      ]
+    ],
+    "scenes": {
+      "logo": {
+        "rows": [
+          [
+            "04-in-a-call",
+            "05-a-whole-call"
+          ],
+          [
+            "07-away-from-the-room",
+            "01-mark"
+          ],
+          [
+            "02-tab-icon",
+            "03-app-icons"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "key": "n_8s4uaf1kxgaet",
+      "frame": "logo/04-in-a-call",
+      "x": 0,
+      "y": 3375,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1k6w2q016v246i",
+      "frame": "logo/05-a-whole-call",
+      "x": 404,
+      "y": 0,
+      "w": 1440,
+      "h": 1010
+    },
+    {
+      "key": "n_1cdzfs39ax3b5",
+      "frame": "logo/07-away-from-the-room",
+      "x": 404,
+      "y": 1204,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1o6zxfn1sbs2g1",
+      "frame": "logo/01-mark",
+      "x": 2017,
+      "y": 1204,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1k1lww41jd1l46",
+      "frame": "logo/02-tab-icon",
+      "x": 404,
+      "y": 2281,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_b0ci0w1uvmyhu",
+      "frame": "logo/03-app-icons",
+      "x": 2017,
+      "y": 2281,
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "order": 3,
+  "title": "The logo (new)",
+  "description": "Conn's orb as the logo, in its own colour (3, chosen 11 Dec): in a call, through a whole call, away from the room, the tab icon, the app icons."
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "name": "s15-ui",
+  "auto": false,
+  "folder": "every-screen",
+  "title": "Test 3 fixes (S15)",
+  "description": "17 Dec test 3, B195-B201: a burst is one still bubble, the mention orb on the line, Conn's caption tag, Conn blank while another agent speaks, chat in post order without tool rows. Runs the real app code.",
+  "nodes": [
+    {
+      "frame": "s15-ui/01-burst",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s15-ui/02-mention",
+      "x": 1613,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s15-ui/03-conn-caption",
+      "x": 3226,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s15-ui/04-agent-speaking",
+      "x": 4838,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s15-ui/05-chat-order",
+      "x": 6451,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s15-ui/06-floor-holder",
+      "x": 8064,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "layout": {
+    "rows": [
+      [
+        "s15-ui"
+      ]
+    ]
+  }
+}

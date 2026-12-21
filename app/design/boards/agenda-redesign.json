@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "name": "agenda-redesign",
+  "title": "Agenda dropdown, redesign (proposal)",
+  "order": 2,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Nic, 15 Dec: one clear action on the right, a ... menu for the rest, no rows growing or collapsing. Today's dropdown first, then the proposal.",
+  "layout": {
+    "rows": [
+      [
+        "agenda",
+        "agenda-redesign"
+      ]
+    ],
+    "scenes": {
+      "agenda": {
+        "rows": [
+          [
+            "02-agenda-open-item"
+          ]
+        ]
+      },
+      "agenda-redesign": {
+        "rows": [
+          [
+            "01-one-action",
+            "02-the-menu",
+            "03-details"
+          ],
+          [
+            "04-closing",
+            "05-every-state"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "agenda/02-agenda-open-item"
+    },
+    {
+      "frame": "agenda-redesign/01-one-action"
+    },
+    {
+      "frame": "agenda-redesign/02-the-menu"
+    },
+    {
+      "frame": "agenda-redesign/03-details"
+    },
+    {
+      "frame": "agenda-redesign/04-closing"
+    },
+    {
+      "frame": "agenda-redesign/05-every-state"
+    }
+  ]
+}

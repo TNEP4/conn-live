@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "name": "conn-live-today",
+  "auto": false,
+  "layout": {
+    "rows": [
+      [
+        "about",
+        {
+          "space": 2
+        },
+        "call",
+        "layouts",
+        "walkthrough"
+      ],
+      {
+        "space": 2
+      },
+      [
+        "kinds",
+        "panels",
+        "agenda",
+        "phone"
+      ]
+    ],
+    "scenes": {
+      "about": {
+        "rows": [
+          [
+            "01-read-me",
+            "02-what-shipped",
+            "03-what-shipped-11-dec"
+          ]
+        ]
+      },
+      "call": {
+        "rows": [
+          [
+            "06-agents-working",
+            "05-agent-speaking"
+          ]
+        ]
+      },
+      "layouts": {
+        "rows": [
+          [
+            "02-work"
+          ]
+        ]
+      },
+      "walkthrough": {
+        "rows": [
+          [
+            "01-presenting"
+          ]
+        ]
+      },
+      "kinds": {
+        "rows": [
+          [
+            "01-whiteboard",
+            "02-choices"
+          ]
+        ]
+      },
+      "panels": {
+        "rows": [
+          [
+            "01-chat"
+          ]
+        ]
+      },
+      "agenda": {
+        "rows": [
+          [
+            "01-agenda"
+          ]
+        ]
+      },
+      "phone": {
+        "rows": [
+          [
+            "03-speaking"
+          ]
+        ]
+      }
+    }
+  },
+  "laidOut": {
+    "n_jzv2oh1ev5r1v": "760x1316",
+    "n_1p36jgx1u7gv3n": "1280x1461",
+    "n_hgbwvm1nnp0gg": "1280x855"
+  },
+  "nodes": [
+    {
+      "key": "n_jzv2oh1ev5r1v",
+      "frame": "about/01-read-me",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "key": "n_1p36jgx1u7gv3n",
+      "frame": "about/02-what-shipped",
+      "x": 914,
+      "y": 0
+    },
+    {
+      "key": "n_hgbwvm1nnp0gg",
+      "frame": "about/03-what-shipped-11-dec",
+      "x": 2347,
+      "y": 0
+    },
+    {
+      "key": "n_10t2820nln54a",
+      "frame": "call/06-agents-working",
+      "x": 4607,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1a29j911cjucuv",
+      "frame": "call/05-agent-speaking",
+      "x": 6220,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_2w1klcdnpnfm",
+      "frame": "layouts/02-work",
+      "x": 8352,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_v930uicat8tk",
+      "frame": "walkthrough/01-presenting",
+      "x": 10484,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1e6gprh197hqhb",
+      "frame": "kinds/01-whiteboard",
+      "x": 404,
+      "y": 1965,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_gnzowbrb9mi1",
+      "frame": "kinds/02-choices",
+      "x": 2017,
+      "y": 1965,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_1pfsyy8tp4qc2",
+      "frame": "panels/01-chat",
+      "x": 4149,
+      "y": 1965,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_cg1kkr1047fex",
+      "frame": "agenda/01-agenda",
+      "x": 6281,
+      "y": 1965,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "key": "n_15iegu1hspti3",
+      "frame": "phone/03-speaking",
+      "x": 8413,
+      "y": 1965,
+      "w": 390,
+      "h": 844
+    }
+  ],
+  "order": 0,
+  "title": "Conn Live today",
+  "description": "Start here: how to review, and the key screens. Every frame runs the real app code. One board per area sits below."
+}

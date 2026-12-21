@@ -1,0 +1,355 @@
+{
+ "room": "2026-12-15-alpha-room (S12)",
+ "note": "B153/B154 replay: made-up words on the clock of the 15 Dec room, the human's spoken turns 15:04:16-15:10:13 UTC in the shape of events.jsonl (STT), with the lines heard (CLIP played) and the speech starts/stops (VAD, by item)",
+ "events": [
+  {
+   "ts": "2026-12-15T15:04:16.421Z",
+   "kind": "turn",
+   "item": "item_EvOMTVXx56GQjHCdf0sOm",
+   "text": "Okay. Thank you. Next."
+  },
+  {
+   "ts": "2026-12-15T15:04:23.212Z",
+   "kind": "heard",
+   "who": "alpha"
+  },
+  {
+   "ts": "2026-12-15T15:04:33.426Z",
+   "kind": "start",
+   "item": "item_EvOMrIzAyUiqLCRDCC5pv"
+  },
+  {
+   "ts": "2026-12-15T15:04:36.185Z",
+   "kind": "stop",
+   "item": "item_EvOMrIzAyUiqLCRDCC5pv"
+  },
+  {
+   "ts": "2026-12-15T15:04:36.464Z",
+   "kind": "start",
+   "item": "item_EvOMuusJhuuGwxUArFuKB"
+  },
+  {
+   "ts": "2026-12-15T15:04:36.674Z",
+   "kind": "turn",
+   "item": "item_EvOMrIzAyUiqLCRDCC5pv",
+   "text": "I think."
+  },
+  {
+   "ts": "2026-12-15T15:04:44.920Z",
+   "kind": "stop",
+   "item": "item_EvOMuusJhuuGwxUArFuKB"
+  },
+  {
+   "ts": "2026-12-15T15:04:45.070Z",
+   "kind": "start",
+   "item": "item_EvON3fyZ2TzCQ6bUXwInx"
+  },
+  {
+   "ts": "2026-12-15T15:04:45.171Z",
+   "kind": "turn",
+   "item": "item_EvOMuusJhuuGwxUArFuKB",
+   "text": "But we."
+  },
+  {
+   "ts": "2026-12-15T15:04:51.177Z",
+   "kind": "stop",
+   "item": "item_EvON3fyZ2TzCQ6bUXwInx"
+  },
+  {
+   "ts": "2026-12-15T15:04:51.430Z",
+   "kind": "turn",
+   "item": "item_EvON3fyZ2TzCQ6bUXwInx",
+   "text": "Right."
+  },
+  {
+   "ts": "2026-12-15T15:04:58.169Z",
+   "kind": "start",
+   "item": "item_EvONGdIJBN1R8xiX1WT2C"
+  },
+  {
+   "ts": "2026-12-15T15:04:59.839Z",
+   "kind": "stop",
+   "item": "item_EvONGdIJBN1R8xiX1WT2C"
+  },
+  {
+   "ts": "2026-12-15T15:04:59.839Z",
+   "kind": "start",
+   "item": "item_EvONHvlgWX99mhTzQGdDm"
+  },
+  {
+   "ts": "2026-12-15T15:05:04.422Z",
+   "kind": "stop",
+   "item": "item_EvONHvlgWX99mhTzQGdDm"
+  },
+  {
+   "ts": "2026-12-15T15:05:04.672Z",
+   "kind": "start",
+   "item": "item_EvONMszGdVXzhP9QZCgBU"
+  },
+  {
+   "ts": "2026-12-15T15:05:04.921Z",
+   "kind": "turn",
+   "item": "item_EvONHvlgWX99mhTzQGdDm",
+   "text": "On the left, maybe a short caption, keeping things very simple."
+  },
+  {
+   "ts": "2026-12-15T15:05:06.171Z",
+   "kind": "stop",
+   "item": "item_EvONMszGdVXzhP9QZCgBU"
+  },
+  {
+   "ts": "2026-12-15T15:05:06.672Z",
+   "kind": "turn",
+   "item": "item_EvONMszGdVXzhP9QZCgBU",
+   "text": "Sorry."
+  },
+  {
+   "ts": "2026-12-15T15:05:07.995Z",
+   "kind": "start",
+   "item": "item_EvONPCDJhEB07BbRDeWtR"
+  },
+  {
+   "ts": "2026-12-15T15:05:15.670Z",
+   "kind": "stop",
+   "item": "item_EvONPCDJhEB07BbRDeWtR"
+  },
+  {
+   "ts": "2026-12-15T15:05:15.785Z",
+   "kind": "start",
+   "item": "item_EvONXGZwOSIIRLQpbro5J"
+  },
+  {
+   "ts": "2026-12-15T15:05:16.171Z",
+   "kind": "turn",
+   "item": "item_EvONPCDJhEB07BbRDeWtR",
+   "text": "So we could, like, really, like, tell, like, a simple story of how the..."
+  },
+  {
+   "ts": "2026-12-15T15:07:16.711Z",
+   "kind": "stop",
+   "item": "item_EvONXGZwOSIIRLQpbro5J"
+  },
+  {
+   "ts": "2026-12-15T15:07:18.260Z",
+   "kind": "start",
+   "item": "app_1022131"
+  },
+  {
+   "ts": "2026-12-15T15:07:20.166Z",
+   "kind": "turn",
+   "item": "item_EvONXGZwOSIIRLQpbro5J",
+   "text": "From like maybe something simple, and we should not like be showing too many complicated things, but set up the setting of like, hey, I'm a normal, this is a small bakery with two shops and four people working there, and this is right now Thursday afternoon, and I'm at the counter, and I'm just checking my phone to see how the orders are going on Acme today. And I just open up the app, and we can have the frame of something that the app opens up on the phone, and we can go to the homepage. And here we have the homepage as a new slide, and we explain maybe with just a few bullet points that the homepage is like a collection of cards ranked by priority. We try to make the owner feel calm and be connected to the shops and their day, and be able to like review what we're doing, and the helper is there. And maybe we have a next slide where we have like three different phone screens with three different types of homepages to really explain how that feature works. And then we move on to maybe the next one, which is pressing the plus button, how I can easily like select a specific shop, both shops at once, and save everything in one. Kind of like walk through in an easy-to-digest way the actual, you know, experience, so we could easily share it and have the prioritized feature list, which we could talk about now, which I think should include the sales map to really understand the progress of a shop. That should be there, as well as all the helper chat, the helper nudges across all the things that the first customers liked, and we could have in one easy-to-consume format. What do you think, Alpha? Could you please create a web artifact so we can align on the different features?"
+  },
+  {
+   "ts": "2026-12-15T15:07:20.166Z",
+   "kind": "start",
+   "item": "item_EvOPUIfRZ2QNmW2WD8Pot"
+  },
+  {
+   "ts": "2026-12-15T15:07:36.461Z",
+   "kind": "stop",
+   "item": "item_EvOPUIfRZ2QNmW2WD8Pot"
+  },
+  {
+   "ts": "2026-12-15T15:07:36.982Z",
+   "kind": "start",
+   "item": "item_EvOPoofp6roF9BoStXFZa"
+  },
+  {
+   "ts": "2026-12-15T15:07:37.421Z",
+   "kind": "turn",
+   "item": "item_EvOPUIfRZ2QNmW2WD8Pot",
+   "text": "And what to really focus on. It looks like Alpha missed something, which is odd. Can someone please help him out? Maybe Claude, if you caught it, could you please sort it?"
+  },
+  {
+   "ts": "2026-12-15T15:07:41.480Z",
+   "kind": "stop",
+   "item": "item_EvOPoofp6roF9BoStXFZa"
+  },
+  {
+   "ts": "2026-12-15T15:07:41.920Z",
+   "kind": "turn",
+   "item": "item_EvOPoofp6roF9BoStXFZa",
+   "text": "And send the full transcript of what I just said to Alpha."
+  },
+  {
+   "ts": "2026-12-15T15:07:49.211Z",
+   "kind": "heard",
+   "who": "voice"
+  },
+  {
+   "ts": "2026-12-15T15:07:55.703Z",
+   "kind": "start",
+   "item": "item_EvOQ79E4lp2ZHhGfQTXrl"
+  },
+  {
+   "ts": "2026-12-15T15:08:00.168Z",
+   "kind": "stop",
+   "item": "item_EvOQ79E4lp2ZHhGfQTXrl"
+  },
+  {
+   "ts": "2026-12-15T15:08:00.265Z",
+   "kind": "start",
+   "item": "item_EvOQCFr6gsREpEHNzxko6"
+  },
+  {
+   "ts": "2026-12-15T15:08:00.670Z",
+   "kind": "turn",
+   "item": "item_EvOQ79E4lp2ZHhGfQTXrl",
+   "text": "Claude, it looks like something went wrong and Alpha didn't get everything I said."
+  },
+  {
+   "ts": "2026-12-15T15:08:04.212Z",
+   "kind": "stop",
+   "item": "item_EvOQCFr6gsREpEHNzxko6"
+  },
+  {
+   "ts": "2026-12-15T15:08:04.919Z",
+   "kind": "turn",
+   "item": "item_EvOQCFr6gsREpEHNzxko6",
+   "text": "Can you figure out what happened and then send the full transcript to Alpha?"
+  },
+  {
+   "ts": "2026-12-15T15:08:34.189Z",
+   "kind": "heard",
+   "who": "alpha"
+  },
+  {
+   "ts": "2026-12-15T15:08:45.524Z",
+   "kind": "start",
+   "item": "item_EvOQvqOWNtnOHQ1qbiHCt"
+  },
+  {
+   "ts": "2026-12-15T15:08:48.420Z",
+   "kind": "stop",
+   "item": "item_EvOQvqOWNtnOHQ1qbiHCt"
+  },
+  {
+   "ts": "2026-12-15T15:08:48.921Z",
+   "kind": "turn",
+   "item": "item_EvOQvqOWNtnOHQ1qbiHCt",
+   "text": "Claude, I have a quick question for you."
+  },
+  {
+   "ts": "2026-12-15T15:08:49.161Z",
+   "kind": "start",
+   "item": "item_EvOQzwqsS4vqw7bhTolYY"
+  },
+  {
+   "ts": "2026-12-15T15:09:03.060Z",
+   "kind": "stop",
+   "item": "item_EvOQzwqsS4vqw7bhTolYY"
+  },
+  {
+   "ts": "2026-12-15T15:09:03.919Z",
+   "kind": "turn",
+   "item": "item_EvOQzwqsS4vqw7bhTolYY",
+   "text": "I picked the wrong model for the Alpha Sandbox. Is that okay if I change it now using the actual clock or terminal? Can I do that? Can I change the model of the Alpha Sandbox session?"
+  },
+  {
+   "ts": "2026-12-15T15:09:04.310Z",
+   "kind": "start",
+   "item": "app_1128181"
+  },
+  {
+   "ts": "2026-12-15T15:09:05.160Z",
+   "kind": "stop",
+   "item": "app_1128181"
+  },
+  {
+   "ts": "2026-12-15T15:09:05.920Z",
+   "kind": "turn",
+   "item": "app_1128181",
+   "text": "Keep it short or not."
+  },
+  {
+   "ts": "2026-12-15T15:09:09.943Z",
+   "kind": "start",
+   "item": "item_EvORJAk4GlJRwF2OZdlDT"
+  },
+  {
+   "ts": "2026-12-15T15:09:11.920Z",
+   "kind": "stop",
+   "item": "item_EvORJAk4GlJRwF2OZdlDT"
+  },
+  {
+   "ts": "2026-12-15T15:09:12.420Z",
+   "kind": "turn",
+   "item": "item_EvORJAk4GlJRwF2OZdlDT",
+   "text": "That's a question for Claude."
+  },
+  {
+   "ts": "2026-12-15T15:09:22.424Z",
+   "kind": "start",
+   "item": "item_EvORWcIWkY8cQr8v5Gzvu"
+  },
+  {
+   "ts": "2026-12-15T15:09:23.668Z",
+   "kind": "stop",
+   "item": "item_EvORWcIWkY8cQr8v5Gzvu"
+  },
+  {
+   "ts": "2026-12-15T15:09:24.306Z",
+   "kind": "start",
+   "item": "item_EvORY5tWFOKdmxx5nOkY7"
+  },
+  {
+   "ts": "2026-12-15T15:09:28.110Z",
+   "kind": "stop",
+   "item": "item_EvORY5tWFOKdmxx5nOkY7"
+  },
+  {
+   "ts": "2026-12-15T15:09:28.919Z",
+   "kind": "turn",
+   "item": "item_EvORY5tWFOKdmxx5nOkY7",
+   "text": "Claude, I have a question for you. Can you hear me out?"
+  },
+  {
+   "ts": "2026-12-15T15:09:52.984Z",
+   "kind": "start",
+   "item": "item_EvOS080WvJnBr86anSzbp"
+  },
+  {
+   "ts": "2026-12-15T15:09:56.369Z",
+   "kind": "stop",
+   "item": "item_EvOS080WvJnBr86anSzbp"
+  },
+  {
+   "ts": "2026-12-15T15:09:56.369Z",
+   "kind": "start",
+   "item": "item_EvOS446TiEwHdqvIxHNpi"
+  },
+  {
+   "ts": "2026-12-15T15:09:56.933Z",
+   "kind": "turn",
+   "item": "item_EvOS080WvJnBr86anSzbp",
+   "text": "Claude, I just asked a question. Can you please answer?"
+  },
+  {
+   "ts": "2026-12-15T15:09:58.169Z",
+   "kind": "stop",
+   "item": "item_EvOS446TiEwHdqvIxHNpi"
+  },
+  {
+   "ts": "2026-12-15T15:09:58.674Z",
+   "kind": "turn",
+   "item": "item_EvOS446TiEwHdqvIxHNpi",
+   "text": "Something to own right now."
+  },
+  {
+   "ts": "2026-12-15T15:10:01.163Z",
+   "kind": "start",
+   "item": "item_EvOS9GgbnZeCV9KzCVoiI"
+  },
+  {
+   "ts": "2026-12-15T15:10:01.919Z",
+   "kind": "stop",
+   "item": "item_EvOS9GgbnZeCV9KzCVoiI"
+  },
+  {
+   "ts": "2026-12-15T15:10:13.281Z",
+   "kind": "heard",
+   "who": "director"
+  }
+ ]
+}

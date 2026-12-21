@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "phone",
+  "title": "Phone",
+  "order": 8,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "The same room on a phone. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "phone"
+      ]
+    ],
+    "scenes": {
+      "phone": {
+        "rows": [
+          [
+            "01-ready",
+            "02-listening",
+            "03-speaking",
+            "04-working",
+            "11-agent-limit",
+            "05-agenda",
+            "06-chat",
+            "07-stage",
+            "08-settings",
+            "09-unpaired",
+            "10-ended"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "phone/01-ready"
+    },
+    {
+      "frame": "phone/02-listening"
+    },
+    {
+      "frame": "phone/03-speaking"
+    },
+    {
+      "frame": "phone/04-working"
+    },
+    {
+      "frame": "phone/05-agenda"
+    },
+    {
+      "frame": "phone/06-chat"
+    },
+    {
+      "frame": "phone/07-stage"
+    },
+    {
+      "frame": "phone/08-settings"
+    },
+    {
+      "frame": "phone/09-unpaired"
+    },
+    {
+      "frame": "phone/10-ended"
+    },
+    {
+      "frame": "phone/11-agent-limit"
+    }
+  ]
+}

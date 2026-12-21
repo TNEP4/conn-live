@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "name": "call",
+  "title": "Call",
+  "order": 0,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Joining, talking, agents at work, muted, on hold, ending. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "call"
+      ]
+    ],
+    "scenes": {
+      "call": {
+        "rows": [
+          [
+            "01-ready",
+            "02-connecting",
+            "03-you-speak",
+            "04-conn-speaking",
+            "05-agent-speaking"
+          ],
+          [
+            "06-agents-working",
+            "07-conn-thinking",
+            "08-model-limit",
+            "09-agent-offline",
+            "10-muted"
+          ],
+          [
+            "11-on-hold",
+            "12-conn-quiet",
+            "13-still-hearing",
+            "14-pause-to-think",
+            "15-captions-menu"
+          ],
+          [
+            "16-agent-menu",
+            "17-end-confirm",
+            "18-agent-toast",
+            "19-agent-suggestion"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "call/01-ready"
+    },
+    {
+      "frame": "call/02-connecting"
+    },
+    {
+      "frame": "call/03-you-speak"
+    },
+    {
+      "frame": "call/04-conn-speaking"
+    },
+    {
+      "frame": "call/05-agent-speaking"
+    },
+    {
+      "frame": "call/06-agents-working"
+    },
+    {
+      "frame": "call/07-conn-thinking"
+    },
+    {
+      "frame": "call/08-model-limit"
+    },
+    {
+      "frame": "call/09-agent-offline"
+    },
+    {
+      "frame": "call/10-muted"
+    },
+    {
+      "frame": "call/11-on-hold"
+    },
+    {
+      "frame": "call/12-conn-quiet"
+    },
+    {
+      "frame": "call/13-still-hearing"
+    },
+    {
+      "frame": "call/14-pause-to-think"
+    },
+    {
+      "frame": "call/15-captions-menu"
+    },
+    {
+      "frame": "call/16-agent-menu"
+    },
+    {
+      "frame": "call/17-end-confirm"
+    },
+    {
+      "frame": "call/18-agent-toast"
+    },
+    {
+      "frame": "call/19-agent-suggestion"
+    }
+  ]
+}

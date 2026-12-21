@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "s19-tour",
+  "auto": false,
+  "folder": "every-screen",
+  "title": "Test 7 fixes (S19)",
+  "description": "17 Dec test 7, B279: no status pill above the orbs while they show (it rides in the top bar with the orbs hidden), the tour controls shown only with the pointer over the stage, and a cue in the top bar: Alpha presents · 7/23 · waiting. Runs the real app code.",
+  "layout": { "rows": [["s19-tour"]] },
+  "nodes": [
+    { "frame": "s19-tour/01-side-orbit", "x": 0, "y": 0, "w": 1440, "h": 900 },
+    { "frame": "s19-tour/02-pointer-over-stage", "x": 1613, "y": 0, "w": 1440, "h": 900 },
+    { "frame": "s19-tour/03-orbs-hidden", "x": 3226, "y": 0, "w": 1440, "h": 900 }
+  ]
+}

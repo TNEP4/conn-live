@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "name": "s17-ui",
+  "auto": false,
+  "folder": "every-screen",
+  "title": "Test 5 fixes (S17)",
+  "description": "17 Dec test 5, B227-B233: the caption alone with a larger speaker, your last line corrected in the chat, the proposal pill's divider, the composer focus, thinking cards, logos at Claude's weight, Conn's Gemini voices, makers' marks and voice avatars. Runs the real app code.",
+  "nodes": [
+    {
+      "frame": "s17-ui/01-caption",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/02-correct-in-chat",
+      "x": 1613,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/03-correcting",
+      "x": 3226,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/04-proposal-pill",
+      "x": 4839,
+      "y": 0,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/05-composer-click",
+      "x": 0,
+      "y": 1160,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/06-thinking-private",
+      "x": 1613,
+      "y": 1160,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/07-thinking-room",
+      "x": 3226,
+      "y": 1160,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/08-orb-marks",
+      "x": 4839,
+      "y": 1160,
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "frame": "s17-ui/09-voice-picker-gemini",
+      "x": 0,
+      "y": 2320,
+      "w": 900,
+      "h": 1180
+    },
+    {
+      "frame": "s17-ui/13-voice-search",
+      "x": 1073,
+      "y": 2320,
+      "w": 900,
+      "h": 1180
+    },
+    {
+      "frame": "s17-ui/10-model-picker",
+      "x": 2146,
+      "y": 2320,
+      "w": 900,
+      "h": 1180
+    },
+    {
+      "frame": "s17-ui/12-speech-model-picker",
+      "x": 3219,
+      "y": 2320,
+      "w": 900,
+      "h": 2560
+    },
+    {
+      "frame": "s17-ui/11-voice-avatars",
+      "x": 4292,
+      "y": 2320,
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "layout": {
+    "rows": [
+      [
+        "s17-ui"
+      ]
+    ]
+  }
+}
