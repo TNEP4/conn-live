@@ -1,0 +1,1 @@
+S18, after Test 6 (17 Dec): the whiteboard rows B256 to B259 (docs/backlog.md), built on fix/s18-board. The board in these frames is drawn by the room's own sections helper (server/board.mjs, via fixtures/s18-board.mjs): four sections of the naming room, left to right, 160 apart, tops aligned, each as tall as its content.

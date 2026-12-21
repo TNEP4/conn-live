@@ -1,0 +1,13 @@
+node_modules/
+app/node_modules/
+app/tsconfig.tsbuildinfo
+.DS_Store
+*.log
+.env
+test/fixtures/*.wav
+test/out/
+# local, machine-specific files that name this machine's paths: never commit them
+app/.codex/hooks.json
+app/.cursor/hooks.json
+.claude/settings.local.json
+app/.claude/settings.local.json

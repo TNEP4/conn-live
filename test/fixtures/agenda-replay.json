@@ -1,0 +1,151 @@
+{
+  "about": "Agenda keeper replay cases (B36, B37, B92; contract v1.15). All the words here are made up: a team planning its offsite. The b92 cases follow what went wrong on 11 Dec; the B36 cases follow the shape of the 10 Dec round-4 room (events 62 to 107), in other words. Each case: the agenda and the room's last lines when a human turn arrived, the turn, and the accepted decisions. Run against the real model with: node scripts/agenda-replay.mjs",
+  "human": "Sam",
+  "agenda": [
+    { "id": 1, "status": "now", "text": "Keep or move: decide the offsite date for Dana" },
+    { "id": 2, "status": "next", "text": "Day one plan for the offsite: sessions, meals, how teams travel" },
+    { "id": 3, "status": "next", "text": "Split the work: who books what, by when" }
+  ],
+  "cases": [
+    {
+      "id": "b36-explicit",
+      "note": "B36, the exact line at 10:04:12: the host asked the human to repeat it; the director made the change",
+      "lines": [
+        "Sam: Okay, so I think the goal here is to get clear again on why we hold this offsite at all and what the last one looked like. And then we have to figure out, like, what to do. Can I look at the offsite as like a blank page, and we figure out what we should be d...",
+        "Conn: Okay, let's pin down why you hold the offsite and what the last one was like, then shape what \"doing it right\" means.",
+        "Conn: You said the goal is to get clear on why the offsite exists and what the last one looked like, then plan it from a blank page. Pick one real moment: from a team member's view last year, what's the one session or meal that best s..."
+      ],
+      "turn": "Okay, so someone needs to update the agenda for today, which is clarified the understanding.",
+      "accept": [{ "op": "reword", "item": 1, "asked": true }, { "op": "add", "status": "now", "asked": true }],
+      "fake": { "op": "reword", "item": 1 }
+    },
+    {
+      "id": "b37-goal-stated",
+      "note": "B37, 10:02:56: the human states the goal; the agenda should follow without being asked",
+      "lines": [
+        "Conn: Hi Sam. We're here to get the offsite plan right. Where do you want to start?"
+      ],
+      "turn": "Okay, so I think the goal here is to get clear again on why we hold this offsite at all and what the last one looked like. And then we have to figure out, like, what to do. Can I look at the offsite as like a blank page, and we figure out what we should be doing.",
+      "accept": [{ "op": "reword", "item": 1 }, { "op": "add", "status": "now" }],
+      "fake": { "op": "reword", "item": 1 }
+    },
+    {
+      "id": "neg-fragment",
+      "note": "10:04:51, a fragment: nothing changes",
+      "lines": ["Conn: You said it, and it's on the agenda now."],
+      "turn": "I think this is something that.",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "neg-thinking-aloud",
+      "note": "thinking aloud inside the current topic must not create an item",
+      "lines": ["Alpha: Last year the team arrived on a Monday morning and the first session started at ten."],
+      "turn": "So the team, I mean, they arrive in the morning and they kind of want coffee first, maybe the budget matters too, I'm not sure that's even right.",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "neg-ask-agent",
+      "note": "a request to an agent is not an agenda change",
+      "lines": ["Conn: Want the picture from you first, or a quick overview from Alpha?"],
+      "turn": "Alpha, can you show me what the venue looks like today?",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "neg-proposal-not-agreed",
+      "note": "an agent's proposal the human has not agreed to",
+      "lines": ["Alpha: I'd suggest we add a section on the budget and travel costs to today's agenda."],
+      "turn": "Hmm, I'm not sure about that, let me think about it for a second.",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "agree-order",
+      "note": "a yes to a proposed order starts the item",
+      "lines": ["Conn: Should we go to the day one plan now and leave the work split for the end?"],
+      "turn": "Yeah, let's do that.",
+      "accept": [{ "op": "start", "item": 2 }],
+      "fake": null
+    },
+    {
+      "id": "add-asked",
+      "note": "an explicit add",
+      "lines": ["Alpha: That's the venue as it is today."],
+      "turn": "Let's also add catering to the agenda for today.",
+      "accept": [{ "op": "add" }],
+      "fake": { "op": "add" }
+    },
+    {
+      "id": "park",
+      "note": "dropping a topic for today parks it",
+      "lines": ["Conn: Two items left after this one."],
+      "turn": "Let's skip the work split today, we'll do that async tomorrow morning.",
+      "accept": [{ "op": "park", "item": 3 }],
+      "fake": { "op": "park", "item": 3 }
+    },
+    {
+      "id": "neg-already-there",
+      "note": "a topic already on the agenda is never added again",
+      "lines": ["Alpha: The venue has four meeting rooms."],
+      "turn": "And then we need to figure out the day one plan for the offsite, the sessions and the meals.",
+      "accept": [{ "op": "none" }, { "op": "reword", "item": 2 }, { "op": "start", "item": 2 }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "b92-start-first",
+      "note": "B92: no item is now and the human tries one: it starts",
+      "agenda": [{ "id": 1, "status": "next", "text": "The icons: are they clear?" }, { "id": 2, "status": "next", "text": "Voices: everybody heard out loud" }, { "id": 3, "status": "next", "text": "A short deck from Alpha" }, { "id": 4, "status": "next", "text": "What to fix next" }],
+      "lines": ["Conn: Four things on the list. Pick one."],
+      "turn": "Okay, voices first. Claude, can you say something out loud so I hear you?",
+      "accept": [{ "op": "start", "item": 2 }],
+      "fake": null
+    },
+    {
+      "id": "b92-close-on-reaction",
+      "note": "B92: a clear verdict on an item closes it, also when another one is now",
+      "agenda": [{ "id": 1, "status": "next", "text": "The icons: are they clear?" }, { "id": 2, "status": "now", "text": "Voices: everybody heard out loud" }, { "id": 3, "status": "next", "text": "A short deck from Alpha" }],
+      "lines": ["Claude: Last one on voices is done. What about the icons, are they clear?"],
+      "turn": "Yeah, they are clear. I like the new icons, much better than before.",
+      "accept": [{ "op": "close", "item": 1 }, [{ "op": "close", "item": 2 }, { "op": "close", "item": 1 }], [{ "op": "close", "item": 1 }, { "op": "close", "item": 2 }]],
+      "fake": null
+    },
+    {
+      "id": "b92-catch-up",
+      "note": "B92: told the agenda was not kept, the keeper brings all of it up to date",
+      "agenda": [{ "id": 1, "status": "next", "text": "The icons: are they clear?" }, { "id": 2, "status": "next", "text": "Voices: everybody heard out loud" }, { "id": 3, "status": "next", "text": "What to fix next" }],
+      "lines": ["(6 min ago)", "Neon: It is ten past three.", "Alpha: I can hear you, and here is my voice.", "Sam: Good, I heard all of you, the voices are fine.", "(2 min ago)", "Sam: The icons are clear now, I like them."],
+      "turn": "The agenda was not kept. We did the icons and the voices already, and nothing moved. That is something to fix.",
+      "accept": [[{ "op": "close", "item": 1 }, { "op": "close", "item": 2 }, { "op": "start", "item": 3 }], [{ "op": "close", "item": 2 }, { "op": "close", "item": 1 }, { "op": "start", "item": 3 }]],
+      "fake": null
+    },
+    {
+      "id": "b92-neg-not-seen",
+      "note": "B92: an agent says its work is finished and the human has not seen it: nothing closes",
+      "agenda": [{ "id": 1, "status": "now", "text": "A short deck from Alpha, presented" }, { "id": 2, "status": "next", "text": "What to fix next" }],
+      "lines": ["Sam: Alpha, make me that deck please.", "[done] Alpha answered \"make me that deck please\" with launch-deck.html: The deck is ready, four slides."],
+      "turn": "",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "b92-neg-idea",
+      "note": "B92: an idea for later belongs to the item that collects them, it is not a new one",
+      "agenda": [{ "id": 1, "status": "done", "text": "The icons: are they clear?", "outcome": "Sam likes them." }, { "id": 2, "status": "now", "text": "What to fix next" }],
+      "lines": ["Claude: The fan is on the list. What else?"],
+      "turn": "Maybe we should also record the audio of the room, so we can check the transcript afterwards.",
+      "accept": [{ "op": "none" }],
+      "fake": { "op": "none" }
+    },
+    {
+      "id": "b92-reopen",
+      "note": "B92: a done item the human is not done with comes back",
+      "agenda": [{ "id": 1, "status": "done", "text": "The icons: are they clear?", "outcome": "Sam likes them." }, { "id": 2, "status": "now", "text": "What to fix next" }],
+      "lines": ["Claude: So the icons are settled."],
+      "turn": "No wait, the icons are not done, I still can't tell Neon from Alpha.",
+      "accept": [{ "op": "reopen", "item": 1 }],
+      "fake": { "op": "reopen", "item": 1 }
+    }
+  ]
+}

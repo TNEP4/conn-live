@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "name": "agenda",
+  "title": "Agenda and top bar",
+  "order": 1,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Topics, outcomes, the time budget, the view menu. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "agenda"
+      ]
+    ],
+    "scenes": {
+      "agenda": {
+        "rows": [
+          [
+            "01-agenda",
+            "02-agenda-open-item",
+            "03-outcome-to-confirm",
+            "04-time-budget"
+          ],
+          [
+            "05-over-time",
+            "06-view-menu",
+            "07-no-agenda"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "agenda/01-agenda"
+    },
+    {
+      "frame": "agenda/02-agenda-open-item"
+    },
+    {
+      "frame": "agenda/03-outcome-to-confirm"
+    },
+    {
+      "frame": "agenda/04-time-budget"
+    },
+    {
+      "frame": "agenda/05-over-time"
+    },
+    {
+      "frame": "agenda/06-view-menu"
+    },
+    {
+      "frame": "agenda/07-no-agenda"
+    }
+  ]
+}

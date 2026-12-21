@@ -1,0 +1,21 @@
+# Reviewed false positives (canvas node ids, a localStorage key name, model names in a price list, fake keys in the key tests)
+app/design/boards/conn-live-today.json:generic-api-key:138
+app/design/boards/conn-live-today.json:generic-api-key:146
+app/design/boards/conn-live-today.json:generic-api-key:154
+app/design/boards/conn-live-today.json:generic-api-key:162
+app/design/boards/conn-live-today.json:generic-api-key:170
+app/design/boards/conn-live-today.json:generic-api-key:178
+app/design/boards/logo.json:generic-api-key:32
+app/design/boards/logo.json:generic-api-key:48
+app/design/boards/logo.json:generic-api-key:72
+docs/contract.md:generic-api-key:752
+scripts/voice-casting.mjs:generic-api-key:144
+test/keys.test.mjs:gcp-api-key:20
+test/keys.test.mjs:generic-api-key:71
+test/keys.test.mjs:generic-api-key:79
+test/s24-fix-keys.test.mjs:gcp-api-key:30
+test/s24-fix-keys.test.mjs:generic-api-key:100
+test/s24-fix-keys.test.mjs:generic-api-key:88
+test/s24-fix-keys.test.mjs:generic-api-key:97
+test/s24-fix-keys.test.mjs:generic-api-key:98
+test/s24-fix-keys.test.mjs:generic-api-key:99

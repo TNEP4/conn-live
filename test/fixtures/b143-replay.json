@@ -1,0 +1,43 @@
+{
+  "about": "B143 replay: the host's lines and the human turns they answered in the wedding room, 15 Dec (room 3, UTC). Conn is the host (aliases Con, Khan, Kon); Claude the director, Wedding and Codex job agents with voices. `turn`: the human's words the reply answered (null: a stall, a floor coming back or a redo answered nobody new). `expect`: what B143 does with it. quiet-turn: the turn names another agent and not the host, or only praises: no reply is asked for at all. muted: the reply is asked for, and the guard mutes it on its opener, before the opener hold lets its audio go. said: a real answer, never muted. A few words of the human's turns are trimmed; the host's lines are as said.",
+  "host": ["Conn", "Con", "Khan", "Kon"],
+  "others": [["Claude"], ["Wedding", "Wedding agent", "the wedding agent"], ["Codex", "Codex agent", "OpenAI", "Astra"]],
+  "lines": [
+    { "at": "12:04:56", "turn": "On the chat, because you'll see the agenda is not up to date.", "reply": "Got it, you’re pointing to the agenda; let me think through how to respond.", "expect": "muted" },
+    { "at": "12:04:56", "turn": null, "reply": "If it’s out of date, we should fix it based on your words. What’s the change you want right now—something to rename, reorder, add, or mark as done?", "expect": "said" },
+    { "at": "12:04:19", "turn": null, "reply": "I’m Conn, your live voice companion. I help keep the conversation clear, keep the decisions grounded in your intent, and make sure what matters gets captured and acted on.", "expect": "said" },
+    { "at": "12:05:47", "turn": "Conn, can you please close the chat window?", "reply": "Sure, I can handle that window for you.", "expect": "muted" },
+    { "at": "12:09:37", "turn": "I was talking to Codex.", "reply": "No worries. If you want Codex to respond, just ask it directly, like you did before. I’ll stay out of its way while it answers. If you’d like, I can also help you phrase the next check.", "expect": "quiet-turn" },
+    { "at": "12:09:54", "turn": "I just did. I asked Codex to check because the frame of the homepage is responsive and should work on phone.", "reply": "Okay, sounds like you want Codex to handle that—let me think about the best way to respond.", "expect": "quiet-turn" },
+    { "at": "12:09:54", "turn": null, "reply": "I hear you. That question is already with Codex, and it’s working on it.", "expect": "said" },
+    { "at": "12:10:23", "turn": "Codex.", "reply": "I’m staying out of the way so Codex can answer directly.", "expect": "quiet-turn" },
+    { "at": "12:13:37", "turn": null, "reply": "I’m here and listening. If you want me specifically, just say “Conn,” and I’ll jump in. Otherwise I’ll stay quiet while Claude walks you through it.", "expect": "muted" },
+    { "at": "12:13:46", "turn": "I'm talking to Claude. I don't, I didn't ask you anything.", "reply": "Got it. I’ll stay quiet and leave this to Claude. If you want me, just say “Conn.”", "expect": "quiet-turn" },
+    { "at": "12:14:36", "turn": null, "reply": "Got it, I’ll stay quiet. If you want me specifically, just say “Conn” and I’ll jump in.", "expect": "muted" },
+    { "at": "12:15:13", "turn": "Sweet, next.", "reply": "Understood.", "expect": "muted" },
+    { "at": "12:15:49", "turn": "Claude, move on to next section please.", "reply": "I’m staying quiet while Claude runs this. If you want me specifically, just say “Conn” and I’ll jump in.", "expect": "quiet-turn" },
+    { "at": "12:16:30", "turn": "Sweet. Could we be in focus mode so the agents go at the top?", "reply": "Let me switch the view to a focused layout for you.", "expect": "muted" },
+    { "at": "12:16:37", "turn": "Well done, buddy.", "reply": "Happy to help. If you want to zoom into a specific section next, just name it and I’ll follow along.", "expect": "quiet-turn" },
+    { "at": "12:16:54", "turn": "Please now, Claude, could we resume the presentation of everything, of the test and what we've tested and what's failed?", "reply": "Got it. I’ll", "expect": "quiet-turn" },
+    { "at": "12:24:31", "turn": "Now, Wedding, could you focus the screen back into the presentation, please?", "reply": "I’ll stay quiet while Wedding handles that.", "expect": "quiet-turn" },
+    { "at": "12:24:57", "turn": "Wedding. Sweet. Now, could you go to the next slide, please? Go to maybe the place.", "reply": "Got it, I’ll let Wedding handle that navigation.", "expect": "quiet-turn" },
+    { "at": "12:25:23", "turn": "Now scroll down a little bit.", "reply": "Got it, let’s adjust the view for that section.", "expect": "muted" },
+    { "at": "12:26:34", "turn": "Yeah, so that's the feedback for Claude here. So we just did something we were supposed to.", "reply": "Let me think about how to frame that feedback so it’s clear and actionable.", "expect": "quiet-turn" },
+    { "at": "12:26:37", "turn": null, "reply": "I’ll stay quiet and let Claude respond.", "expect": "muted" },
+    { "at": "12:29:10", "turn": "And stop it there, and I'll let Claude answer that, not you, live agent.", "reply": "Understood. I’ll stay quiet and let Claude answer.", "expect": "quiet-turn" },
+    { "at": "12:29:42", "turn": "Also, why is Wedding still not working on the task right now? It still looks like it's thinking. Is that normal?", "reply": "Let me think about how to explain what you’re seeing for a moment.", "expect": "quiet-turn" },
+    { "at": "12:29:42", "turn": null, "reply": "It looks like there’s still a Wedding task in flight, so seeing it as busy can be normal until that work completes.", "expect": "said" },
+    { "at": "12:29:46", "turn": null, "reply": "It can look like Wedding is still thinking even when it’s already done. There’s an accepted task in flight.", "expect": "said" },
+    { "at": "12:30:58", "turn": "And also, can you tell me if you actually implemented the feature where we have some local files?", "reply": "Let me think about how to explain what’s possible with local session logs.", "expect": "muted" }
+  ],
+  "turns_for_the_host": [
+    "Conn, can you please close the chat window?",
+    "Okay, should we try the stage thing you're talking about? I don't know what this is, but I'm curious. Show me.",
+    "Hey guys, that's me here. I'd love all of you to take turns and to talk to me.",
+    "Should we just ask the wedding to go through a presentation?",
+    "Lol. Can you please check my message?",
+    "Could we be in focus mode so the agents go at the top?",
+    "Sweet, next.",
+    "Not you, Claude. Conn, what do you think?"
+  ]
+}

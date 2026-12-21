@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "title": "Gemini agent voices (default)",
+  "_note": "Every agent on Gemini 3.8 Flash-Lite TTS, the default (first in the maintainers' blind test, 4.75 of 5). Voices: the maintainers' casting picks: Claude en-us-elio, Scout en-gb-storyteller-2, Codex en-us-techagent-4, Nova autonoe; a thin host speaks in erinome. Any other agent is cast from server/voices.json (give it a voice_hint). Put your own name on the human.",
+  "playbook": "interview",
+  "runtimes_allowed": [
+    "claude-code",
+    "codex",
+    "antigravity"
+  ],
+  "tts_pronounce": [
+    "Nguyen=Win"
+  ],
+  "participants": [
+    {
+      "id": "human",
+      "kind": "human",
+      "name": "You"
+    },
+    {
+      "id": "voice",
+      "kind": "voice",
+      "name": "Conn",
+      "role": "host",
+      "model": "gpt-realtime-2.1",
+      "voice": "marin",
+      "eagerness": "low"
+    },
+    {
+      "id": "director",
+      "kind": "agent",
+      "name": "Claude",
+      "mode": "director",
+      "role": "director",
+      "runtime": "claude-code",
+      "speak_aloud": true,
+      "tts_model": "gemini-3.8-flash-lite-tts",
+      "voice": "en-us-elio",
+      "tts_tag": "warm, thoughtful"
+    },
+    {
+      "id": "scout",
+      "kind": "agent",
+      "name": "Scout",
+      "mode": "job",
+      "runtime": "claude-code",
+      "tts_model": "gemini-3.8-flash-lite-tts",
+      "voice": "en-gb-storyteller-2",
+      "tts_tag": "unhurried documentary narration"
+    },
+    {
+      "id": "codex",
+      "kind": "agent",
+      "name": "Codex",
+      "mode": "job",
+      "runtime": "codex",
+      "tts_model": "gemini-3.8-flash-lite-tts",
+      "voice": "en-us-techagent-4",
+      "tts_tag": "calm, precise"
+    },
+    {
+      "id": "nova",
+      "kind": "agent",
+      "name": "Nova",
+      "mode": "job",
+      "runtime": "antigravity",
+      "tts_model": "gemini-3.8-flash-lite-tts",
+      "voice": "autonoe",
+      "tts_tag": "bright, energetic"
+    }
+  ]
+}

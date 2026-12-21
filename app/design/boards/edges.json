@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "edges",
+  "title": "Edges",
+  "order": 9,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Opening, reconnecting, ended, errors, an empty room. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "edges"
+      ]
+    ],
+    "scenes": {
+      "edges": {
+        "rows": [
+          [
+            "01-opening",
+            "02-no-server",
+            "03-reconnecting",
+            "04-watching",
+            "05-call-dropped"
+          ],
+          [
+            "06-mic-blocked",
+            "07-ended",
+            "08-empty-room",
+            "09-error"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "edges/01-opening"
+    },
+    {
+      "frame": "edges/02-no-server"
+    },
+    {
+      "frame": "edges/03-reconnecting"
+    },
+    {
+      "frame": "edges/04-watching"
+    },
+    {
+      "frame": "edges/05-call-dropped"
+    },
+    {
+      "frame": "edges/06-mic-blocked"
+    },
+    {
+      "frame": "edges/07-ended"
+    },
+    {
+      "frame": "edges/08-empty-room"
+    },
+    {
+      "frame": "edges/09-error"
+    }
+  ]
+}

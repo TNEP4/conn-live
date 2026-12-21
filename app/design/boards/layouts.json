@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "name": "layouts",
+  "title": "Layouts",
+  "order": 2,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Talk, work, focus, review, and all three panes. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "layouts"
+      ]
+    ],
+    "scenes": {
+      "layouts": {
+        "rows": [
+          [
+            "01-talk",
+            "02-work",
+            "03-focus"
+          ],
+          [
+            "04-review",
+            "05-call-and-chat",
+            "06-everything"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "layouts/01-talk"
+    },
+    {
+      "frame": "layouts/02-work"
+    },
+    {
+      "frame": "layouts/03-focus"
+    },
+    {
+      "frame": "layouts/04-review"
+    },
+    {
+      "frame": "layouts/05-call-and-chat"
+    },
+    {
+      "frame": "layouts/06-everything"
+    }
+  ]
+}

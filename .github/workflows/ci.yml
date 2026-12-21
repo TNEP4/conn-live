@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Build and test (macOS, Node 22)
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            app/package-lock.json
+
+      - name: Install
+        run: |
+          npm ci
+          npm --prefix app ci
+
+      - name: Build the app
+        run: npm run build
+
+      - name: Test
+        run: npm test
+
+      - name: Check the package contents
+        run: node .github/scripts/check-pack.mjs
+
+      - name: Install the packed package like a user would
+        run: |
+          npm pack --silent
+          PREFIX="$RUNNER_TEMP/prefix"; HOME_DIR="$RUNNER_TEMP/home"; mkdir -p "$HOME_DIR"
+          npm i -g --prefix "$PREFIX" ./conn-live-*.tgz --no-audit --no-fund
+          export PATH="$PREFIX/bin:$PATH"
+          HOME="$HOME_DIR" conn-live --help | head -3
+          # no keys on the runner: doctor reports them missing (exit 1) and must point at `conn-live keys`
+          set +e; HOME="$HOME_DIR" conn-live doctor > doctor.txt 2>&1; set -e
+          cat doctor.txt
+          grep -q "conn-live keys" doctor.txt

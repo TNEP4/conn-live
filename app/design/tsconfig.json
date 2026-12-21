@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "noEmit": true,
+    // the app sets baseUrl: without our own, the paths below would resolve one folder too high
+    "baseUrl": ".",
+    // frames import _fixtures.ts with the extension (marver's native-TS convention)
+    "allowImportingTsExtensions": true,
+    // the host's aliases, re-rooted (inherited paths resolve against the WRONG dir)
+    "paths": {"@/*":["../src/*"]}
+  },
+  "include": ["."],
+  // the host tsconfig excludes "design" (init adds it so the APP's typecheck skips
+  // frames); inherited here it would make this project exclude itself (TS18003)
+  "exclude": ["node_modules"]
+}

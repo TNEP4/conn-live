@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "name": "orbs-round-1",
+  "title": "Orbs, round 1 (old)",
+  "order": 2,
+  "auto": false,
+  "description": "Round 1 of the glass orbs, 11 Dec: three directions. Nic picked A, Glass. Kept for reference.",
+  "layout": {
+    "rows": [
+      [
+        "orbs-v1"
+      ]
+    ],
+    "scenes": {
+      "orbs-v1": {
+        "rows": [
+          [
+            "01-live",
+            "02-then-and-now"
+          ],
+          {
+            "space": 2
+          },
+          [
+            "room/a-glass",
+            "room/b-lit",
+            "room/c-rings"
+          ],
+          [
+            "states/a-glass",
+            "states/b-lit",
+            "states/c-rings"
+          ],
+          {
+            "space": 2
+          },
+          [
+            "03-conn",
+            "04-a-minute",
+            "05-small-and-light"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "orbs-v1/01-live"
+    },
+    {
+      "frame": "orbs-v1/02-then-and-now"
+    },
+    {
+      "frame": "orbs-v1/room/a-glass"
+    },
+    {
+      "frame": "orbs-v1/room/b-lit"
+    },
+    {
+      "frame": "orbs-v1/room/c-rings"
+    },
+    {
+      "frame": "orbs-v1/states/a-glass"
+    },
+    {
+      "frame": "orbs-v1/states/b-lit"
+    },
+    {
+      "frame": "orbs-v1/states/c-rings"
+    },
+    {
+      "frame": "orbs-v1/03-conn"
+    },
+    {
+      "frame": "orbs-v1/04-a-minute"
+    },
+    {
+      "frame": "orbs-v1/05-small-and-light"
+    }
+  ],
+  "folder": "archive"
+}

@@ -1,0 +1,8 @@
+{
+  "about": "Written by marver dev: the height each content frame measured at its width, so boards open at their final size. Commit it; never edit it by hand.",
+  "heights": {
+    "about/01-read-me@760": 1316,
+    "about/02-what-shipped@1280": 1461,
+    "about/03-what-shipped-11-dec@1280": 855
+  }
+}

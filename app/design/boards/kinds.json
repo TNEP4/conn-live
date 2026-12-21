@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "name": "kinds",
+  "title": "On the stage",
+  "order": 5,
+  "folder": "every-screen",
+  "auto": false,
+  "description": "Whiteboard, choices, diagrams, code, pages and apps. Runs the real app code.",
+  "layout": {
+    "rows": [
+      [
+        "kinds"
+      ]
+    ],
+    "scenes": {
+      "kinds": {
+        "rows": [
+          [
+            "01-whiteboard",
+            "02-choices",
+            "03-choice-made",
+            "04-ladder"
+          ],
+          [
+            "05-diagram",
+            "06-code",
+            "07-chart",
+            "08-page"
+          ],
+          [
+            "09-local-app",
+            "10-blocked-site",
+            "11-image-loading"
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "frame": "kinds/01-whiteboard"
+    },
+    {
+      "frame": "kinds/02-choices"
+    },
+    {
+      "frame": "kinds/03-choice-made"
+    },
+    {
+      "frame": "kinds/04-ladder"
+    },
+    {
+      "frame": "kinds/05-diagram"
+    },
+    {
+      "frame": "kinds/06-code"
+    },
+    {
+      "frame": "kinds/07-chart"
+    },
+    {
+      "frame": "kinds/08-page"
+    },
+    {
+      "frame": "kinds/09-local-app"
+    },
+    {
+      "frame": "kinds/10-blocked-site"
+    },
+    {
+      "frame": "kinds/11-image-loading"
+    }
+  ]
+}

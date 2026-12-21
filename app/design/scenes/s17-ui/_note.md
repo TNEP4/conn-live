@@ -1,0 +1,1 @@
+S17, after Test 5 (17 Dec): the room's UI rows B227 to B233 (docs/backlog.md), built on fix/s17-ui. Each frame is the real app in that state, except the orb marks and the voice avatars, which lay the real components out side by side.

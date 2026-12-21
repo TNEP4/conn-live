@@ -1,0 +1,58 @@
+Conn Live
+Copyright 2026 Nic Touron
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+-------------------------------------------------------------------------------
+Third-party software bundled in the built web app (app/dist)
+-------------------------------------------------------------------------------
+
+The web app is built with the packages below and their transitive dependencies.
+Each keeps its own license; the license texts ship inside each package
+(app/node_modules/<package>/LICENSE after `npm --prefix app install`).
+
+  React, React DOM            MIT           Copyright (c) Meta Platforms, Inc. and affiliates
+  @excalidraw/excalidraw      MIT           Excalidraw contributors
+  Mermaid                     MIT           Copyright (c) 2014 - 2022 Knut Sveidqvist
+  @phosphor-icons/react       MIT           Copyright (c) 2020 Phosphor Icons
+  Streamdown                  Apache-2.0    Copyright 2023 Vercel, Inc.
+  @ui-sdk/core, @ui-sdk/react Apache-2.0    Copyright 2026 Vercel, Inc.
+  clsx                        MIT           Copyright (c) Luke Edwards
+  tailwind-merge              MIT           Copyright (c) 2021 Dany Castillo
+  tw-animate-css              MIT           Copyright (c) 2025 Wombosvideo
+
+-------------------------------------------------------------------------------
+Fonts bundled in the built web app
+-------------------------------------------------------------------------------
+
+  Geist, Geist Mono (@fontsource-variable/geist, geist-mono)
+      SIL Open Font License 1.1, Copyright 2024 The Geist Project Authors
+      (https://github.com/vercel/geist-font)
+
+  Fonts self-hosted from @excalidraw/excalidraw for the whiteboard
+  (copied by app/scripts/copy-excalidraw-fonts.mjs):
+      Excalifont, Virgil      SIL Open Font License 1.1, Excalidraw
+      Cascadia Code           SIL Open Font License 1.1, Microsoft Corporation
+      Comic Shanns            MIT, Shannon Miwa
+      Liberation Sans         SIL Open Font License 1.1, Red Hat, Inc.
+      Lilita One              SIL Open Font License 1.1, Juan Montoreano
+      Nunito                  SIL Open Font License 1.1, The Nunito Project Authors
+      Assistant               SIL Open Font License 1.1, The Assistant Project Authors
+
+-------------------------------------------------------------------------------
+Logos and marks
+-------------------------------------------------------------------------------
+
+The product logos in app/src/assets (OpenAI, Codex, Claude, Gemini, Antigravity,
+ElevenLabs, Excalidraw, Hermes) are trademarks of their respective owners. They
+are included only to identify the services an agent runs on, and are not covered
+by this project's license. No endorsement is implied.
+
+-------------------------------------------------------------------------------
+Data
+-------------------------------------------------------------------------------
+
+server/voices.json lists voices offered by the Google Gemini API and by
+ElevenLabs (names, IDs, and descriptive tags added by this project). The voices
+themselves are provided by those services under their own terms; using them
+requires your own account and key with each provider.

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "folders": [
+    {
+      "name": "every-screen",
+      "order": 1,
+      "title": "Every screen",
+      "description": "One board per area of the app, each state side by side"
+    },
+    {
+      "name": "archive",
+      "order": 3,
+      "type": "archive"
+    }
+  ]
+}
